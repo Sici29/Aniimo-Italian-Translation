@@ -9,8 +9,11 @@ class FinalDeliveryTests(unittest.TestCase):
     def test_public_payload_has_hashes_not_original_sources(self):
         with (ROOT / "data/translation_it.csv").open(encoding="utf-8", newline="") as f:
             r=csv.DictReader(f); self.assertEqual(r.fieldnames, ["key","source_sha256","it"]); rows=list(r)
-        self.assertEqual(len(rows), 138096)
-        self.assertEqual(len({r["key"] for r in rows}), 138096)
+        manifest = json.loads((ROOT / "data/supported_versions.json").read_text(encoding="utf-8"))
+        keys = [row["key"] for row in rows]
+        self.assertEqual(len(keys), manifest["known_source_key_count"])
+        self.assertEqual(len(set(keys)), len(keys))
+        self.assertEqual(installer.sha256_keys(keys), manifest["known_source_key_sha256"])
         self.assertEqual(sum(not r["it"].strip() for r in rows), 0)
         self.assertTrue(all(len(r["source_sha256"])==64 for r in rows))
 

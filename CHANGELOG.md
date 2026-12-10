@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.4157649.0 - 2026-12-10
+
+- Traduzione della Stagione 2 per il client Steam 4157649 (build Steam 27283001): 21.693 chiavi aggiunte, 8.541 modificate e 234 rimosse rispetto al catalogo precedente.
+- Tradotti dialoghi, missioni, eventi, regolamenti, descrizioni delle abilità e voci d'interfaccia. Il catalogo copre 159.555 chiavi senza fallback.
+- Riconosciuto il nuovo pacchetto nativo del font, senza modificare i file dei font del gioco.
+
 ## 1.0.4047363.0 - 2026-11-26
 
 - Aggiornamento per il client Steam 4047363, build Steam 26925568: 2.110 chiavi aggiunte, 567 modificate e 40 rimosse.
