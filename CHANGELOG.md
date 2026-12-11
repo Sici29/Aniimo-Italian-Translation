@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.4168523.0 - 2026-12-11
+
+- Aggiornata la traduzione per il client Steam 4168523 (build Steam 27311259): 17 chiavi aggiunte, 614 modificate, nessuna rimossa.
+- Aggiornati, tra gli altri, il Festival Stella Gelida, gli obiettivi e i dialoghi, i livelli della Dimora, le descrizioni di abilità e le ricompense.
+- Il catalogo copre tutte le 159.572 chiavi dello slot Inglese.
+
 ## 1.0.4157649.0 - 2026-12-10
 
 - Traduzione della Stagione 2 per il client Steam 4157649 (build Steam 27283001): 21.693 chiavi aggiunte, 8.541 modificate e 234 rimosse rispetto al catalogo precedente.

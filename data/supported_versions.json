@@ -1,13 +1,14 @@
 {
   "project": "Aniimo Italian Translation",
-  "translation_version": "1.0.4157649.0",
+  "translation_version": "1.0.4168523.0",
   "github_repo": "Sici29/Aniimo-Italian-Translation",
   "github_releases_url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases",
   "locale": "it-IT",
   "default_target_language_slot": "en",
-  "known_source_key_count": 159555,
-  "known_source_key_sha256": "6b77816328607c0f398c389f8da42c906d28970aff9c4957e83d576bcb31fc6e",
+  "known_source_key_count": 159572,
+  "known_source_key_sha256": "83dd665a3e3e027487e0f6aa01f225390bfac9d775827b18ba0e3fdd38e2ff04",
   "supported_game_updates": [
+    "4168523",
     "4157649",
     "4047363",
     "3973445",
@@ -31,7 +32,7 @@
     3535596,
     3509129
   ],
-  "latest_supported_game_update": "4157649",
+  "latest_supported_game_update": "4168523",
   "supported_game_revisions": [
     "680016f12fe1cfcaffb3c142e27abfdb",
     "aa93c4cd128e0b3fafb955fe526424ec",
@@ -45,19 +46,19 @@
     "7e7dc7895ca2725a52d92fa4ac6cf807",
     "0ac01a330f8a64fc13e86bdaf0afdcb2"
   ],
-  "tested_game_update": "4157649",
-  "tested_game_revision": "70115c710199c2f3596e108ddbb9bcae",
-  "tested_archive_sha256": "693258e50f83e79b62fb8af244fb313675edaebc2100d3956dcc214d57f0fa48",
-  "tested_date": "2026-12-10",
-  "coverage": "159555/159555 catalog keys, 0 original fallbacks",
+  "tested_game_update": "4168523",
+  "tested_game_revision": "ad8528fac45f1cba95b0a82c66ce6905",
+  "tested_archive_sha256": "6a1b6659f431510344ac4904582dfdc06062762094a94c740a326534439c15e9",
+  "tested_date": "2026-12-11",
+  "coverage": "159572/159572 catalog keys, 0 original fallbacks",
   "github_project_url": "https://github.com/Sici29/Aniimo-Italian-Translation",
   "github_issues_url": "https://github.com/Sici29/Aniimo-Italian-Translation/issues",
   "support_url": "https://buymeacoffee.com/sici29",
   "install_hint": "Close Aniimo and its launcher. Open this EXE and press Enter. Select English in game, or pick another language slot with menu option 8 to keep English available. If not detected, move this EXE next to Aniimo.exe.",
   "notes": [
-    "Steam build 27283001. Proper names and technical tokens may remain unchanged."
+    "Steam build 27311259. Proper names and technical tokens may remain unchanged."
   ],
-  "known_source_content_sha256": "03f976879ca2fecbee48d57a9d5c4f5775e38985f66567cb36e7f677384a0043",
+  "known_source_content_sha256": "74677eb94813ad93895f8e2c038374a240e4328c70ef8d424962aa8bef811139",
   "runtime_profile": "final-native-text-only",
   "runtime_validation": "pending",
   "native_font_bundles": [
