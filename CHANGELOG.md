@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4175311.0 - 2026-12-12
+
+- Aggiornate tutte le 183 voci modificate nel client 4175311 (build Steam 27338120). Nessuna chiave aggiunta o rimossa.
+- Uniformati i nomi di arredi, progetti e messaggi di sblocco di Stella Gelida. Rivisti dialoghi, obiettivi, effetti delle abilità e guida a Trama di luce.
+
 ## 1.0.4168523.0 - 2026-12-11
 
 - Aggiornata la traduzione per il client Steam 4168523 (build Steam 27311259): 17 chiavi aggiunte, 614 modificate, nessuna rimossa.
