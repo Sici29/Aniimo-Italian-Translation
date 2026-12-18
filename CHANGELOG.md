@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.4192295.0 - 2026-12-18
+
+- Client 4192295 (Steam 27430773): 24 chiavi aggiunte, 6.552 modificate, nessuna rimossa.
+- Aggiornati obiettivi di cattura, soglie di Vitalizzazione, calendario Prismana e ricompense.
+- Aggiunto il riconoscimento del nuovo font nativo senza sostituire i file dei caratteri.
+
 ## 1.0.4175311.0 - 2026-12-12
 
 - Aggiornate tutte le 183 voci modificate nel client 4175311 (build Steam 27338120). Nessuna chiave aggiunta o rimossa.

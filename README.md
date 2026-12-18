@@ -13,15 +13,15 @@
 > **[⬇ Scarica Gioca in Italiano](https://github.com/Sici29/gioca-in-italiano/releases/latest/download/GiocaInItaliano.exe)** · gratis, per Windows 10 e 11
 <!-- gioca-in-italiano:fine -->
 
-## Stagione 2 — 1.0.4175311.0
+## Stagione 2 — 1.0.4192295.0
 
 [☕ **Offrimi un caffè e sostieni il progetto**](https://buymeacoffee.com/sici29)
 
 **[Scarica l'installer per Windows](https://github.com/Sici29/Aniimo-Italian-Translation/releases/latest/download/Aniimo-Italian-Translation.exe)**
 
-La release è per **Aniimo Stagione 2, client 4175311 (build Steam 27338120)**. Copre tutte le **159.572 chiavi** dello slot Inglese: nessuna voce mancante è sostituita dal testo originale. Nomi propri e identificatori tecnici possono restare invariati.
+La release è per **Aniimo Stagione 2, client 4192295 (build Steam 27430773)**. Copre tutte le **159.596 chiavi** dello slot Inglese. Nomi propri e identificatori tecnici possono restare invariati.
 
-Aggiornate le 183 voci modificate dalla patch, tra cui arredi di Stella Gelida, dialoghi, obiettivi e descrizioni delle abilità. L'installer non modifica i font. La resa a schermo non è stata verificata in gioco.
+**Se usavi la versione precedente, riapplica la traduzione.** La patch ha aggiunto 24 voci e ne ha modificate 6.552, tra cui obiettivi, calendario Prismana e ricompense. L'installer riconosce il nuovo font del gioco senza modificarlo. La resa a schermo non è stata verificata in gioco.
 
 ### Modifiche delle versioni precedenti
 - **Aggiornamenti di contenuto e terminologia**:
@@ -51,7 +51,7 @@ L'installer crea un backup automatico. Per tornare agli originali, chiudi il gio
 
 **Modifica file locali del client; non è un loader esterno.** Traduzione amatoriale non ufficiale. L'EXE non è firmato digitalmente e Windows può mostrare SmartScreen.
 
-[Segnala un problema](https://github.com/Sici29/Aniimo-Italian-Translation/issues) · [Note di rilascio](docs/versioni/RELEASE_NOTES_1.0.4175311.0.md) · [Verifiche tecniche](docs/versioni/BUILD_QA_1.0.4175311.0.md)
+[Segnala un problema](https://github.com/Sici29/Aniimo-Italian-Translation/issues) · [Note di rilascio](docs/versioni/RELEASE_NOTES_1.0.4192295.0.md) · [Verifiche tecniche](docs/versioni/BUILD_QA_1.0.4192295.0.md)
 
 <details>
 <summary>Documentazione storica delle versioni Closed Beta — non applicabile al client finale</summary>
