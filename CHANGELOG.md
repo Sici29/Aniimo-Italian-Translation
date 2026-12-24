@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.4238634.0 - 2026-12-24
+
+- Client 4238634 (Steam 27627957): 1.195 chiavi aggiunte, 3.349 modificate e 119 rimosse (catalogo totale: 160.672 chiavi).
+- Tradotti i nuovi contenuti dell'evento invernale e Festival Stella Gelida, i pacchetti regalo Aniimo, *Indovina l'Aniimo* (*Guess That Aniimo*), *Sogno dell'Orso* e i nuovi codici piano/limiti visitatori Base.
+- Aggiornati gli obiettivi dei Distintivi Collezione regionali (*Rosetower Woods*, *Sunset Shoals*, *Tideblossom Coast*, *Icewind Coast*, *Beast Fang Ridge*, *Berylline Vale*, *Echoback Landing*, *Crescent Bay*), *Indagine Ecologica di Idyll*, le regole di *Rinnovo Fulmine* e le abilità aggiornate.
+- Aggiunto il riconoscimento dei nuovi pacchetti font nativi di dicembre senza modificare i file dei caratteri.
+
 ## 1.0.4192295.0 - 2026-12-18
 
 - Client 4192295 (Steam 27430773): 24 chiavi aggiunte, 6.552 modificate, nessuna rimossa.

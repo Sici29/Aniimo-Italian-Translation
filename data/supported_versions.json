@@ -1,13 +1,14 @@
 {
   "project": "Aniimo Italian Translation",
-  "translation_version": "1.0.4192295.0",
+  "translation_version": "1.0.4238634.0",
   "github_repo": "Sici29/Aniimo-Italian-Translation",
   "github_releases_url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases",
   "locale": "it-IT",
   "default_target_language_slot": "en",
-  "known_source_key_count": 159596,
-  "known_source_key_sha256": "44f9d90a4096742ffeac4d2710745b711d0fd7507c25b9be6dbb9499100f5a43",
+  "known_source_key_count": 160672,
+  "known_source_key_sha256": "ed9aca326d81341b3963bdb2ebb14cd6dd2bad51b38044ba6106367f637b5811",
   "supported_game_updates": [
+    "4238634",
     "4192295",
     "4175311",
     "4168523",
@@ -34,8 +35,9 @@
     3535596,
     3509129
   ],
-  "latest_supported_game_update": "4192295",
+  "latest_supported_game_update": "4238634",
   "supported_game_revisions": [
+    "21851a71fd21c98c6892a9d242eaeea9",
     "680016f12fe1cfcaffb3c142e27abfdb",
     "aa93c4cd128e0b3fafb955fe526424ec",
     "cbb043ba22d8341fe16379dd8d311287",
@@ -48,19 +50,19 @@
     "7e7dc7895ca2725a52d92fa4ac6cf807",
     "0ac01a330f8a64fc13e86bdaf0afdcb2"
   ],
-  "tested_game_update": "4192295",
-  "tested_game_revision": "9a321c6c9ffe576881fb0bfd190d5063",
-  "tested_archive_sha256": "9951186c147069f4b93883f416ee41126cec53480d9029c518f383e24b6cf387",
-  "tested_date": "2026-12-18",
-  "coverage": "159596/159596 catalog keys, 0 original fallbacks",
+  "tested_game_update": "4238634",
+  "tested_game_revision": "21851a71fd21c98c6892a9d242eaeea9",
+  "tested_archive_sha256": "859c0e5289919cef30e47553edf34a4d087c6aa9d71f33eb5637bb53f15987a6",
+  "tested_date": "2026-12-24",
+  "coverage": "160672/160672 catalog keys, 0 original fallbacks",
   "github_project_url": "https://github.com/Sici29/Aniimo-Italian-Translation",
   "github_issues_url": "https://github.com/Sici29/Aniimo-Italian-Translation/issues",
   "support_url": "https://buymeacoffee.com/sici29",
   "install_hint": "Close Aniimo and its launcher. Open this EXE and press Enter. Select English in game, or pick another language slot with menu option 8 to keep English available. If not detected, move this EXE next to Aniimo.exe.",
   "notes": [
-    "Steam build 27430773. Proper names and technical tokens may remain unchanged."
+    "Steam client 4238634 (2026-12-24). Proper names and technical tokens may remain unchanged."
   ],
-  "known_source_content_sha256": "f77d88dec5759d83ad9a914593be2c5f97a4d32bed3e8ed5e2544075713040eb",
+  "known_source_content_sha256": "b05af9c6def415ee8a3ebaf258db32da50ca58278316c05b25393199856dd5a9",
   "runtime_profile": "final-native-text-only",
   "runtime_validation": "pending",
   "native_font_bundles": [
@@ -99,6 +101,14 @@
     {
       "relative": "Aniimo_Data/StreamingAssets/cvs/res/uab/win/DefaultPackage/xpt21_ar_xgui_3f711bf8_ui_font_8d5437b3_ass_0_066e41783ea2b6544648386028b975a3.uab",
       "sha256": "d0d5acf82374c65471a9b509a28693e35e39d6de8475e56ba3b97753995d96dd"
+    },
+    {
+      "relative": "Aniimo_Data/StreamingAssets/cvs/res/uab/win/DefaultPackage/xpt21_ar_xgui_3f711bf8_ui_font_8d5437b3_ass_0_3650175a3036a8cbba9ec6b27edfae30.uab",
+      "sha256": "e183f9ba3b4fec1ec00a64197512561239d184fe5cb81635ea36a60d323dbed2"
+    },
+    {
+      "relative": "Aniimo_Data/StreamingAssets/cvs/res/uab/win/DefaultPackage/ar_xgui_xgui_font_8d5437b3_ass_0_8febd0bc0e12f463e542a802d21961ac.uab",
+      "sha256": "8062463db5f66d1013b507003c22043f507587e3d9829638edd949f965157982"
     }
   ]
 }
