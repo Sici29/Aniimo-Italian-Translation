@@ -13,15 +13,15 @@
 > **[⬇ Scarica Gioca in Italiano](https://github.com/Sici29/gioca-in-italiano/releases/latest/download/GiocaInItaliano.exe)** · gratis, per Windows 10 e 11
 <!-- gioca-in-italiano:fine -->
 
-## Stagione 2 — 1.0.4238634.0
+## Stagione 2 — 1.0.4263658.0
 
 [☕ **Offrimi un caffè e sostieni il progetto**](https://buymeacoffee.com/sici29)
 
 **[Scarica l'installer per Windows](https://github.com/Sici29/Aniimo-Italian-Translation/releases/latest/download/Aniimo-Italian-Translation.exe)**
 
-La release è per **Aniimo Stagione 2, client 4238634 (build Steam 27627957)**. Copre tutte le **160.672 chiavi** dello slot Inglese. Nomi propri e identificatori tecnici possono restare invariati.
+La release è per **Aniimo Stagione 2, client 4263658 (build Steam 27750365)**. Copre tutte le **160.678 chiavi** dello slot Inglese. Nomi propri e identificatori tecnici possono restare invariati.
 
-**Se usavi la versione precedente, riapplica la traduzione.** La patch ha aggiunto 1.195 voci, ne ha modificate 3.349 e ne ha rimosse 119 (nuovi contenuti dell'evento invernale e Festival Stella Gelida, pacchetti regalo Aniimo, *Indovina l'Aniimo*, obiettivi dei Distintivi Collezione regionali, *Indagine Ecologica di Idyll* e regole *Rinnovo Fulmine*). L'installer riconosce i nuovi font del gioco senza modificarli. La resa a schermo non è stata verificata in gioco.
+**Se usavi la versione precedente, riapplica la traduzione.** La patch ha aggiunto 6 voci e ne ha modificate 112 (nuove voci *Ping rapido* / segnalazioni squadra, assi *Verticale* / *Profondità* / *Orizzontale*, obiettivi Distintivi Bronzo, testi *Mantieni viva la scintilla*, *Indovina l'Aniimo*, *Festival Stella Gelida*, formule e tabelle probabilità). L'installer riconosce i nuovi font del gioco senza modificarli. La resa a schermo non è stata verificata in gioco.
 
 ### Modifiche delle versioni precedenti
 - **Aggiornamenti di contenuto e terminologia**:
@@ -51,7 +51,7 @@ L'installer crea un backup automatico. Per tornare agli originali, chiudi il gio
 
 **Modifica file locali del client; non è un loader esterno.** Traduzione amatoriale non ufficiale. L'EXE non è firmato digitalmente e Windows può mostrare SmartScreen.
 
-[Segnala un problema](https://github.com/Sici29/Aniimo-Italian-Translation/issues) · [Note di rilascio](docs/versioni/RELEASE_NOTES_1.0.4238634.0.md) · [Verifiche tecniche](docs/versioni/BUILD_QA_1.0.4238634.0.md)
+[Segnala un problema](https://github.com/Sici29/Aniimo-Italian-Translation/issues) · [Note di rilascio](docs/versioni/RELEASE_NOTES_1.0.4263658.0.md) · [Verifiche tecniche](docs/versioni/BUILD_QA_1.0.4263658.0.md)
 
 <details>
 <summary>Documentazione storica delle versioni Closed Beta — non applicabile al client finale</summary>

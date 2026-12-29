@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.4263658.0 - 2026-12-29
+
+- Client 4263658 (Steam 27750365): 6 chiavi aggiunte, 112 modificate, nessuna rimossa (catalogo totale: 160.678 chiavi).
+- Tradotte le nuove voci di sistema e segnalazione rapida (*Ping rapido*, *Aiuto*, *Nemico individuato*, *Andiamo qui*) e allineati assi di costruzione (*Verticale*, *Profondità*, *Orizzontale*), obiettivi Distintivi Bronzo, *Mantieni viva la scintilla* (*Keep the Spark Alive*), *Pensa dentro la scatola* (*Think Inside the Box*), *Bouldus Camponeve* (*Snowfield Bouldus*) e descrizioni eventi/drop rate.
+- Aggiunto il riconoscimento dei nuovi pacchetti font nativi senza modificare i file dei caratteri.
+
 ## 1.0.4238634.0 - 2026-12-24
 
 - Client 4238634 (Steam 27627957): 1.195 chiavi aggiunte, 3.349 modificate e 119 rimosse (catalogo totale: 160.672 chiavi).

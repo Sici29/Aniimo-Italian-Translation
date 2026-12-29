@@ -33,7 +33,7 @@ key,source_sha256,it
 35079130,0abba441f16eff90782e7a820fd5abb05a1749cca37bff515e4cc968238a2d26,Orizzontale
 35099519,7d41a7795ba57644c890b43b3c0e3404aaad5c7d32c5dd87628867e013ca4fbf,F10040_CA
 35344272,972f28221331dcee4e5b35cc0bf829e4f0fb71f6f35e900867d1113d2aa0c6f0,F10070_CA
-35417729,ae776b6a160be8f27349d195a912d347cae05b84ab589a0de1fb7ef93db8140b,Su/Giù
+35417729,727cd3a64d792ad410e3cb6036da3eb54dbac258e87c554e3b6081c1a5efc0e6,Verticale
 35431939,a38c6ef8584e482c3b0cefd03df06c1ad51ccb86126a40b6067960768d98bfb0,Accessorio Schiena
 35480837,1fcea89c730d8c9ae803e6892c4bf6593f5484b46f54eeffd0811924b6ac7588,Pupille
 35518968,3862ef9f18025e72700fd9e3a3242dbe83cd2600bfc2b1483d1ee78bd141dc80,F10043_CA
@@ -46,7 +46,7 @@ key,source_sha256,it
 35876770,6a86d73f5cb9cb72f30c1318aabea77efede04b26872c98811112b255133f9a8,F10005_CA
 35883924,55c7f7e301ea5fa2a75712b755d956dcaf77f55d77b4a37b7102605f15a22de4,F10016_CA
 35961429,3019947b6daf18b0534a15d8c7ac30ab587e36cc93fb45a6e7b750348006d620,Larghezza
-35982600,3cc3846c40e14de0ec4017e59e72ddf55577f68bfdf331974df1a3bb24130a6d,Avanti/Indietro
+35982600,f1dbc33978a95b952b19bfc0da8f928e8e3958930810988de2f6e4bd8b27ce01,Profondità
 36083860,a1720d3855266edc1ece63bae31061cdf6b275c8ed4b8ace518e3d1d8443c08a,F10060_CA
 36093992,dd8e11c41960f46a7e8e256cb4874b240ffd3ca25eafc5683746070c4c6afc0f,Eyeliner
 36373081,1ffe32d306281654d712cf6141f4832bd6c2f7a2fc0d9ef1afbd6be824ab4ce8,F10010_CA
@@ -327,7 +327,7 @@ key,source_sha256,it
 57465756,a4d7408a53d59bd3e2f7c34e3dc08a53c3a9fb85f5412add1053f4c7f2c8451d,F10051_CA
 57556085,adc95605a1b30c73959fbaf21e60f9723efe855c482fa336a957924d4ea0a08b,Lunghezza
 57570129,1e15824a090b5e04340aab6d33ee82dbd308b59917b212e68a3f67e80bbec5c2,F10024_CA
-57605298,0b775f35787613606d6890404cf28567fa9fd1606a53e7e3503c66960f76d83b,Sinistra/Destra
+57605298,0abba441f16eff90782e7a820fd5abb05a1749cca37bff515e4cc968238a2d26,Orizzontale
 57744389,4adfecef8a20fb5326b1e03e73c09b82938d9d884cbf1e6d176670ac2e675b84,F10034_CA
 57824651,fbcef228bf96f8c0a8afcfaf97f6eee928919929a6f92b043e93974fd90412d2,B10011_CA
 57884556,af3e0673939cf025bec8d8d6dfc5d4a32200d13ad37ca971a30e2de06a823b7f,F10026_CA
@@ -2674,7 +2674,7 @@ Esploratore, raggiungi subito la fenditura. Trova un modo per calmare questo Ani
 315589079,ae6af24ef55eb5bcc708c247f5fa4a33165166dfcba3641056bbdd5805d4532b,Indagine Ecologica di Idyll
 315594803,2d26176bc8b2c720f6bd85b46f1ff7b4b6a64be95f8d00d675c76a85d979e577,Sherro
 315632613,12408cf8868b5f47f932a0f70a04df9056367cb712b92a3a21d95fc92dc51bab,Qui affiora l'energia della Vena. Gli Esploratori possono usare la Fioritura per il viaggio rapido.
-315641844,dce5b0caac3c04c0c4496c1ec52c1644c9017b43e39f3e63136a99842ced590e,Entra in Sincronia con un Jarley e cerca indizi sul ricordo
+315641844,97a619a16156681f490a4cc11465ed8c50af0d7c3c869b12fc2b10b355a5ce7d,Entra in Sincronia con un Jarley per cercare indizi sul ricordo.
 315655072,17181acfc3feb7c7a6f69cee7a5f9c2dba9e349cb0394ac56f748b3a8de19b25,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere scoperti e aperti."
 315658554,3aeb028aeea526312ba961c09fb7c85791d14a5fad1e5f34f6a0c5ea05e5c4d4,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere trovati e aperti."
 315726166,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
@@ -2870,7 +2870,7 @@ Esploratore, raggiungi subito la fenditura. Trova un modo per calmare questo Ani
 319656476,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
 319706569,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
 319716857,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
-319769159,f4c82b860c00ca94e3604430a7008d62b45361ea68ae36a39f25037c3d3925b3,Cattura 7 Aniimo diversi a Echoback Landing per ottenere Distintivi di bronzo
+319769159,c54b8cf8c630c1d51c79d3a1cd564782bd5b4c23a5ff1b31135e7ce30547bcab,Cattura 7 specie diverse di Aniimo a Echoback Landing per ottenere un Distintivo di bronzo.
 319792734,4192f8b15543cc1cd2b9152d5c227496bc4c53b8137fc25d3bb4014bdb012669,Forziere Raro
 319799060,4192f8b15543cc1cd2b9152d5c227496bc4c53b8137fc25d3bb4014bdb012669,Forziere Raro
 319822387,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
@@ -3387,7 +3387,7 @@ Esploratore, raggiungi subito la fenditura. Trova un modo per calmare questo Ani
 330615422,a9a135037ac33ea7080495c652f4c02568b7b1643a7d59bca8e7264e97e737dc,"Molti Aniimo si radunano qui, richiamati dall'energia della Vena."
 330619563,17181acfc3feb7c7a6f69cee7a5f9c2dba9e349cb0394ac56f748b3a8de19b25,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere scoperti e aperti."
 330622845,17181acfc3feb7c7a6f69cee7a5f9c2dba9e349cb0394ac56f748b3a8de19b25,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere scoperti e aperti."
-330631839,7c97c756cc9f6e67f63bf62197fe21c057e13a6e6e12f6a1c5be6f8bf141d0e8,Cattura 4 specie diverse di Aniimo a Tideblossom Coast per ottenere un Distintivo di bronzo.
+330631839,91487c6886a4c50de688f54cead8307190c4f814a82390937b8042a61869b2b6,Cattura 4 specie diverse di Aniimo a Tideblossom Coast per ottenere un Distintivo di bronzo.
 330633573,25950f7c2957d68758256d392b37cd3c5548bc6457794aec041716d69baf1df4,Raccogli l'energia dispersa dell'Ambra Lumin
 330662217,8568b45e49b64831ac9c8b2c0cdc7b21f789bfa4bb2ac684ed5f588b24a42374,Sconfiggi 20 Aniimo usando Aniimo con vantaggio elementale
 330708745,d3d4b7178f1b3942872e59ac184f34ebb60ef6ee31ac9dfcf57392dfa5f8e830,Nuota controcorrente fino alla fine delle rapide.
@@ -4684,7 +4684,7 @@ Livello pericolo: medio"
 358725768,3aeb028aeea526312ba961c09fb7c85791d14a5fad1e5f34f6a0c5ea05e5c4d4,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere trovati e aperti."
 358780831,6b6bf41ddd4a40f79f9270c4f3578d5c2484bf9ec324d652d949d6b4284fb0af,Ambra intrisa del potere Lumin. I Rami possono assorbirne l'energia per crescere.
 358801003,133d5ba7ac05865c3f22638407e822238f3850a93a268f56c5a5518809560734,Solo con la bassa marea si rivelerà nella sua interezza.
-358837280,de5b667e961a16e5311b0336af5e64cc1c16cb9d06df9e07656431e906e772cf,Cattura 7 Aniimo diversi a Berylline Vale per ottenere Distintivi di bronzo
+358837280,6198879db0de56468ca3b3b99669cac6e5b9669b7648e4c79305fc4626f1013a,Cattura 7 specie diverse di Aniimo a Berylline Vale per ottenere un Distintivo di bronzo.
 358845036,a65c74494f9aaf8842200c793a718029fcfac168b6be8d96a136a3ee97039438,Due loschi Eko fanno la guardia a un tesoro speciale e sembrano tramare qualcosa di importante. Un dolce profumo di miele si sprigiona dal loro forziere...
 358846670,3aeb028aeea526312ba961c09fb7c85791d14a5fad1e5f34f6a0c5ea05e5c4d4,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere trovati e aperti."
 358858764,ea9a68c5b1f43d4727ccf904dd350d5ca4e5e525d37d45d49058bd42ac19ed79,"=""Descrizione di ""&J55&"": modifica manualmente la descrizione dettagliata"""
@@ -6141,7 +6141,7 @@ Qui puoi <style=Hint_BgL>consegnare le uova</style> o <style=Hint_BgL>lasciare</
 391072689,13ce70fa590424bf8776d6c1da71145626007295496313be90a0417c6a15640a,"Aria ti ha raccontato la storia di ""Fiori e Spine"" senza chiedere compenso. In cambio, ti ha chiesto di prenderti cura di Awen se la incontri a Rosetower Woods. Chi è Awen, e cosa significa per Aria?"
 391115448,f4df359a30bed42f66fce75be0a915cb3c168cec413051f926185031291b1c83,Punto Eco Chiave
 391133897,9d52cc3590a024c2062e76b6c9f5c944a9ba83d655e7ce629b2fb5fbd70c211f,Sophya
-391134310,882e4019c360ab0d540d95434f4ee17a7985cba07ec8125e6d90b0ff8e9583ab,Cattura 6 Aniimo diversi nella Forest of Falling Stars per ottenere un Distintivo di bronzo
+391134310,bfa0bcf01eaf2270885a25e3cce6c0942c0f5760f5ba9e83b9ec7130fe685eda,Cattura 6 specie diverse di Aniimo nella Forest of Falling Stars per ottenere un Distintivo di bronzo.
 391169787,7b64f66bcf0d64908703dd874e8953fa21d8ad13d1810900f0ba068016d44792,Puzzle a Tema
 391173453,1f6a3249e9db2960c5e0259f8f7ae5fc8312eaede95948452adffca8652a48a5,Completa la missione Viaggio: Guerriero.
 391191174,9decae2d91fe444a1f528670c64a8d3baa07b731c670227d67e99f752a7f7769,Entra nella cavità dell'albero.
@@ -6229,7 +6229,7 @@ Qui puoi <style=Hint_BgL>consegnare le uova</style> o <style=Hint_BgL>lasciare</
 392822089,b0d714e707a2ff7f300db267608bedab94762053967b2c9f20fbb7dfb09430b4,Ambra Lumin
 392825997,ae6af24ef55eb5bcc708c247f5fa4a33165166dfcba3641056bbdd5805d4532b,Indagine Ecologica di Idyll
 392854353,5429f3fb780b347661d44f697e45b543f2808340de5579f6bc0a89e9ce13ad14,Vai al checkpoint verde più avanti
-392882335,f4e38b793d660b34f2794d049966785518a31b73bcfdc73e10a076c1e5398a6b,Esplora la città sommersa di Azureville
+392882335,2938a61d29b62eac96c5c9cd8c43ea12d8f5ccf22650b07ecdc4c17b30dc5412,Esplora la Azureville sottomarina.
 392887093,17181acfc3feb7c7a6f69cee7a5f9c2dba9e349cb0394ac56f748b3a8de19b25,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere scoperti e aperti."
 392901388,df26fd7bd70a11b5b27eb7998480bce54ca1ff46949c3bae2a015078af96578b,Sfida gli Esploratori sparsi per il mondo per ottenere ricompense.
 392904395,da6ec07135115a1f7ef30b0417c789d7e71158b6aa7da0b00b97ef57cb9e44c4,FunPlus.WorldX.Quest.QuestTriggersAndData
@@ -6524,7 +6524,7 @@ Qui puoi <style=Hint_BgL>consegnare le uova</style> o <style=Hint_BgL>lasciare</
 398800074,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
 398856530,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
 398857268,f94978624d3fa574ec5c072ad9353a0bc0e3ff2215b00fc90f584862b65e4903,Questo maestoso Idolo custodisce un potere misterioso.
-398874560,21c2f71192990a4571b1e441e0075980e1455fc5e9d62f124864afd6192c90c3,"È apparso un grande albero che apre la via per il Tempio. I Dewlop nei paraggi esultano, ma un Dewple sembra particolarmente turbato e fissa l'albero dal basso, immerso nei suoi pensieri."
+398874560,9df031d2526e55c888272a559b185455140dbf04126bde5e8f37c5a0791a39d9,"È sorto un grande albero collegato al tempio e i Dewlop nei paraggi esultano. Eppure un Dewple tra loro guarda in alto verso l'albero, perso in pensieri turbati."
 398880208,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
 399001728,8c992e16912d8dc8ef48a08d37ca331194db649e2ab88dbcbe9a03679666d822,Attenzione: Aniimo Omega<BR>Livello di pericolo: Alto
 399038221,3aeb028aeea526312ba961c09fb7c85791d14a5fad1e5f34f6a0c5ea05e5c4d4,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere trovati e aperti."
@@ -8395,7 +8395,7 @@ Qui puoi <style=Hint_BgL>consegnare le uova</style> o <style=Hint_BgL>lasciare</
 442456554,17181acfc3feb7c7a6f69cee7a5f9c2dba9e349cb0394ac56f748b3a8de19b25,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere scoperti e aperti."
 442468001,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
 442476163,17181acfc3feb7c7a6f69cee7a5f9c2dba9e349cb0394ac56f748b3a8de19b25,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere scoperti e aperti."
-442501064,892f3303255c4ddcfb77a1b7b2d17412cbcd1439f8b64713c99fad4fee194aa7,"Cerca Grovigli di Nuclei di Giada ed Erba delle Cascate vicino a cascate, rocce, scogli e pareti rocciose a Crescent Bay, nei Rosy Mirelands, nella Wildwater Gorge e alle Cloudreach Falls. Anche i tuoi Aniimo alla Dimora possono riportarne qualcuno dalle loro uscite. Entrambi i materiali impiegano del tempo a ricrescere dopo la raccolta, quindi se non ne trovi subito, perché non tornare un po' più tardi?"
+442501064,a6d1483691fdc4a5419ec99564d680976601fb5f06b5c12c7aa2720e0d4b6cb6,"Cerca Grovigli di Nuclei di Giada ed Erba delle Cascate vicino a cascate, rocce, scogli e pareti rocciose a Crescent Bay, nei Rosy Mirelands, nella Wildwater Gorge e alle Cloudreach Falls. Anche i tuoi Aniimo alla Dimora possono riportarne qualcuno dalle loro uscite. Entrambi i materiali impiegano del tempo a ricrescere dopo la raccolta, quindi se non ne trovi subito, perché non tornare un po' più tardi?"
 442573418,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
 442595324,25950f7c2957d68758256d392b37cd3c5548bc6457794aec041716d69baf1df4,Raccogli l'energia dispersa dell'Ambra Lumin
 442595435,17181acfc3feb7c7a6f69cee7a5f9c2dba9e349cb0394ac56f748b3a8de19b25,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere scoperti e aperti."
@@ -9702,7 +9702,7 @@ Qui puoi <style=Hint_BgL>consegnare le uova</style> o <style=Hint_BgL>lasciare</
 470333915,4741b199a318a0b8bd844283353f772c80dce52164030924f5466a866c357c33,Voci: Gli Appunti di Ricerca di Beast Fang Ridge I
 470344939,d080b3c0d516a4e6f89e445697151d059de36a226768dc3d46fbb0cc77d44e62,Sconfiggi il Susuta!
 470372930,35892dc22d5c58a5f044a09b2e029edd7de4284e5d405ba59623d6ae0972aaf6,"I Forzieri Misteriosi sono sparsi per tutta Idyll. Potrebbero essere bagagli dimenticati dai viaggiatori, provviste nascoste dagli avventurieri o tesori sigillati dagli antichi... Tutti aspettano solo di essere scoperti e aperti."
-470383658,c8ee0e1d70483f0f8484dba51e3863f05e549f61823c561f220796b94a035419,Parla con Thesseo per scoprire come ottenere il Modello del passato
+470383658,10ba19bdfae0558a89392a57bd81821b101b9ee2384230fd581f1fa0afd2b15d,Parla con Thesseo per scoprire come ottenere il modello del passato.
 470387774,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
 470414987,7b64f66bcf0d64908703dd874e8953fa21d8ad13d1810900f0ba068016d44792,Puzzle a Tema
 470477586,3aeb028aeea526312ba961c09fb7c85791d14a5fad1e5f34f6a0c5ea05e5c4d4,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere trovati e aperti."
@@ -11130,7 +11130,7 @@ Qui puoi <style=Hint_BgL>consegnare le uova</style> o <style=Hint_BgL>lasciare</
 500207489,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
 500221930,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
 500365018,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
-500419218,892f3303255c4ddcfb77a1b7b2d17412cbcd1439f8b64713c99fad4fee194aa7,"Cerca Grovigli di Nuclei di Giada ed Erba delle Cascate vicino a cascate, rocce, scogli e pareti rocciose a Crescent Bay, nei Rosy Mirelands, nella Wildwater Gorge e alle Cloudreach Falls. Anche i tuoi Aniimo alla Dimora possono riportarne qualcuno dalle loro uscite. Entrambi i materiali impiegano del tempo a ricrescere dopo la raccolta, quindi se non ne trovi subito, perché non tornare un po' più tardi?"
+500419218,a6d1483691fdc4a5419ec99564d680976601fb5f06b5c12c7aa2720e0d4b6cb6,"Cerca Grovigli di Nuclei di Giada ed Erba delle Cascate vicino a cascate, rocce, scogli e pareti rocciose a Crescent Bay, nei Rosy Mirelands, nella Wildwater Gorge e alle Cloudreach Falls. Anche i tuoi Aniimo alla Dimora possono riportarne qualcuno dalle loro uscite. Entrambi i materiali impiegano del tempo a ricrescere dopo la raccolta, quindi se non ne trovi subito, perché non tornare un po' più tardi?"
 500439607,3aeb028aeea526312ba961c09fb7c85791d14a5fad1e5f34f6a0c5ea05e5c4d4,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere trovati e aperti."
 500462238,3aeb028aeea526312ba961c09fb7c85791d14a5fad1e5f34f6a0c5ea05e5c4d4,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere trovati e aperti."
 500464814,ffa6bd0d45462addd49512146f5ad51340aa5e2d29c96ed0ace1b7d5a7dd12d7,Cerca l'incenso del coraggio e completa la missione [Guerriero].
@@ -11286,7 +11286,7 @@ Qui puoi <style=Hint_BgL>consegnare le uova</style> o <style=Hint_BgL>lasciare</
 503617829,3aeb028aeea526312ba961c09fb7c85791d14a5fad1e5f34f6a0c5ea05e5c4d4,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere trovati e aperti."
 503620865,896625cb59048896a8a495fa78fcf8568f343879feb475896953964ae732b9c5,Continua a salire sulla montagna.
 503633642,0d8cd6610f16144243d20ccccdc8f13657990b757900e01a89fd4bead2a54752,Chiedi a Jilly cosa è successo
-503639056,80beeeb409e2907e7f10828480723c6fe50a0dacbbd5487443931809ffb9ce13,Cattura un totale di 30 Aniimo
+503639056,966808d8be3814f143927533cf40ff76a0bafd2f2d0ebcace0fb418dcec54dff,Cattura un totale di 30 Aniimo.
 503687434,3aeb028aeea526312ba961c09fb7c85791d14a5fad1e5f34f6a0c5ea05e5c4d4,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere trovati e aperti."
 503717576,cfcc6425307261e977dbc404dbaa5a86182009c8f9e421b73191bb44dfd686ef,"Un Parco situato tra il mare azzurro e le dune di corallo. Qui gli Esploratori possono riposarsi, fare amicizia, decorare le piattaforme del proprio avamposto, ottenere potenziamenti del Parco e inviare gli Aniimo a esplorare."
 503756228,f4e7f38bb0310917ddb49de8f154192799cd5927c5e083c75ee9046151471456,"Vitalizzati dai Rami, molti Aniimo si radunano qui."
@@ -11333,7 +11333,7 @@ Qui puoi <style=Hint_BgL>consegnare le uova</style> o <style=Hint_BgL>lasciare</
 504579321,7798a13ce1b369be20bce4b7589f7bfeba96a42261d771e75757c34d9a1bd4f2,Operazione Dolce
 504655093,17181acfc3feb7c7a6f69cee7a5f9c2dba9e349cb0394ac56f748b3a8de19b25,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere scoperti e aperti."
 504703784,3c7719afea9f13c52811e55a423e41cb86b85e884a791c62bd7f5365e27dc9cd,Vai in piazza ed esamina le statue di pietra.
-504737026,93761bc628582a9b4eeed6592aad06784410432d535897ee731baf23286c023c,Cattura 7 specie diverse di Aniimo sullo Zephyrus Landbridge per ottenere un Distintivo di bronzo.
+504737026,f8b79738d7761fa3b4cfbc6feb65f0312d482376acce0977524fd9867fae1037,Cattura 7 specie diverse di Aniimo sullo Zephyrus Landbridge per ottenere un Distintivo di bronzo.
 504741220,916c5ffe96ab6520b794b12560ffdfb8e3c3a32bedcc4e767b99f5aaa747de79,Punto di Tracciamento
 504754816,3aeb028aeea526312ba961c09fb7c85791d14a5fad1e5f34f6a0c5ea05e5c4d4,"I forzieri misteriosi sono sparsi per Idyll. Potrebbero essere bagagli smarriti dai viaggiatori, scorte lasciate dagli Esploratori o tesori sigillati da un'antica civiltà... Tutti aspettano solo di essere trovati e aperti."
 504764104,948b50e392282ddec5a9757ba6feeb49a4e3af284e191293030363b64076a1ff,Racconta a Jiff cosa hai scoperto
@@ -13169,7 +13169,7 @@ Se non fosse stato per te, sarei ancora all'oscuro di tutto."
 1075799064,bfa04b3e0984ce5671105405248abc31c61e90dc851d4a78ec8388f3363e8ea2,Chip Illuminazione base
 1075800017,06de3edd81656899ccb656f8e18747a5885b71bbd6476a70c4d12b1c426dd20e,"0,9-1,2 m"
 1075800899,2c7e7296f6ae2ff73cfec32cca5a61fc345c09bddd4e577e9681210cc656da31,Rory
-1075805854,c7e276ca40d49af72140ed3bbf7cc9678e9df6b9e3efebb895500b3e2fa5e398,Codice progetto: {0}
+1075805854,1a49933f88f4222dc3cba54bf62fe595c3cb28f2b97fd9cfa8fdfd0897072a75,Codice preset: {0}
 1075818361,5a940ff3c358ccd915caf6952919c6916b38dd0c2cc496636869583a0d0a5e07,Icho
 1075831139,589bed93473bd103fbdf4b961796c21bab35faf22f567c8f16dc687015951362,"Petali bianchi che sembrano contenere una luce interiore, come piccole stelle sparse sulla superficie.
 Smantella per ottenere crediti."
@@ -13632,7 +13632,7 @@ Ha solo due anni. È ancora un cucciolo!"
 1078963859,afb3234e3e5f128a25068ee509d19bd25155ad92c90301f3deffe2878643015f,Evolvi Aniimo
 1078965534,6d2913b1a21bb96f8872cf0f133ecff5ab61fd5ed2a6b774f439a9172817e3a9,Amplia le opzioni di trasfigurazione degli Aniimo
 1078975642,edea73556a7524d829be9780710104bd5fcafb0854a2d34db74202b4a75af063,"Un Emberpup dal buon profumo ti racconta di essere venuto a Beast Fang Ridge per un amico profumiere. Al suo amico servono dei fiori Esplosione di Fiamma per creare un profumo leggendario, ma dopo aver atteso a lungo la fioritura degli alberi ridgeback ha finito per rinunciare. Ora che gli alberi sono in fiore, però, l'Emberpup non vede l'ora di combattere. Vuole affrontare la sua prima battaglia prima di tornare a casa, così ti chiede di portare un fiore Esplosione di Fiamma al suo amico."
-1078985215,62fd99d86665bb0a584db8ea2199f09078a6a943de22be7388de2a6a6f59b0c6,Sogno dell'orso
+1078985215,3173cc9b545e5053bec201329ce212635da8752f4d65df7c1fbdf8443452ffdb,Sogno dell'orso
 1078987480,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1078988863,c7fa1dd90fe0cb7951edca7c33250b58d3db64c5df2f305386d355fae0ee8afa,Aggiunge 8 pagine al Magazzino Aniimo.
 1078992211,87a8c1e37f897a2d3577f9abb6f70b464922e018c5a90a6f07448153c8d7ec41,Trova Fioriture mentre esplori il continente e attivale interagendo. Usale per vedere informazioni regionali e viaggiare rapidamente verso aree diverse.
@@ -17997,7 +17997,7 @@ Vediamo se riusciamo a ricavarne degli ingredienti profumati."
 1109229918,50036672a39579f5514756e7849ab42aa77ca813b7d095dd41efb5bba1899a41,Può attaccare in movimento.
 1109231439,234033c19a6aa4453d1994e97b733cbda5f29f74ff4a37043768feeb5aa6fc91,Premi #kRaw/GamepadButtonEast#z per uscire dalla schermata del set.
 1109231623,a7397bea26457515125e1b648f8824dbf4970f58081e9ece1f5a36682e0e0393,"Evoca un Puffby che avanza. Una volta raggiunta la distanza prestabilita, rilascia una sfera di polline che infligge danni e applica <style=Hint_BgL><link=""source_8160""><u>[Stordimento]</u></link></style> per <style=Hint_BgL><customRichText(calcData,timeline,2161401,param1,1)></style>s. Tocca nuovamente l'abilità per rilasciare la sfera di polline in anticipo."
-1109247461,8461c81ba7f6992a71bb4e6c104911c32a93ae2af6bb85411c22eb87f1053db6,Note sospese nell'aria portano con sé una melodia di ricordi lontani. Si dice che questo motivo meraviglioso possa riportare indietro il tempo e condurre nel passato chi lo esegue.
+1109247461,2e869b6e8d5f0e56419ff4d9821fa4c4064baf1d22265c54d9168d8c9ada2672,"Forgiata nel legno d'acero della propria terra natale, questa spada racchiude il coraggio di avventurarsi nell'ignoto. Accompagna chi la impugna in viaggi solitari e pericolosi alla ricerca di un miracolo limpido e meraviglioso."
 1109302345,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1109318653,5da0eaccf11b7cea542d2faaba67305d490ee1e1c6258edbb81792dcf47df04c,In Viaggio col Vento
 1109324365,157e0005e93ba57288a21ad7a756d820783a72aa97412257d81aee5e08f22eb3,Oswen
@@ -19089,7 +19089,7 @@ Fammi annusare un po'!"
 1116859581,0e736f2a53d7ff6c7c6d16b2a909996e7c341d654fc8d09e619d32c461e64dec,Shhh!!!
 1116868915,0aa62486ff928a4f12bdb6711870c53a8de7fcb3bd9641025244e1054f89cd54,Nascondi gli Aniimo nella città principale
 1116874385,6a82e7e7885eb17f76775170d9c790af1182583a0fad00f3b70e3bf19159a932,"Hrrmoo... Attenzione a tutti! Sono Lyle, il capo dei Salabask! Hrrmoo-ha-ha!"
-1116875633,e8a5ae159f9499fc961af063b5b3641e9649126f5093ce67b6504495048cce1b,"Sblocca una nuova Formula per il <link=""item_4040110""><style=Hint_BgL><u>Castello di sabbia Sussurromarea</u></style></link> nella tua Dimora: <link=""item_4020086""><style=Hint_BgL><u>Formula rapida: Cono dolce</u></style></link>"
+1116875633,c939959268b78c6c6acd02a2101955b13d7f01da14265dff878151b3bacaa614,"Il tuo <link=""item_4040110""><style=Hint_BgL><u>Castello di sabbia Sussurromarea</u></style></link> sblocca una nuova formula: <link=""item_4020086""><style=Hint_BgL><u>Formula rapida: Cono</u></style></link>."
 1116876234,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1116876444,7cb32e1d54789c24d28eac696a2691630778978f9109f38cd12f763f7fa16123,"Se si svegliasse, forse diventerebbe una nobile guardiana..."
 1116881710,b26bca0c96f7922d59c0c2d108b4b6851f3f8449154875a9e8cb395e8136cacf,Il corallo non è qui perché tu ci affili gli artigli!
@@ -19213,7 +19213,7 @@ Solo allora potrà davvero aprire le porte di Idyll."
 1117645500,9bb0aacc6d51f1408ed983b84c42e941fca204de70ff5595a4d1b7cff8b22815,Testa
 1117649482,cae94d8774f647550cbac9671f268888410ce10c4f333d225de81636483ca77f,"Io? Neanche per sogno. Per me, sembra più opera di Yama... Beh. Anche se sta cominciando a piacermi, in effetti."
 1117656493,57be6a578cbaf16227736edf1277b4ba8a457c6a13ad6f0508805e76fd76e313,Venditore della bancarella
-1117657603,23c5e5735c0fd5910d6e4ee417bf20897f9356c713b76f2c7836c6386c7c5c47,Scatognito
+1117657603,779cc220dda91712d759f720cc9dd2b309463c1e0bb150a8113f9687a53cd07c,Scatola misteriosa
 1117663681,e75c415439b097b61807824fee3ac76b1605430a73e5af1fdfd1badee0e1f379,Sembra che non si sia ancora ripreso. Andiamo a <style=Hint_BgD>cercare il Dr. Lewis</style> e riferiamogli cos'è successo.
 1117668079,b2d0a97943b55956aa3ac1a8e86e0567856c7e29d09ce95f1c9e41063298e5e2,Arbusti Fioriti
 1117669708,51699b2bd0b9bd76763fd0cf43bcdbd9048f10aff1bef8c188be730de7f20c96,Ugh... Mi fa male la testa...
@@ -20405,9 +20405,9 @@ Zia Peti"
 1126165244,263bd5f6ea9f515847704083d6af80059a75e42a4c880ab82b3e8e64d7b8996e,"[Dialogo segnaposto] Chiacchierando, X ha suggerito di entrare in Sincronia con Shelly"
 1126165682,2bf0d061c32c791ab02b17ee54d3daf4d7c13405b03f38dd24e5bc6fbc80e2cc,Accessorio Personaggio
 1126166413,d7ca804db165d44f4443d255614e2adf226e3204516a90f0bc53e86730737c96,"Finiamo in fretta, così potremo riposarci prima."
-1126170965,629e6905211b4ffeb53c0b8e461b249aed2fe15ddf47b59a898b6426add832b6,"Raggiungi il Grado Avventuriero III con il tuo Titolo da Esploratore e dirigiti alle Whisperwake Isles per ottenere altri Echi del mare.
+1126170965,8e5f8fe726191b26c1f7e3b1e2d1f1a65483c9e1ca0d77c0419427901ce9995e,"Gli Esploratori possono ottenere altri Echi del mare conseguendo il titolo Viandante III e raggiungendo le Whisperwake Isles.
 
-Innumerevoli note misteriose sono state trasportate dalle maree in ogni angolo delle Whisperwake Isles. Esploratore, raccogli queste note sparse e aiuta l'Istituto Polaris a indagare sull'anomalia. Completa le Missioni per riscattare le ricompense dell'Istituto."
+Innumerevoli note musicali misteriose vanno alla deriva con le maree in ogni angolo delle Whisperwake Isles. Esploratore, raccogli queste note sparse per aiutare l'Istituto Polaris a indagare su questo strano fenomeno. Completa la missione per riscattare la ricompensa dell'Istituto."
 1126172666,b1cad7e55275d28045d6f86d89d581e3dc38453abc0f1df4d1ca79c4d17d36dd,Porta il camper al livello 5.
 1126178459,79debba77d19fc4a32fcd171fb2e07db127280cf3d4703e78d718d84172570b1,Tè nella neve · Mormorii dei fiocchi
 1126180333,1f30d8f324f979fd5bdedbe0b5231ae52528adfc1b66d4d70c74f1b23f47f288,Che razza di sciocchezza sarebbe questa?!
@@ -24270,7 +24270,7 @@ Questo saluto unico da un altro mondo è qualcosa che ogni abitante di Astra dev
 1152183774,463bd15478d40febf0377f275e4288ec8994e33fa1c94973aa30e3421f9d37f5,Runa Oggetto Tenuto
 1152187768,bd67b7ab6d01aa3bee14991f181f46bc5f6cba0f1b198b5ddab6627889062757,Squadra {element}
 1152194530,1e87fbf0a5490a99a34b64f99879f055d78ac16126b82ea077886cdbe3ff4dca,Contrasti Elementali
-1152207564,93bbced65be8f0b219dca662f4b0686d90fedfb3e8d265f0b17077a63d1d30c0,"Con passo leggero, ti dirigi verso il punto d'incontro concordato."
+1152207564,7fe056e18105c74651fbfe17e76894582f44b2a843bf58ba2b98f0d883e4e398,"Con passo leggero, ti dirigi verso la destinazione promessa."
 1152210754,5d1ea63ec189fefa10dae3cf9fb41453e0e2ef91f79dc47dff424c0212e7ad8a,Esci dall’Ufficio del Preside
 1152233247,35b178a71643d8df8d80dc67290eb5b68d59d015fb56d320040aa2b93313002f,Malangel amante della torre
 1152233883,2858f68c41ec9919f6a40b8b98cdc2f9685f64ee780d504e9a5b09e5b63d68cb,Riparare il vaso d'argilla
@@ -26616,17 +26616,19 @@ a tornare a quattro zampe nella tua tana!"
 1167253635,1ade15ca608fb5fadfd1deb3adad15823977618aca0d34eb20be97627b71833d,Hai già trovato tutti? Sei incredibile!
 1167256431,1a0ef54f4d561ea699f899f805a6f67cc5d9b80e90bda2a9ec32eca9bf0a27a7,Raggiungi l'Ambra Lumin in fuga prima che scada il tempo.
 1167260107,0d7b6b1e20177c66b143e49897d6861c3fdfe56711dbba6f392f9ac4656e611e,Ombretto
-1167261223,56f8018a1de08546056ae55cef7c211576d3db0a9a02f9d6a72e25fb4f61f09f,"Gentile giocatore,
+1167261223,de1d0d20044ed2e6f85a7d399f343c9041b63a4ef5ca30f05fa85c5df87b6f8d,"Gentile Esploratore,
 ogni estrazione del Gacha Desiderio Stellare assegna un pacchetto di Cristalli Scintillanti e articoli di tipo Aniipod. Le probabilità per ciascun pacchetto sono le seguenti:
 
-Cristallo Scintillante ×10 e Aniipod ×20~40: 25,00%.
-Cristallo Scintillante ×10 e Aniipod Pro ×10~20: 25,00%.
-Cristallo Scintillante ×10 e Aniipod Mega ×7~13: 25,00%.
+Cristallo Scintillante ×10 e Aniipod ×20-40: 25,00%.
+Cristallo Scintillante ×10 e Aniipod Pro ×10-20: 25,00%.
+Cristallo Scintillante ×10 e Aniipod Mega ×7-13: 25,00%.
 Cristallo Scintillante ×20 e Tumbler ×1: 21,00%.
 Cristallo Scintillante ×20 e Aniipod Ultra ×1: 3,75%.
 Cristallo Scintillante ×20 e Cubo Scintillante ×1: 0,25%.
 
-Le probabilità sopra indicate sommano al 100%. Ogni estrazione garantisce uno di questi pacchetti."
+Le probabilità sopra indicate sommano al 100,00%. Ogni estrazione garantisce uno di questi pacchetti.
+
+Nota: se la quantità di un oggetto è indicata come un intervallo, ogni quantità compresa in tale intervallo ha la stessa probabilità."
 1167267928,3f6e14822311aec9f7e2143f182b719075b49d64bdd84128362ab1767acd4415,Cos'è stato?
 1167283284,752c0d8b03b7fee13da9b6ac67c10cc2400b886e52a888f7444bf204528f9d0c,Completa tutto l'Allenamento Base per sbloccare l'Allenamento Avanzato
 1167304692,8b3e34288edc3933cc01039aaeed6fa936851e2f620e717504a00143d977e70e,Trasportatore
@@ -26862,7 +26864,7 @@ Il potere dura solo un istante, ma la grazia resiste per sempre."
 1168852822,c9a3e79c083c2e2d1cb5e75c007a9a64b89ff35c33dd08a75a115769786de0ea,Questa fase dell'evento non è ancora iniziata!
 1168858086,eba50afb0358eece8a12d29c1451c0ca646f35685c5da64708b674aeb26c9405,Emberpup Fragrante
 1168861587,96a11f5596c4395d0c585cc719c2efed8410c9efed9e1e50f1afada7d15b5d01,Senza Hoppy non riesco a pensare lucidamente... Mrrooo-huu...
-1168862724,131f0066ca2c1f73b6d8260b17f400977b83258083523bd95c90b324e2a57d46,Si ottiene quando il Camper raggiunge il Livello 15
+1168862724,4e029a84d17f1937a273333703928852cab536f3203b396bfddb23045b21e70f,Si ottiene raggiungendo il Livello 15 del Camper
 1168869865,21258b10fe0e7f6ffec7f6d54ee5d79b6c473fdabdf05f8d1d6967d0f763f787,Segnaposto Scheda
 1168879678,235cadd62648788b8244cb0a563ceb19ee9947f7e28b5e3b5574e5a8382f218b,100
 1168882437,6f7f39193275aa5ffc436b1a795c1b8c7cca5f0b09dad34102e9cf655583f340,Tratto esclusivo degli NPC
@@ -28834,7 +28836,7 @@ Ecco perché la squadra di spedizione lo ha inserito espressamente tra i bersagl
 1182210234,a3483e79b8f7178c6351821fd7ea374f09d5843f305c31c449fd540fbb6003b1,"Secondo stime parziali, dall’apertura del Simulatore Holo-Battle ben 627,321 robot sono stati ""distrutti e messi fuori servizio"" in combattimento. Questo rattrista molto BINI #9."
 1182230172,3174efdaff7d059b46c35cdd556908c72d2317293c479751f4995844a5ccc93d,Dora
 1182232787,ad5ac388bc8bc483b0ad2cc9fa3fe8cdc78b1fee41ed46a9c7610a62a3bc9651,Lunara
-1182234700,561515ea339467322d05103ca2e31e1c7fbff116848da3a0e80ea1bc68ca48b7,"Sblocca una nuova Formula per il <link=""item_4040027""><style=Hint_BgL><u>Telaio Ruota della Gioia</u></style></link> nella tua Dimora: <link=""item_4020087""><style=Hint_BgL><u>Scialle premium di conchiglie scintillanti</u></style></link>"
+1182234700,fe8820a67c286ac6bd0465bff6fd9735c3abfae71f378ded3ae3e319692d5387,"Il tuo <link=""item_4040027""><style=Hint_BgL><u>Telaio Ruota della Gioia</u></style></link> sblocca una nuova formula: <link=""item_4020087""><style=Hint_BgL><u>Scialle premium di conchiglie scintillanti</u></style></link>."
 1182265494,36129dc721311d373d221dc047cec4a2d7979c47e942e638ffa51ceaf174ef97,Obiettivi Fase
 1182272898,eee7ed4551e49a6fe135cdb8889cac86c9c6e204d5b6889e54dd6b85bda0e8d2,Un Regalo da Idyll per la Preregistrazione
 1182274457,2011129067de2fb855a16e629c80f779f0eb34e7899c74a32651eca4c7da4ea3,"Conferisce agli alleati nell’area bersaglio uno scudo pari al <style=Hint_BgL><customRichText(calcData,buff,2123105,param0,1,%d)>%</style> dei PV massimi di chi usa l’abilità, per <style=Hint_BgL><customRichText(buffConfigData,2123105,duration)></style>s."
@@ -29845,7 +29847,7 @@ L'Energia si rigenera <style=Hint_BgL>col tempo</style>."
 1189621179,29bbd59914fb1b41665423d673e82b1af28ee8da69a72f0d784a6ca6da630d8b,Ridammi i miei soldi!
 1189643690,3ef1b0174b662d6643d319a803c01154c1cae8919a4a613ccb9b63096d1c0034,"Spruzza fiamme sul bersaglio di fronte, infliggendo danni continui e applicando <style=Hint_BgL><link=""source_8038""><u>[Malus Fuoco]</u></link></style> al bersaglio colpito."
 1189664493,46debee3e5ffb4477dbeed5fb68075d92ab0617047f4933bc000643d5f4dc353,"Albert, responsabile del Super Artiglio, e il suo Jawling Claw!"
-1189668568,fcb68ac03b846b73b03076c134d8710277242cca1de9246090d4d163aab4840b,"Piega le ginocchia, inclinati in avanti e mantieni alta la concentrazione. Smontare e rimontare ogni pezzo fa parte del lavoro di tutti i giorni."
+1189668568,1bba1eac9081e5fcdb074f1d2ed7716d581175873134c07042a229cec8c45f70,"Piega le ginocchia, inclinati in avanti e mantieni alta la concentrazione. Smontare e rimontare ogni pezzo fa parte del lavoro di tutti i giorni."
 1189670103,d74c5a38555643bf15d7e4b11e99f43800a36dffa3b604606318abbccd4086d3,Non hai torto.
 1189672975,5e3637d3aa0a204c015ebea47c4691478de7647b1daced60a26cb57a210c804d,Tieni premuto #kHud/SkillQ#z per <style=Hint_BgL>mirare</style> con il <style=Hint_BgL>Dardo di Fuoco</style> di Emberpup. Prova ad accendere il falò.
 1189680108,46c439958f47d9b498bbfeaf6073d0bc0998f5cdcd216ff2e2dc1e6de551f9fa,I Bonesky Recas?
@@ -30994,6 +30996,7 @@ Tutto pronto?"
 1197820921,ba84779266424e42c0ffdbc978b80189d7572698f43fc2d052947120db4cc960,"Se le cose vanno male, possiamo trasformarci in un mucchio di piccoli coralli e circondare quel tontolone di un sognatore. Così lo terremo al sicuro, e si farà anche un assaggio di acqua di mare!"
 1197828029,347062df7dfbed8df969b7f2b6e1b3d8b940683baf558facd940b6547539d549,Puffby entusiasta
 1197833225,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
+1197850015,57d22cb25d1eae86383495775935217bfe2c692eb1aaad15ecbb12ee8bc29cd9,Ho bisogno di aiuto
 1197850270,f7a2ea2bb1fddc5b3cf3c1785a40402cf697e50f739bdf74b78f95dfe8c928ab,"Fantastico! Stavolta terremo quel minerale al sicuro, puoi contarci!"
 1197857394,62dbea9ab3947dd572e3cf4de67d14dae93f789fc76209dbf0b90fec588739c5,Richiamo dell'oceano
 1197859570,78071d33f66eae3d774af80e922aee39aff7fe39a7cf1d8a77254a29213720cf,Catturatore Maestro
@@ -33121,7 +33124,7 @@ A dire il vero, il suo aspetto originale non mi è mai piaciuto granché..."
 1212567276,3b30eb0c36ecb19f8a43a8232f626fd9292debf2c8c0bd900dcc9e709c24e233,Completa 2 percorsi evolutivi
 1212571685,06fb90682d891889625ecdc9f619891aaa6fade6ba79589fedd78cb8ac8a2470,Puffby dubbioso
 1212575468,3233bcd79bb5f2ba750bd15fcb6c9974200bf954ca98a5ccb5d7ba7441d9b098,Punteggio forma speciale
-1212576099,93bbced65be8f0b219dca662f4b0686d90fedfb3e8d265f0b17077a63d1d30c0,"Con passo leggero, ti dirigi verso il punto d'incontro concordato."
+1212576099,7fe056e18105c74651fbfe17e76894582f44b2a843bf58ba2b98f0d883e4e398,"Con passo leggero, ti dirigi verso la destinazione promessa."
 1212592032,1d6d0f4011e810c07ff385aadf91a96fa3c8d853a69c8fcb192eea74e332a5cb,ha davvero raggiunto il suo obiettivo a una velocità sorprendente.
 1212603150,be48b3c26a6394799c931c17701a403a9e7c981f74a8adcec86282a4ceb99d68,"Il Dipartimento di Esplorazione si occupa di ricerca scientifica e spedizioni sul campo. I suoi membri si addentrano in paesaggi naturali inesplorati, studiano misteriose rovine antiche, svelano i segreti di Idyll e spingono la Spedizione sempre avanti, verso nuove mete."
 1212605194,0aa91af2ec4c1fd761cc39b838088c06ef2190a5f72ab1e4f6fe7e7487bce5b7,Studio Fotografico
@@ -34569,7 +34572,7 @@ Un Contrattacco Perfetto interrompe le azioni dell'Alfa e condivide il bonus con
 1222167034,e19565e535af565007cc9981a98bd97792906c6394efe12480c18703036f76a6,Impegno Estroverso 
 1222169324,60af1bb07ed9f5052caf450bb177269854353ec6c19111e10308d91ef4278ef1,"Quel giorno, io e Lyle stavamo galleggiando sull'acqua come sempre. Voleva rotolarsi un po', così ho detto di sì. Ma solo per un pochino, e poi saremmo dovuti tornare indietro!"
 1222203147,0eb91568636dde624421724a706e516c0747de1be04b613c7f29031202782c84,Posseduti:
-1222215603,bc170220ae0aba4327bc1df7f3cc97beafc0227f4a8109d6e6e473fc1c3db2b7,Spedizione in corso. Al momento non puoi aggiungere Aniimo.
+1222215603,b0d45c9aa958402f1b61b0d0cacb207a5b5964243b5ef769187da35752124796,È in corso una spedizione. Al momento non puoi aggiungere Aniimo.
 1222223770,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1222227830,2e00b57abf9df2d50684e031accb01bcb6c3e8109d89f5d853222994d821573b,"Su entrambi i lati del corridoio in cima alla montagna, nel ghiaccio nero come la pece, sono intrappolati Aniimo enormi e sconosciuti. Lyrelle spiega che sono tutti Aniimo antichi, gli ultimi delle rispettive famiglie. Protos ha fermato il tempo per loro con canti di ghiaccio. Parlate di sogni eterni e del dolore di separarsi al risveglio, e vi ritrovate ad aspettare con gioia il giorno in cui vi rivedrete, dopo il pellegrinaggio."
 1222230165,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
@@ -35577,7 +35580,7 @@ Chiamami quando vuoi cominciare."
 1229044528,12d78a4b73515fda81936ebbf6e1f7a9134197550ade3975848ab4c6517e3a70,Stabilisce un patto tra l'Aniimo e i suoi Oggetti Tenuti per potenziare l'abilità principale.
 1229044818,2225b954f8ed3e78a32cbf118e7b5c055265e0a45eda0410c0cc310f64d09cd6,"Durante la Seconda Beta Chiusa, gli Esploratori che ottengono questo oggetto nell'evento Percorso delle Prove riceveranno 200 Glimmer e parteciperanno a un'estrazione a premi. Estrarremo a sorte 300 Esploratori, che riceveranno una spilla commemorativa. I vincitori saranno annunciati sul sito ufficiale entro 10 giorni lavorativi dalla fine del test."
 1229058688,c72058e7a698377c74a8b61fd1d3ab36bfa6a042ecd743caada778aac58ff211,Usa Suprema
-1229060635,27d62dd3a4b7cf829c9963a444374bc7afea2f551a4466e433e83ea9d9eb9ac3,Sconfiggi il Bouldus delle Nevi Alfa il numero di volte richiesto durante l'evento per ottenere un Collezionabile nascosto speciale delle feste.
+1229060635,8d0d0266f069fc33a620bf896d04f47464c9b64d3189d42ed236b31ad96f633e,Sconfiggi il Bouldus dei campi innevati Alfa il numero di volte richiesto durante l'evento per ottenere un collezionabile nascosto speciale delle feste.
 1229064280,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1229065503,275572a54966d3cfe07010a24b6a9ecaa1c87cdc4278c6e46c28be37fa080aaf,"Ohhh, ho capito! È perfetta! Non ne ho mai vista una così rotonda!"
 1229074750,76900f1bfd16c8d4dd3d25e6f46638d7165aee23883ccea6bfe071c514421769,Indietro
@@ -36157,7 +36160,7 @@ Bolty che chiama: Con te non c'è speranza."
 1232971829,437c10efd540fa0fb7173b4189357e3a995bc9f8aa76cf4aa90fc8ebcc3679d6,Raggiungi il traguardo
 1232982075,665c39dab5f22b045f37d3aeaef9752b7ef603e5f0a37912725352639bc83b5f,Pebbling Mimetico
 1233010727,fce26c5747d4929cc0d5505b692bdd2b7f3d510bdcbbd1aa9ec56e61dee1c642,Cantare?
-1233023129,1982d8e4228871fe80eaeb48c6270b83e5c166d204f45bd04a0c0245eca5cf8a,Continua così!
+1233023129,0c4d73be807682ec25fa68d95d30791a70e5ab1d035003d01a9b2f389937e12e,Più fortuna la prossima volta!
 1233028909,123df866f4326c0d4fd9ce43195984a1e02328511b7d3cd6d1c5624dced06bc0,Partecipa una volta alla Modalità Squadra di Operazione: Furto d'Uova.
 1233033162,15afce3b2054ad048a03088f25c954df6d9f81b0fa77e332996586bac5da015b,Un Aniipod Pro semilavorato prodotto da un Fabbricante di Aniipod. Richiede ancora l'ultimo passaggio di lavorazione manuale per essere completato.
 1233038871,ee0082336e967a1a95d20238c2c4be92d64e82fb953cba6c36313664b9076ef7,"Un robusto pilastro portante in acero, resistente all’usura e fatto per durare."
@@ -40696,7 +40699,7 @@ Non ha votato per me perché credeva nelle mie invenzioni. Ha votato per me perc
 Consigliato agli Esploratori <style=Hint_BgL>alle prime armi con i giochi open world</style>."
 1264065888,b750a5085dee51b0ae4a2bbf61efb76cda8361316ad1e93bcdecfe322d6d515f,"Che altro c'è da spiegare, Jayce? Hai visto cos'è cambiato! Il faro funziona di nuovo e la nebbia è sparita!"
 1264066647,4bdd9eb308e3ae09fa92e7770ee601794c85796fcd837b810282d6099fb1a505,Scegli i talenti dei genitori
-1264070132,661f34f4101255b03d87c8ae9f3aede7d329678f9d57921ef0b3738ccaaa1d8d,"Una volta posizionata, questa decorazione non potrà più essere sostituita. Potrai solo ridimensionarla. Posizionarla qui?"
+1264070132,71f2acea508cf8acb7dd763a199f6e7e64300051a68293b34202a197b366a482,"Una volta posizionata, questa decorazione non potrà più essere sostituita. Potrai solo ridimensionarla. Posizionarla qui?"
 1264078411,a27919bfb95884826724c92febaa7d60b334f15e8864c04107ace313d207a343,Avviso Area
 1264082691,a6d7d9894a0ab9910358631035cc40e6d498c34c4f64776219a3b85b82f1033c,Quando la sua spina si spezzerà... forse allora avrà una possibilità di cambiare.
 1264085215,9da1df1c8d6a34018757453c89e63ed5818e37ddf94f472267d22beff5146646,Raggiungi il traguardo
@@ -40886,7 +40889,7 @@ L’ho inviato al tuo terminale: aprilo e dagli un’occhiata."
 1265350627,68ac19bc84428ee91542c1031bb712b8b58749c6ba4f42794b90d1126f5a8d03,E gli altri?
 1265354386,a3cea472bfcc45e8bc1255397b9949054e45bb95b91a582bcb7abd34cdff3375,Lama Frostwolf
 1265374245,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
-1265383588,581a5fdf89df1ea07ceadface4bc88c7048303f23bb214c1cf6249e53242a9c6,Ottieni il titolo Viandante III per viaggiare verso le Isole Sussurromarea.
+1265383588,6288781c4dd684c0e467c60dd6de45b48b1017ae2bcf68bc269d14d3c22f74bc,Ottieni il titolo Viandante III per viaggiare verso le Isole Sussurromarea.
 1265386948,7a53e885c91406b49655091263076cdab73e681c5b5298237bfb80af0e331d67,Hai un solo desiderio
 1265401655,355e854fbee22927e7657876b625263fe97b75ad9991f648b01aeb8eda3db135,Ottieni un Aniimo Scintillante.
 1265401717,b91679cd97d91b4a5e701a27ddced98ee00907d7beee215f600d0e1b106a79b5,"Per sbloccare questa Emote, dovete avviarla entrambi, uno di fronte all'altro."
@@ -41741,6 +41744,7 @@ Per gli umani, la rarità stessa è una forma di potere."
 1270928237,d4ea0949bbad277dcdce547b27a381f67d25c67b000ab8235b4ad95ae7cd67e6,"E se dicono di no, dà subito in escandescenze, cra! E anche se dicono di sì, trova comunque qualche scusa ridicola per arrabbiarsi, cra..."
 1270938765,aa8ac829bbc6d2795a8fe623648369127f14c4e553b29ff193501ed58de4e81b,Frollini alla Rosa
 1270950602,68587f20fecab87c376628f3bc7856c18cec7ffa39ea0839d3db215ffd2d8175,Infligge danni in un'area circolare davanti a sé.
+1270953147,3908b135c8dff238779309a2fa4600f766b7ac61a8f2d371223b71c1e9552216,Date un'occhiata
 1270961893,f4b90939ad1e3cffc5ea0387ff35d5484d685ded758285efc2f53ee881920aa5,Aumento livello riuscito!
 1270976470,25d1a8366c0009e292dde1df6818c7a934aa2b7d798c578e341cab3fdad90eab,Campionamento Prestazioni TopLogo (Lato Lua)
 1270980070,05d9832eca551940c37951d02a48f485f85d8f0c51fa3ec3892f075d5f78770d,"Si evolve in Soleon grazie alla Grazia Solare, aumentando i danni inflitti del <style=Hint_BgL><customRichText(calcData,buff,2136103,param0,1,%d)>%</style>. L'effetto dura fino a <style=Hint_BgL><customRichText(calcData,buff,2136103,param1,1)></style>s dopo l'uscita dal combattimento."
@@ -45346,20 +45350,20 @@ Le increspature ondose sulla superficie la rendono molto scivolosa, soprattutto 
 1294829268,ff3623b35ea3d4fbf4cb608ba0a6242427f788defe08a408617c0253bb3ecded,"Sono completamente diversi! Guarda questo nero: c'è del rosso nascosto all'interno, e persino del giallo mescolato al rosso!"
 1294835130,ad5ac388bc8bc483b0ad2cc9fa3fe8cdc78b1fee41ed46a9c7610a62a3bc9651,Lunara
 1294838630,c9b5d704902a6be169617d23a8bb24dedae9389be56e1d0a7b00ea7691e24f7e,Miranda
-1294851612,88bbef778b252c526a8dd1a78bb6cf28209ef744a417f53139b4b838958aaf5c,"1. Durante l'evento, puoi ottenere Punti Celebrazione nei seguenti modi:
-· Completa le missioni della Guida alla Celebrazione
-· Partecipa all'attività Rinnovo del Dardo di Fuoco
-· Interagisci ogni giorno con le decorazioni sull'Albero del Gelo ad Astra
-2. Dettagli dell'attività Rinnovo del Dardo di Fuoco:
-· Interagisci ogni giorno con gli amici per accendere i Dardi di Fuoco. Le interazioni includono:
-※ Chat: inviatevi messaggi
+1294851612,25d78ca1979a30f433e18156570a84c4cb2920aad92f0448e84387efe9815a55,"1. Durante l'evento, ottieni Punti Celebrazione nei seguenti modi:
+- Completa le missioni della Guida alla Celebrazione
+- Partecipa a Mantieni viva la scintilla
+- Interagisci ogni giorno con le decorazioni dell'Albero Stella Gelida ad Astra
+2. Mantieni viva la scintilla:
+- Interagisci ogni giorno con gli amici per accendere una scintilla. Le interazioni valide includono:
+※ Chat: scambiatevi messaggi
 ※ Squadra: formate una squadra
-※ Regali: fatevi dei regali
-※ Scambio Aniimo: effettuate scambi di Aniimo
+※ Regali: scambiatevi regali
+※ Scambio Aniimo: scambiatevi Aniimo
 ※ Visite alla Base: visitate le rispettive Basi
 3. Ricompense dell'evento:
-· Quando il tuo totale personale di Punti Celebrazione raggiunge la quantità specificata, puoi riscattare le ricompense di progresso personale.
-· Quando il totale di Punti Celebrazione di tutto il server raggiunge la quantità specificata, tutti gli Esploratori possono riscattare le ricompense di progresso del server."
+- Raggiungi i traguardi di Punti Celebrazione personali specificati per riscattare le ricompense di progresso personale.
+- Quando il totale dei Punti Celebrazione del server raggiunge i traguardi specificati, tutti possono riscattare le ricompense di progresso del server."
 1294853412,036112cbfddc4d3e8b05ba6fc5ca812daa9e6014a6283117a639224bfc3c0f3a,Lancia del Tuono
 1294854001,307f74a4630b7ffdc6f4f9db0dec4aa8cf18c5a24a7a39ee05b580f469f6f557,Porta 2 Aniimo al livello 25.
 1294854579,dd33170878181369f07a366fd28b582e1517ef3015c242edd87fdc2cadb3366d,"La luna piena risplende sui campi, portando una gioia sconfinata nella stagione del raccolto."
@@ -49338,7 +49342,7 @@ E così, sotto forma di nuove vite, tornano a incontrarci."
 1321990505,a89078264a017f02ab2a9b53eb26e9c677037b93069f61548adb17dd35a18635,Nome luogo mappa
 1322006196,840ec3d52d3d36eed9b09fe4d1b50091af4da1b60cf6256ffd32df6247b2e90c,L'inno dei Prawnch è un inno di pugni!
 1322014732,1759db834a75f5e217cbd372f94409996a1d46d1a59d5f359846bf0e04b3936d,"Credo che le nostre convinzioni dovrebbero essere dolci come il miele, e i legami che condividiamo altrettanto profumati. La nostra storia ha lasciato il segno e continua a essere scritta."
-1322016856,134394ac4cceadbda8da563884ea0e803963735868129d2edb89db153a5793ae,Comode calze di lana che mettono un ritmo allegro a ogni passo.
+1322016856,1599c28671dc7c0f8ff25813845b5d6f026161420c21c12daf6d50d321e59351,Comode calze di lana che scandiscono un ritmo allegro.
 1322017139,4f7463a4762bcf7354618e84fca5b4b6b377d35824e763e8c46f5c2f88defb59,Battaglia Elite
 1322035115,2160558e8649e30c392fc7a66c97792445f705a6e79dd691d0bac49247bc71b8,BINI #9
 1322038490,d587622d277c4be4a2ed692b5a52d550abf0d9e19adb40469bb837462084dcdd,bonus
@@ -52026,7 +52030,7 @@ Le terre meravigliose che un tempo attraversavo, gli Aniimo incredibili..."
 1339649769,6392423012446c82d4b284949c581d1e64a00dbfd259e6bce0ae3638622f7250,Somniwing
 1339685432,65b9e5bfdcd87fc064c6a3b5232cfe0dc7a0d4048a97fd9bdfa651a308d66225,"Si è fatta un bel nome nella ricerca ed è anche una combattente potente.
 Anche così, credo che supererai qualsiasi valutazione con facilità. Buona fortuna."
-1339696057,bfd7d82d452402ee8be3ae6db896166e8e0501d945e04d581ca1cbfcae303626,Pacchetto Cartognito
+1339696057,45358c5691f038856f93467fd86632b29902cd0f2f61cc75233bd55388e6f2a7,Pacchetto Scatola misteriosa
 1339712784,c08b4eb7d5f4482dd936b3e3a2219a8d88189328033d6bc3928be87d74c45b80,Sfida a braccio di ferro
 1339712909,482c680072bffac48e2017c998966ae20acc3e32b3bbc8aea56efccd5b1ebcc2,Giovane del villaggio
 1339719440,c9f5c3be7242966acd218b1c22745c53b8442d24fd0c07fb6bcce10f4ee9988a,Cheekie in esplorazione
@@ -52736,7 +52740,7 @@ Anche se non lo consideri un nuovo stile di vita, almeno la felicità che hai cr
 1344781683,665a2e49e1d29099300d92f050c2867903340ae52711be4162444a54dd262c64,Pacchetto Glimmer del Percorso delle Prove
 1344788296,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1344810975,585e52012a9e2b95ef1fb1f2da63de30c71d10e7bbf4289e14bc3acbd84f3d25,Esci dalla Grotta
-1344814675,23c5e5735c0fd5910d6e4ee417bf20897f9356c713b76f2c7836c6386c7c5c47,Scatognito
+1344814675,779cc220dda91712d759f720cc9dd2b309463c1e0bb150a8113f9687a53cd07c,Scatola misteriosa
 1344821217,db30f0cf864ce459a713c9fd20563f1ad2d6f490eef7bae7158e72d3cb9a8e85,Numero massimo di mostri entro il raggio di modifica indicato
 1344823225,91416cddd53195a5e096336686084a032d8379c85590c817efd46c658542be8f,"Allora lascio a te l'ospite, zio.
 Vado a rifare la spezia. Non ho ancora preparato quella<style=Hint_BgD> da offrire domani a Lady Irelia</style>!"
@@ -56002,7 +56006,7 @@ Registrato nel database, in attesa di caricamento."
 1366818548,4294e5711cfc4b177675ed0fbebc5cfa0a2368484632f58a49162cd30b9b542a,Confermi la selezione di questa regione?
 1366818690,4f7463a4762bcf7354618e84fca5b4b6b377d35824e763e8c46f5c2f88defb59,Battaglia Elite
 1366821881,45df542cda73e5eaa9954feae5420aed0516c246fbbeb1f09f8a300cb508d827,Seleziona la scheda [<style=Hint_BgL>Abilità</style>].
-1366822320,134394ac4cceadbda8da563884ea0e803963735868129d2edb89db153a5793ae,Comode calze di lana che mettono un ritmo allegro a ogni passo.
+1366822320,1599c28671dc7c0f8ff25813845b5d6f026161420c21c12daf6d50d321e59351,Comode calze di lana che scandiscono un ritmo allegro.
 1366831467,deff23e923507304d651b0667405db0a2ce8a602231f8b4be39adea8ca248b69,Materiali sparsi (minerale di rame)
 1366835831,6c49e63fcdbfb4b3ba73bb6dbd2839216cac797684991cdea911b74293bff8d6,Tiredor
 1366839770,51cfb2d8a8200c6709c173f67e90423fbbaacac1252747ce785f3e9c519dc4e2,Maree scintillanti
@@ -60535,9 +60539,9 @@ La mia invenzione è geniale, e l'incomprensione è il destino di ogni genio. Cr
 1397467848,4075d93b8e6484ae7dfa34c6494646369be08d78bfbe76fc3bba3ee4c426ae97,Shelly Addormentata
 1397467912,c9a941e8f2e49454349a975faa84ebd68ef53abe567050f9c4b88a11670c9f7c,Jaeger
 1397479550,ac500a6d1a9b2eea34f920466b75228c3d16e9615d63582f312408f2a0e11e69,Doni Stella Gelida
-1397490045,c890178759e2455f09294d59c5577011edc333716c390414ff29bdbd6694fca0,"1. Durante l'evento, Astra trasmetterà ogni giorno lo speciale programma ""Indovina l'Aniimo"" dalle <timeAutoChangeServer>18:00</timeAutoChangeServer> alle <timeAutoChangeServer>23:59</timeAutoChangeServer>. Raggiungi ""Piazza Centrale - Grande schermo"" per partecipare alla sfida.
-2. Il programma presenta gli Aniimo in diversi formati di domande, molte delle quali piuttosto ingannevoli. Tieni gli occhi ben aperti e osserva attentamente quale Aniimo compare nell'immagine, poi ""entra nel cerchio corrispondente"" per inviare la risposta.
-3. Ogni fase del programma include più domande. Rispondi correttamente per ottenere ricompense: prima confermi la risposta, maggiore sarà la ricompensa, quindi non esitare!"
+1397490045,13e8b4a5efe774c264e81c9c539fa2f06dbce23be8c67c3cbdb7decb75bb6187,"1. Durante l'evento, Indovina l'Aniimo va in onda a ciclo continuo ad Astra ogni giorno dalle <timeAutoChangeServer>18:00</timeAutoChangeServer> alle <timeAutoChangeServer>23:59</timeAutoChangeServer>. Partecipa davanti al grande schermo in Piazza Centrale.
+2. Ogni domanda mostra un Aniimo in modo diverso. Alcune possono trarre in inganno! Osserva attentamente, poi entra nel cerchio dell'Aniimo che vedi per confermare la risposta.
+3. Ogni manche prevede diverse domande. Ogni risposta corretta ti fa ottenere una ricompensa. Prima la confermi, maggiore sarà la ricompensa!"
 1397500315,e7d44cdc56d17b2c2c5e5509191fd979401bbd5f8f09f8547d7f5aa5172cf477,Camper Liv. 21
 1397501716,2b741df75ff4c8478c6c7323b2d0e75a512f0068e5cc8667a3275146b23b0624,Ajay
 1397504348,1d9ef1279533a601b0cc4c4641880e611c0b2b9c893e6ba806ac18ddcb8690c0,"Lascia che ti aiuti, almeno finché non ti ricrescono i denti."
@@ -60741,7 +60745,7 @@ Sono andato con lui nel mondo esterno... per diventare più forte e poi tornare 
 1398980609,d1c6b7da53e5b548b9e861da6be6298bcaf34d54a5100c94051366db615e8e51,Bottega della Fantasia
 1398981120,37285f193c821748ab596348c01433e7089e432eec12a7a43880b0a00ac2c556,Al Tuo Fianco
 1398996665,72c532970111694c00a4a1615f132f5915aff220953c704722a214bfb9566e11,*&^*Helmut! ***#@*Helmut?
-1398998682,6b748e5f4e1b1e62bd009c153d53e765241a29504e44cf04586de5e2b26d701e,Sfida a tempo limitato - Bouldus innevato
+1398998682,c8cad9b95f03a38c2a77e2142f128f915299419582c4b712979f198c0c0dc9ee,Sfida a tempo limitato - Bouldus dei campi innevati
 1399002055,16e93822d7c5a76bec98c5211807f6b43951c42ab4acde8cc50820164bcb0678,Capisco! Allora sia il Thornblade del sole sia il Thornblade della luna devono essere potentissimi! Ma sono ancora più potenti della Prima Spina Letale?
 1399004626,237ee3aab4c26d5340d76352db2ad38844988d1144856ae1baf2285893831d3f,Ancora a caccia di tesori? Prenditi il tuo tempo e guardati bene intorno.
 1399005267,cb266d4c71226c1697013d64589db5a115853ebd5a72c5863ca8c6e5fcdf58a5,Entra nella Grotta
@@ -61726,7 +61730,7 @@ Ti serviva qualcosa?"
 1405761268,eeb23386b83387d3851dec772320f30c4d9507f8c8ad3ed513bfd6568bb04a08,"Hrrmuu, hrrmuu-muu!"
 1405766108,353703122e9bc5f34afe6d8c3a13819ec3f4aeb1b9336d627203518ecf4060fa,Ti viene sonno? Il mio Aniimo ha già iniziato a sbadigliare... e gli sbadigli sono contagiosi.
 1405779803,0e32112501a5d1a87a1f869ec1d0028ef2998c06295cdee9dfc0082822e69309,Pattugliatore dell'isola
-1405787363,38e8125f1131d4ec4c8f21379a23db72a9075716b77da60113a0896a4b061124,Ogni attrezzo al suo posto. La sicurezza nell'usarli arriva con la pratica.
+1405787363,837ce148cdc20eb7b98e91cba5b5cbd8a41dca8dde139e40a5c74fb4be25906a,Ogni attrezzo al suo posto. Abilità e pacata sicurezza arrivano con anni di pratica.
 1405787976,6b3d3e9a27e7e83659a9e16fb9ebaad4551d3176ece7e86df9cc5728f48d4ff2,"Nel pieno splendore dell'autunno, racchiudi in una scatola la luce della luna e il profumo dell'osmanto."
 1405796847,46c5877864ad9396ceafb006cf3e4c0f22e8370d0f8bf3e9830ed086ae8fcc83,"Schiererò la mia specialità, come sempre: i miei migliori Aniimo di tipo Acqua."
 1405812618,fb88425e392bddaa68cd5b3b27ac15244499fb29a88720a5520eca71b2c8a6dd,Usa Ora
@@ -61804,7 +61808,7 @@ Quelli ai margini del bosco sono piccoli e poco saporiti, perciò li raccolgono 
 1406345471,4228aeb07c410ffc9d15b458bf7c2bf8d9dfa7af632f2c339e69f8cb54654da3,Regole
 1406348912,7b4af5557052241a216fe5eaf27f47d051e62850b203ed7dbbfb8078c3e5dbd1,Ne ho fatti scoppiare più di te!
 1406359305,da5e53b71c839475d6bcb28c6dc9f4cd8d6d391b63a1bc218b9a70c335de6837,Missione Secondaria Ark: Nucleo Voxel
-1406360065,e75c635687452b0729b013ebd693466f44466ccf0fa73e3d577c6f7850f8b229,Acquistabile dopo aver consegnato le Acque della Quiete. Raccogli tutti e 4 i Frammenti di Conchiglia e vai da Belice dopo la fine del Festival Azzurro per ottenere l'accessorio Conchiglia delle Maree.
+1406360065,f604aaf0527a1ff661346d2c1ccde7da842b13cbf3bb5da30a3ec684bb1821c5,Acquistabile dopo aver consegnato le Acque della Quiete. Raccogli tutti e 4 i Frammenti di Conchiglia e vai da Belice dopo la fine del Festival Azzurro per ottenere l'accessorio Conchiglia delle Maree.
 1406368350,033157118887916808ad748095dd99cd0ed5f8d23f1e83c37ca1c66bba3c7c8c,La coda a molla sostiene il suo corpo agile. La pelliccia che ricopre il suo corpo percepisce le correnti d'aria e la velocità del vento per aiutarlo a mantenere l'equilibrio.
 1406368619,d04887fe41168e08faab687d0ac85f6af4b48f4d0e4b0a382af352b9172fb737,"I Windglider Leggendari hanno finalmente trovato lo spartito ""Libertà"" che cercavano e, lungo il cammino, si sono accorti di essere tornati proprio a casa, nello Stretto Argentato. Decidono di restare e continuare a suonare. La libertà è diversa per ogni gabbiano, dicono. Ma va bene così, perché alla fine tutti arrivano nello stesso luogo."
 1406382545,d70604e8430461372849bbd123d85771e11423870a507e8fa4650a7e9a5a50ef,Consigliato
@@ -62345,7 +62349,7 @@ I tuoi progressi e il tuo contributo in così poco tempo sono sotto gli occhi di
 1410105175,1be48713a493cccca24b227a875e628e90217529f217970f0e738f07ef8ca21a,"Evoca una rosa che esplode e applica <style=Hint_BgL>Marchio di Rosa</style> al bersaglio. <style=Hint_BgL>Marchio di Rosa</style> fiorisce dopo che il bersaglio subisce 3 colpi critici, curando tutti gli alleati vicini del <style=Hint_BgL><customRichText(calcData,buff,2132402,param0,1,%d)>%</style> dei PV di Melloblum."
 1410106691,f0b190ab5c5c023c798ef7fb954f234fd7a161fe7eeed10add4eb61ebf63d0ca,Porta il camper al livello 19.
 1410109983,98b655cc4d96ff0b447cd9f668f9d39e2820b759b1067ebf11f636eacd774e63,Accessori per Aniimo da collocare nella tua Base.
-1410112375,43a31c2c6e9597cbcd3660f4207698712e8783cec80dd49881ff8d2c13d5b981,Raggiungi il livello Esploratore 50 e ottieni il titolo Viandante III per viaggiare verso le Isole Sussurromarea.
+1410112375,885ece320e7cb752354321cb4b240e014edfd63db44dcf68dcb106e7067a60ea,Raggiungi il livello Esploratore 50 e ottieni il titolo Viandante III per viaggiare verso le Isole Sussurromarea.
 1410115554,e9e59cb2772e9a5e88f6e6c2ffa0a1c504eb0bda03603c57c65bb6f91ec277cf,?(richiesto)
 1410118091,a04f1b428f350a4ae2d23a1ec8440d24f7d08b68061bddb063f3da6da765ed0c,Luminelle Alpha
 1410161967,dccb4df1570ec19e714488dfcb5d1dc932f376e3aa82288bc8e12b772ff5691b,Apri Mappa
@@ -65802,7 +65806,7 @@ Poi discendiamo di nuovo e torniamo di nuovo. Così diceva lo Sherro."
 1434049043,1645548f26c31a06f975ac51b2150e936e52d9a387a3020b661b8cb2070076db,Gioca ad Aniimo sul Cloud
 1434049265,334e77b5035aa43d025c5aee0daf6a52f50a0db47d4f36548105e341f2d8c581,Una manciata di sole si raccoglie in un bagliore radioso. La luce dorata scorre e rivela uno splendore naturale.
 1434056832,34074336090dfe92ef8b10e82ac586390df3ac9c5e5bc1f5246d09485f708330,Occhio a dove metti i piedi! Non cadere!
-1434065218,b5eea7dee04b19988e87c1ad1bb05128afbffcff1f25fe57874c2ff1b779a753,Note di campo sulle anomalie
+1434065218,5dc92d703f564422447afe281cc4582afa0ecdf6a4659d43587287bc3a1ec37e,Indagine sull'anomalia
 1434075628,5a5a510c68c852a85eac098b521eb02172f9e2ccd9669969b23c267e173af893,Usa correttamente i contrasti elementali
 1434077130,f81145a10718c4476f1cbc6c2138b46b8e4a279f2d50859a90a2405c469943e8,Dr. Lewis
 1434084250,10b91279262433d94b3d06838f67c4b9161a347b20103428cd3cb17c804bf4a0,Celestis
@@ -69549,7 +69553,7 @@ Ma c'è anche un'altra risposta. Rileggi le altre opzioni."
 1459142838,cbd5b7000c7f5b678dad3631c1365270a3c81fa8af8d38af28ca6684166c4a6c,Boer
 1459144230,1dbcdc1f74d3f37d335507002a91ebbadcde613793c1761fccbad8ef1e2cee58,Wendell
 1459145472,b0fcf0337c8d9a04478217d7bca65e8eb28bae54e35e854b56bb335707761383,Il ragazzo che nessuno ha scelto
-1459145576,8f8955f445bf52b82304fb39c8ad8dbd5cb8109147e6799403a89eac94d5acf3,"Il tuo cappotto svolazza leggero mentre corri a consegnare il prossimo pacco, carico delle speranze di qualcuno."
+1459145576,a0371ceefbee8ff73c8ed7435290197435d85750a299c531bf9df0f075442cfa,"Il tuo cappotto svolazza leggero mentre corri a consegnare il prossimo pacco, carico delle speranze di qualcuno."
 1459164185,01efed014cf6db668e490b36b5eeb1b5842c9379a297bc17dc3fa2a55460e742,Scambio Aniimo
 1459164573,d11427219e289be411624af0a5c0d077eda5e95c133b2a726c671117954059a1,Al momento è notte.
 1459168653,3d649f7eb5a5e2ca91b81a8f848d61e32a2022dbcc0f6d2bdc0c9e3646419023,Vaso per Conserve
@@ -71754,7 +71758,7 @@ Gli Idylliani si sono adattati ai loro ambienti e hanno sviluppato attività pro
 1474665772,5b268fe12673b6a3d02ee7bc3c01d05b2b51e0be6a9f4c8c3735ff48b5cb2511,Vecchi Appunti del Cacciatore di Tartufi II
 1474670620,7e94675ff2dea1166207244f07f92ed60b6e72bda7c1e68e92374eeb98516973,Helm
 1474674043,4a76f7d9ac0f0396d4c801736b94ecdd85d98feca81989bfacde7a3c3f6a90a3,Masso Antico_Torre di Spine
-1474680471,3426f2cdbac6df6a087344e843ae0d700ebabd4f213b3052a8869918adf0b4c7,"Gentile Esploratore, ti abbiamo inviato le ricompense della sfida a tempo limitato che non avevi ancora riscattato. Non dimenticare di ritirarle!"
+1474680471,7ca79663bd1aad09603a18980264f3e437c803d19e75320b10c63ea637fdadff,"Gentile Esploratore, ti abbiamo inviato nuovamente le ricompense della sfida a tempo limitato che non avevi riscattato. Non dimenticare di ritirarle!"
 1474705944,88993cce1e8ae33a4cc79148b7054a596cadc2ca536c8f2ba204ee2e2aa39a50,Oggetto Tenuto
 1474706780,0a76c3e95851024e06cdcb8a288119ccf509e9b2e89aedbcdb022037e2f1d09e,Quel faro era spento da anni. Nessuno era mai riuscito a ripararlo. E noi ci siamo riusciti.
 1474712769,449f5a775762cdc561ee231300af1b02be67c56b81e503058a1c777ea1dc8b55,Parla
@@ -72602,7 +72606,7 @@ Se la <style=Hint_BgD>perdita di energia</style> avesse raggiunto questo livello
 1480703494,23f59d35a0d58fb186bcf07e7f103f36eb49bdefc80c83d06fab9d881b7978ed,Hai capito che cosa vuol dire sentirsi soli.
 1480723465,f11b0b501b17cb0789292e20c6474dc78fbf59d0ba397a7e6455db18b1c51653,Terminare i preparativi di questo Raduno? Annullarli non consumerà un avvio giornaliero.
 1480723588,1283a66b1e1faf7b0eec49472f2156694d47b5047bf1f7aea9628ed6ff1cab36,"Ooh, calza a pennello! Splendido: ho preso la mia decisione. Arrivo!"
-1480730026,50a2bfa0c02402487bd2e415d819f828c18c86f9b1c7fbfd9f103449fcfb5c5a,Come conquistare il cuore di uno Skiffspear
+1480730026,c116f55cebea8783c0a7c9dd6842030702eefaafa2f540bc27a1e58e1fe61c6a,Come conquistare il cuore di uno Skiffspear
 1480746393,0673895c8fe286e7c386440a479ef8a4b232ceb18901fbc3670659da35363c83,Errore sconosciuto
 1480746678,bda94d3dce78637e7e47c7ea19824b93a643d023947dbf12ab3afc7032bb2597,Cenere
 1480760475,7840fa56190d88e913c61e83e63cfa71c1db2250c79a384f23d3c47afbed1121,In Combattimento
@@ -72817,7 +72821,7 @@ Benvenuto a bordo!"
 1482347047,d35fddda738ccf2a17a46a9cd886ffc55e41ed6f27494debc5b080f99f18f2ad,Vai alla sala
 1482348297,2e54fdb004496c74f5d0f89132e4a5b83bc33d12002bb251aedffc80943be891,Arrendersi?
 1482372792,55e954e5651059089b82087d5256206b2adcc6743409cd114c5327f76d2e8b12,Wuaa!
-1482375391,a2aef5145caad3b0ff9adcf0e3fa07e468715234c3ae6c00ac7f2edc9a6c6d07,Premi #kRaw/GamepadSelect#z per inserire qui un messaggio
+1482375391,23c6797eef7054061478934937c23dca29496e48b43d854e9ea8a574386e2167,Premi #kRaw/GamepadSelect#z per inserire qui un messaggio.
 1482388933,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1482413007,08956ae27c70201b6c0f19e5ae548b6cf867c73d91536f828c7c46bc6c0da1bb,"Tralci in ferro battuto si avvolgono in una cornice elegante, intrecciandosi a veli di seta bianca come neve. Sembrano nuvole sospese sopra un letto di sogni tranquilli."
 1482415545,739061d73d65dcdeb755aa28da4fea16a02b9c99b4c2735f2ebfa016f3e7fded,Caroline
@@ -75860,7 +75864,7 @@ La terra, a sua volta, accoglie a casa ogni Aniimo."
 1503159583,b203552f40ab2c2e74c96e53785de21904a7e62e9bd037d205791832cbe64c73,Pozzo (Livello 1)
 1503163748,9fa4ec265559c8a8058d89372c3e016334c0ff51879dcc75e829113cba7eb345,Squadra Aniimo
 1503164408,3b4cd09f185d6d9ede893db0687dd55e134aef764064d0be31ef7950a1a64a7c,[Sotto la scogliera del santuario nella Forest of Falling Stars]
-1503167851,57ffa00b5cf172e24ca55edb60107980c9e8c71ea9ccc78382d46c37585e485c,Cofanetto regalo avanzato (Xbox)
+1503167851,a8546557e88df1841b6b96df4d7548bb0c2b30c42b2fc41cba1de0668667135e,Cofanetto regalo Edizione avanzata Xbox
 1503180760,369b258540d28a2ce067b31cdbe42eb289b415832e91362b3ec786762c96d8d1,Nuova abilità appresa
 1503185413,40acaa498dc0e55c280367ba97e3877b4473d0554accbeeda992525fbfba6b75,Sunia
 1503187515,2bf0d061c32c791ab02b17ee54d3daf4d7c13405b03f38dd24e5bc6fbc80e2cc,Accessorio del personaggio
@@ -76906,7 +76910,7 @@ Quale bellezza ci attende davanti agli occhi?"
 1509973627,91670b4bd3acce090b892c9671edb3d12938a35a20475916691f58b37c0cc264,Esploratore (Segnaposto)
 1509993846,4d52427c8069f7495c44da1314794804936d13bd64bfe8aa2bf78500709c4496,Impatto Elettrificato
 1510008166,6fc0a539f09753757775865dbce45aa04acf9a3335cdb26c8d462b13a9639bdf,"Apri per ottenere casualmente una delle seguenti <style=Q_5>uova di Aniimo DPS perfette</style>: <style=Q_5>Uovo di Stellarys Brillante</style>, <style=Q_5>Uovo di Scorchhowl Brillante</style> o <style=Q_5>Uovo di Irisal Brillante</style>."
-1510011845,e533b4efe4ccae3676afaab4ad0c7f9515098320a0117072b38359dbcab8657e,Si ottiene giocando a Operazione: Furto di uova
+1510011845,c1468c0c621538dabd311e335146a8eb9bfc517aec55efd84814df1bc0eb5579,Si ottiene giocando a Operazione: Furto di uova
 1510012054,43006fbe12c8987c12b0f86d56ff5adf4a5e061586f4c18670509ef918c5c350,Evento di rischio
 1510014899,0a99b02f77f73f90ad239dd94de14a19b2a92b52876ef31dbabc20a058c75237,"Devo andare, ma torna presto a trovarmi!"
 1510018989,2299ca4b09752d816e615dc46a673db15d3188c7b9d19bad3caed3b8efa13bd6,Evento Controllabile
@@ -79667,7 +79671,7 @@ Lanciare con il tempismo giusto aggiunge <style=Hint_BgL>1</style> carica extra 
 1528621064,dccb4df1570ec19e714488dfcb5d1dc932f376e3aa82288bc8e12b772ff5691b,Apri Mappa
 1528624427,e5ca9287e2a6ebc0b90ab148e4c9801e8383f32cac002996a6bd3907795e54b5,Lesha... È lo stesso Lesha che ho incontrato al vulcano? Allora era solo un piccolo Tempecho. Come ha fatto a diventare così?
 1528634683,eebdd24a77d9ad32222660c07777163bf5f6732df2b172351f3f8d5783e4f529,Conferma
-1528647218,d78c7a2833d2f84090179f540c1953be757ede1d44c3737572a34a922935c4e2,Porta il tuo Camper al livello 15 per ottenerlo
+1528647218,4e029a84d17f1937a273333703928852cab536f3203b396bfddb23045b21e70f,Si ottiene raggiungendo il Livello 15 del Camper
 1528651106,ed077f3d8125d60dca1979c7133601bd187d47c73ed9975028f677e49e709942,Apri
 1528652575,f5f5690b0ecc41d3ffb099de27cfbdde6e2ab3c0b1a821cc6da487816747adf5,Requisito
 1528653000,d7178f50225ea4cacae258093243b29aac1b64ffd40f485404711cdd541bffe0,Letto Nimbi
@@ -81328,12 +81332,12 @@ Che cosa può essere successo qui?"
 1539591511,e72e580af6878291ce8ca5c272d350c482f85643b534028929cda3cbb618cf51,Passione Nimbi
 1539619649,b47a7d348aa836e8cf7a4363546b7be2d80b2e21af3c8081fb07a0d5f813bb18,Fonte oggetto (segnaposto)
 1539625381,369560db0357d647955da7efd50e70c1885405dc2e45fd07f9c2964897fbe84d,Tutte le precedenti
-1539630838,69b64d49446ca3e82ee1eea75c47512096711ce6b684bf171f518cff11146cf5,"1. Durante l'evento, ogni giorno alle <timeAutoChangeServer>4:00</timeAutoChangeServer> si aprirà casualmente un Punto Regali, in cui apparirà un solo tipo di Aniimo in tenuta festiva. Gli Esploratori possono visualizzare e seguire il Punto Regali del giorno nella schermata [Doni Stella Gelida].
-2. Catturare un Aniimo in tenuta festiva o raccogliere Uova di Aniimo festive in un Punto Regali fornisce [Fiori di Stella Gelida]. Esiste un limite giornaliero di [Fiori di Stella Gelida] ottenibili tramite cattura, ma raggiunto il limite puoi comunque continuare a catturare. Ogni Esploratore può raccogliere un Uovo di Aniimo festivo al giorno.
-3. Se tutti gli Aniimo in tenuta festiva del punto del giorno sono stati catturati, riappariranno dopo un po' di tempo.
-4. Catturare per la prima volta un Aniimo in tenuta festiva non ancora registrato sbloccherà la relativa voce nella [Cronaca Stella Gelida]. Raggiunto il numero richiesto di voci registrate, potrai riscattare le ricompense dei traguardi.
-5. Catturare un Aniimo in tenuta Stella Gelida conferisce l'Aniimo in Forma Base (senza Accessori) e [Fiori di Stella Gelida]. Gli Accessori festivi possono essere scambiati con [Fiori di Stella Gelida] nel [Negozio Stella Gelida] o ottenuti dalle ricompense di avanzamento di [Celebrazione Stella Gelida].
-6. I [Fiori di Stella Gelida] ottenuti possono essere scambiati con ricompense festive nel [Negozio Stella Gelida]."
+1539630838,6d359a8edb9f3d089e0a278066d443e14997a0093eef7f66c010187ab08a1adc,"1. Durante l'evento, ogni giorno alle <timeAutoChangeServer>4:00</timeAutoChangeServer> si apre casualmente un punto Doni Stella Gelida. Quel giorno vi apparirà un solo tipo di Aniimo in tenuta Stella Gelida. Visualizza e segui il punto del giorno nella schermata Doni Stella Gelida.
+2. Cattura Aniimo in tenuta Stella Gelida o raccogli uova di Aniimo festive in quel punto per ottenere Fiori di Stella Gelida. Esiste un limite giornaliero ai Fiori di Stella Gelida ottenibili catturando Aniimo, ma puoi continuare a catturare Aniimo anche dopo aver raggiunto questo limite. Ogni Esploratore può raccogliere un uovo di Aniimo festivo una volta al giorno.
+3. Se tutti gli Aniimo in tenuta Stella Gelida presenti nel punto del giorno sono stati catturati, riappariranno dopo un po' di tempo.
+4. Cattura un tipo di Aniimo in tenuta Stella Gelida non ancora registrato per illuminare la relativa voce nella Cronaca Stella Gelida. Raccogli il numero richiesto di voci per riscattare le ricompense dei traguardi.
+5. Quando catturi un Aniimo in tenuta Stella Gelida, ottieni l'Aniimo in Forma Base (senza accessori) e Fiori di Stella Gelida. Puoi ottenere accessori festivi spendendo Fiori di Stella Gelida nel Negozio Stella Gelida oppure riscattando le ricompense di avanzamento di Celebrazione Stella Gelida.
+6. Scambia i tuoi Fiori di Stella Gelida con ricompense festive nel Negozio Stella Gelida."
 1539641900,5c58f399546447463706fd8299ba74df96f1f5274d835fac45666331f27ca690,"Eh? Qui c’è davvero un <style=Hint_BgD>Tromber che compare nelle giornate di sole</style>! Se non avessi controllato MiMo così spesso, forse me lo sarei perso.
 Molte persone che studiano gli Aniimo sanno che i Tromber sono detti <style=Hint_BgD>""Cantanti sotto la pioggia""</style>, perché di solito compaiono in riva al mare solo quando piove.
 Questo, però, è speciale: se ne sta al sole.
@@ -81406,7 +81410,7 @@ Quel Tromber sta volando da questa parte..."
 1540143573,c842a21018b3fc25b167269965b16cf8b66d26754e2263c01d1c4b50870aebc4,Peperomia a Foglie Cuoriformi in Vaso
 1540148337,d6ff68f584c2e1f06fc61f39cbe6aac5885e2470431d3f71f97896acd95a844a,Un soprammobile per decorare la tua Base.
 1540148548,b4401989c2404670aa70ca9a716ee95f7feba43dfa0a54f81b1645d5e670376b,Diario del Vecchio Marinaio
-1540150071,e10ae990740118886b011c218c7d0777c5c203954e0038747965ddbe5aea1744,In precedenza
+1540150071,7f539a9ec6a8d4e39c6f6ed40fb32502ef5800088f73d1e0620defadb9e96103,Più di 1 settimana fa
 1540165550,f6d0d9971d93d8f79f6dc279dc5b1b0d2e5bf4798513e152f0c2fd7fc347b21d,Thesseo
 1540170255,b5571813b05843480cda9719706ba1c883983ce81d1e140e89d21d7e5579a1e4,"Silenzioso e invisibile, nasconde un bagliore ribelle."
 1540172909,4c78561787e0530b91d2f2f9f11c8ac8af8fad741a0ab92043f26789b5973876,Una vasca da bagno così spaziosa che persino Panpanta può distendersi completamente e concedersi un lungo bagno rilassante.
@@ -81673,7 +81677,7 @@ La precedente Interconnessione Olo-battaglia si è conclusa. Le tue ricompense d
 1542041095,f1036c34d9d8ba574c163f524f7611a72858498a173fb8b08c9890793ad507d3,Consumalo per aumentare del 3% i danni magici di tutti gli Aniimo in formazione per 10 min.
 1542056443,c4f73add91fecb73b0d639c045305cb199e85a1764d847aa6590a9cff6a91ac6,Ji... ji-bip!
 1542060586,92479dbc3e98960e41f0162cd6994399b8781f73a5361b11dc3e5187fa109514,ProfileTimeline automatico
-1542066153,cbb2e150cc9e6b32a6be04aeef97bb5202256c0fb5ea90feaeefd44b4a3c8f68,Questo evento non è attivo al momento.
+1542066153,2c23f023858b5ac9681d07f0e7110fd855a85d89cef01573c41659c26d711926,Questo evento non è attivo al momento.
 1542073120,4b3183146fa37909e766551092bfc4ad37ac1d7472bc42291f4cfe005d674aad,Grazie per aver apprezzato così tanto l'esperienza: vuol dire che tutto il mio lavoro è servito. Ho deciso: resterò qui ad aiutarti.
 1542081049,97ed5f2f4929bc624a70b79a07b04f30319b7dc69239ca50088119494349e14a,Ordine di Emergenza
 1542082311,63704e5863b0e3771b881338cb7d0f5cd889a0f7d4acd08178b80664b198cd89,Elena
@@ -81810,7 +81814,7 @@ A: Completa entro 35 secondi"
 1543077793,8ff648673d7673e3681991381f429247264bf09f0484fdd38f6cb16aefce5352,Guarda quell'albero. Non sembra che ci stia osservando?
 1543084527,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1543095473,4e6c09ff005dfe8608bf3c0fb89d9d2126a75f409b696d4a4f0cb9950550885d,Come può questo ragazzino...
-1543101646,56950138d0bba1654051d6997bc4816a42ee0085c268ac0c1ab2316c83a4b91a,Conchiglia
+1543101646,0a72f2b70bfb113cd39529d2310d14076157b3563191119a9a32b81b46b7abc9,Conchiglia
 1543104574,bb1f61f68924671f10fa083a7694800fdcac566809a3cf30f0be7f2f6d645659,Foglia d'alga essiccata
 1543105783,d428500e55e7c374da0b35bd0f676238039efc42bda88541cdcea6d2a06551a8,Robot d'Attacco
 1543106746,b4626a6fbbfaa764d7529b8d6484e6eb2fd8f86cd7d32788df4a2b791805901f,Usa per testare informazioni frammentate.
@@ -84805,6 +84809,7 @@ Dopo quattro o cinque... o chissà quanti giorni e notti, finalmente evolverà!"
 1562708127,c78054582e89a9a7d8cdf08a74f1b78f2f158a338703e9baf1ed56ef0104e738,Lancio
 1562710006,2160558e8649e30c392fc7a66c97792445f705a6e79dd691d0bac49247bc71b8,BINI #9
 1562717267,6c73a2514ee43436189d3e52f85114031e4383ea6a4dfef75de16630b13012ce,È disponibile la cronologia degli ultimi 6 mesi
+1562717578,db2e8deb7210685fd36e9fa5f1e1029e8d65d54f576bd132b051caf70d66cb30,Nemico avvistato
 1562721357,fb4855b57a055698402946b8cea61d1c71a69db0aa545abc49d41004d359c0ef,"Gli ingredienti sobbollono nel vapore, amalgamandosi e depositandosi gradualmente. Dopo una cottura lenta e prolungata, tutta la loro bontà si concentra in un ricco infuso. Porta il camper al <style=Hint_BgL>livello 12</style> per passare all'E-Mode."
 1562726236,cc8355e17db449ac4c234e96f8d5bd75e229b541fcdd3d2e9e9095a9539abd15,Bouldus Anziano
 1562731242,dd985098c8aa78ac3a9fc225352a219839e021f615196d508267622dd7167650,<color=#F67774>1</color>/2
@@ -87026,7 +87031,7 @@ Forse era davvero un genio? A Bloomville, la gente iniziò a chiederselo."
 1577923318,c1030b23de58382e93ca7e168f9d8f877fb9a4349cf44bd4c6309020607a7791,Rianima
 1577928459,c9895fefdd99e0770c8661ef046813b8d69c572a02950abe902194ac6912e037,Server non disponibile. Riprova più tardi.
 1577942926,a536f5002c1c8f3fb4d68a896d1a3ffa7d2e2ad6c4d6a325b30372b1af18d6ca,Kiki
-1577950028,cbe4fe01cd85ad61f77f854a0d348383ed84cccab9f0402a485378a0fa43df0c,Fagiolo di giada dorato
+1577950028,398b1f8f934318b34338f6b6339f601efd2bb881641c7050fd3adc7ca800a28d,Fagioli di giada dorati
 1577951726,93e0542b2f01941ffe9fcc18e93e7f66dc3e7464622632718d2e0408142ec4e3,"Piccole caramelle ottenute dagli zuccheri naturali della fragola, che racchiudono tutta la dolcezza e il profumo del frutto."
 1577959296,b5f80e33baae5b2fb2d896c93bd89cdeaf14e7ebe529bd2469d4731a85674846,Camper Lv. 19
 1577962600,98430091fdac6f95625a3f81f43804d628dce29fe7e6a924846ce14c728f21df,Sconfiggi {0}/1 Aniimo con Dazmand in squadra
@@ -88868,7 +88873,7 @@ Anche i tratti sulla tela sono diventati più marcati.
 1590255235,0a24c31d8dde490069efc69a83bb747e9af6f9bdf56a34a68e5061fc5c7001d8,Varie
 1590259765,1593295d12b16a74cce0f734802044442599961b77c3fd61a383d57fe92bf0c5,Luminelle
 1590263550,b0a94430038daff47dc7f9fcdb03ac4fb3ccf29b06d5b69b1f0c141b4c22bb20,Teletrasporta N volte in punti casuali della scena attuale
-1590268873,d41f41b07d3d0a97bd01faa0fc66a88717b83f4feb5f5ba5d967c29dc4b1b8f0,"Indovina l'Aniimo, il programma speciale dell'emittente Gemini News di Astra, è ora in onda! Indovina l'Aniimo sullo schermo per vincere favolosi premi!"
+1590268873,7091e80ac7d8206a4fded1efae3875890febd631d57a5f65f4c987c86aa293ee,"Indovina l'Aniimo, il programma speciale dell'emittente Gemini News di Astra, è ora in onda! Indovina quale Aniimo è sullo schermo per ottenere un premio!"
 1590288730,7b2730968c19b6ff18460cc76d60b1db743d0c7da5c550a62ae4baf2f49dbb64,—————...
 1590295804,d5ec0f1cfa630609a9c4b7719cb21783e9de1599fb8d61c52b8bce567d8b3bbd,Si sblocca ottenendo questo Aniimo Prismana
 1590311322,a83f4241e51afd8aad7432338bfd02e7bba52c4b6a7521a6def3a2ee8e9c3ea1,Awen
@@ -90389,7 +90394,7 @@ Nota: a me e a Joss comincia a mancare casa. Una volta finito il profumo, vorrei
 1600808944,2b558a5704f4dd4c501b49b0411684e3efe785535612040fd329a8eb440d1f4c,Accedi 3 giorni questa settimana
 1600812263,449f5a775762cdc561ee231300af1b02be67c56b81e503058a1c777ea1dc8b55,Parla
 1600821349,5703844a4768989fea0a7acfb7590dac0d3c655d64878ec803ce6fa1c3396e22,Garanzia di teletrasporto
-1600824698,a671d6f0a89cf0f510a460dfc31e78648b577980de0d3b1e4bd10b710d5012fa,"Hai fatto un ottimo lavoro. Tieni, lascia che ti sistemi il Caldo cappello invernale in pile. Ora riposati un po'."
+1600824698,d881fc9b18cae15c2d5e302b88b242343892f6db30f7550bbf1d080af7d49fec,"Hai fatto un buon lavoro. Tieni, lascia che ti sistemi il Caldo cappello invernale in pile. Ora riposati."
 1600825823,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1600837507,dab930550206790a57d7d28fe09e97b5393eafb5d4c428b9380994b4f6ad8fc7,No! Come potrebbero questi sentimenti essere inutili? Stai dicendo sciocchezze!
 1600864012,9ff6de267b196146867adc7ba5737df9a052d2617cfdaa8701fd07a31d7431cd,Non avrei mai creduto che qualcuno avrebbe osato mettersi contro di noi Whirlbite!
@@ -92695,7 +92700,7 @@ Se ti interessa, vai a dare un'occhiata."
 1616160372,b03644e865a27636ec8c533046c45e26ff554303381fab31702d56b4e0ede099,La luce del sole si riversa dall'alto e una brezza leggera ti accarezza i capelli.
 1616160973,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1616172733,01f502f4296c893a90fa2dc2fba06bc141b42ff298acbdd0f679a981f946e345,Copia il Link e Condividilo su:
-1616173677,581a5fdf89df1ea07ceadface4bc88c7048303f23bb214c1cf6249e53242a9c6,Ottieni il titolo Viandante III per viaggiare verso le Isole Sussurromarea.
+1616173677,6288781c4dd684c0e467c60dd6de45b48b1017ae2bcf68bc269d14d3c22f74bc,Ottieni il titolo Viandante III per viaggiare verso le Isole Sussurromarea.
 1616174089,d4e87b7c87dcbd225a93ea18aa490e429b140c67dbbb5a7db270228f5de25a48,Quella sì che è una foglia enorme. A quel Bubbeep potrebbe piacere...
 1616190162,14390dd842bdacf4eb1dbeec5bc53d4eb8d4e14826fe046c2601b5f814ea86ca,Thornblade Anziano
 1616202618,d549cd837e82a4a636223b085227df8238ca0af4ef52d794eb8dbda47156dfee,Hahoo! Dev'essere Starry! Sta offrendo qualcosa di buono a tutti!
@@ -92896,7 +92901,7 @@ L’anziano Jaeger e tutti gli altri dicevano che era la mia vocazione."
 1617477140,7677b1e5d01739b04740ea6ad72c42ec0927f75e9b8287a6006619cdc2355646,"Finalmente lo capisco. La perfezione non è fotografia.
 Ciò che conta sono i capelli spettinati dal vento, o un Aniimo che starnutisce a metà scatto: quei momenti caotici e irripetibili sono quelli che vale la pena catturare."
 1617479401,36414732473f01aad6e273bbf1debd05a92e810b20de6ac9869e7508212a884f,Cattura {0}/{1} Aniimo
-1617498436,1e48cdc4b66e103cad528514e3cf73993742b07cce7e13b9580297e3f7cb41ff,Pouchwisp è entusiasta di te! La sua Benedizione ti permette di trovare più tesori nei Forzieri.
+1617498436,9758538073024b932c7096734f05626d6a9be7b85517d3bdfb95a7642998397c,Pouchwisp è entusiasta di te! La sua benedizione ti permette di trovare più tesori nei forzieri.
 1617504954,84466a8fad3b03a2f8fb4f966fd6c19d22474e141e122b48551e9a51064034e3,"Cavalca la corrente, domina le onde."
 1617505035,08a9683b321146e5767ed4e7c9de76da222f499a3ab3d4ddb01de11f5df253d8,Si sblocca quando il tuo titolo raggiunge {0}.
 1617514627,35ed09f692203dd985281205a7ef02d040bf299eeddd69f2db5febbc879683ba,Cavaliere Drago
@@ -92913,7 +92918,7 @@ Ciò che conta sono i capelli spettinati dal vento, o un Aniimo che starnutisce 
 1617587569,b8e6e38bf6a2368ac4b64b2b97ace5891a5e57c44662da232079319ae76bb113,Delicati motivi floreali beige e allegre impronte di zampe si abbinano in uno stile caldo ed elegante.
 1617590487,b09347e071dfecdac9d51514d93c81c45e287242bcfd1e535cca6fbaa96fad3d,Aumenta del <color=#d89c28>5%</color> i danni contro Alpha e Omega.
 1617594054,58f99e41577830582b1dd628695f99a92cf32322aed222be733cc7bd9e695251,Acconciatura
-1617602439,0a6a0daa489e7523551cea3c5b3f19adac510097b8946c6aed21b0ef2fdacdc2,Cattura 5 diverse specie di Aniimo a Icewind Coast per ottenere un Distintivo di Bronzo.
+1617602439,5bd7ffcef4e9152c53d0256aff3f97114a6c40781d2b46f3bf99657d4b28ac5f,Cattura 5 diverse specie di Aniimo a Icewind Coast per ottenere un Distintivo di Bronzo.
 1617612808,356db959dd4d7204bb4ebd21ddc19bfdddeb0382fab20330f5023670af41dedf,Tressix
 1617618977,5174dd65cd2732b555126523ce0f74642d0a4cd7e06ba740c17e43cbe3a0ccbd,"Gentile Esploratore,
 Congratulazioni! Hai ricevuto la tua ricompensa dall'evento Vantaggi degli Internet Café di WeGame. L'abbiamo allegata a questo messaggio. Buon divertimento!
@@ -95014,6 +95019,7 @@ I ricordi di un Morphling sono custoditi nella maschera, quindi a ricordi divers
 1631458916,a2eddcfc11006b56829bad41de047fac318e0e578444c0379560b2b14daf19a2,Esci dal vocale
 1631470229,51ac0b6fd97635ee679f0c651f4c1944f0aa8c351e86f753f93d053cb9584b86,Se solo fossi uno <style=Hint_BgD>Stroop</style>. Allora potrei andare ovunque...
 1631474864,8d9bb273243cab0d537725f7e6191c259d3653ed434f2ed0eaee303cbe6fbf9b,Alcuni <style=Hint_BgL>Esploratori</style> dell'istituto si trovano in tutta Idyll. Sfidali in battaglie in <style=Hint_BgL>Modalità Sincronia</style> e sconfiggili per ottenere ottime ricompense.
+1631478386,a1cbc5ba667864f3da92d3a31b5d9650980c3e0b8c7673ae36bb2085c309a415,Andiamo qui
 1631504002,6aa72a4f7f8b16a3c51b9d00887dc6c2b7ccfdb350e11c02068a31e2d71930d4,Legame del Cuore
 1631512069,38bc9e86c3fadce92db981afd3f27348abd9c6f22f5d954c947a1106361f468e,Zampa Anteriore Destra
 1631518570,08a6f96bdb66337ba3550e1ea2b6849c640d83af236b8d84d90cc75f370db60c,Permette di cambiare il meteo in quest'area.
@@ -96714,7 +96720,7 @@ Mi dispiace davvero: i miei grandi amici sono fatti così. Un piccolo errore, e 
 1643033404,6c569246c1422208406a835935067c04f7106e59c6be2efd89c624b3259960b1,"Se riesco a sentire altro, potrei ricordare tutta la canzone."
 1643042050,fc4a3bb2ee6d362dc072fc3a8120f9d172974ff96cb4ebcb907782c220171f7a,"Ottimo! Oggi siete tutti pieni di energia! Tu che sei qui da poco, niente paura. Stringi la tua ambra e stammi vicino. Si parte!"
 1643056742,f6d0d9971d93d8f79f6dc279dc5b1b0d2e5bf4798513e152f0c2fd7fc347b21d,Thesseo
-1643061506,d2d84ca0baa17b780dc3cef04935efdef67dd544fcc62080ae27d85631a908b7,"Probabilità di “Splendore di seta”
+1643061506,0889b25222425a76456ef4d43cda283952fb686cf21225159d4590ec289212a6,"Probabilità di “Splendore di seta”
 
 Probabilità degli articoli limitati “Splendore dell'Alba” di questa edizione:
 
@@ -96742,7 +96748,7 @@ Un duplicato di <color=#e49b43>“Splendore tra le mani”</color> si converte a
 Un duplicato di <color=#e49b43>“Luce dorata del sole”</color> si converte automaticamente in <color=#e49b43>“Splendore intessuto” x5</color>
 Un duplicato di <color=#e49b43>“Bagliore solare”</color> si converte automaticamente in <color=#e49b43>“Splendore intessuto” x4</color>
 Un duplicato di <color=#e49b43>“Passi al sole”</color> si converte automaticamente in <color=#e49b43>“Splendore intessuto” x4</color>
-Un duplicato di <color=#e49b43>“Splendore dell'alba”</color> si converte automaticamente in <color=#e49b43>“Splendore intessuto” x2</color>
+Un duplicato di <color=#e49b43>“Splendore dell'alba”</color> si converte automaticamente in <color=#e49b43>“Splendore intessuto” x1</color>
 Un duplicato di <color=#e49b43>“Velo stellato dorato”</color> si converte automaticamente in <color=#e49b43>“Splendore intessuto” x2</color>
 Un duplicato di <color=#e49b43>“Riflesso radioso”</color> si converte automaticamente in <color=#e49b43>“Splendore intessuto” x2</color>
 
@@ -98363,7 +98369,7 @@ Avventurati in Idyll, cattura Aniimo e diventa un <style=Hint_BgL>Esploratore</s
 1654098224,db70e4dc7686b480940309004c3ff615d81e57540bc88a676d7599b767a4045a,Perché hai spento le torce! L'atmosfera era perfetta!
 1654103670,7caeced3da0f64057f23666315c26f3cf91a9df8f6df7027512c603c8caf84d2,Stromp Omega
 1654111623,c25faab79e1eb3a5f3644d7d576ffe2c302ecc5afbbb2946ac091c242f3d5705,Calzini
-1654112336,a4a86b75db70482dfc1ad3ee1c12815cdee8fa5aa416809e8638d46129cfc2e2,Richiede il Livello Esploratore 50 e il titolo Viandante III.
+1654112336,e8a586c853db0d687814aa124fad1a88489d28005a4cf73351a559b68fea8fde,Richiede il Livello Esploratore 50 e il titolo Viandante di grado III.
 1654119981,f0eb7d71a190d8c6c2971d849310d3267fd6e32b7ae589d10620675c4af5309c,Avete preparato le ghirlande per il festival?
 1654122051,0e1555db90ba207915ed0a69efa704a8c038c1fa94e2a1e4b796482b3eb006cb,Una pianta per decorare la tua Base.
 1654123570,9d3cab2b5efed4eaef42a707dbc813da2ffad53220aa713b5f3c950596fe35f5,Concentrazione
@@ -98839,7 +98845,7 @@ Per restare vigile, prova a usare Aniimo capaci di <style=Hint_BgD>purificare o 
 1657242307,1c270d9338dd80120c08a2a239e44e295103b97a0dc17ddb05173f680e107a5b,Stanno scattando foto■■La fotografia è un modo per salvare dati■■Allora perché continuano a scattarne così tante.
 1657247657,83a96f866336635da6d132e39f561951dfb727603ccaca4812cfda25d404f514,Aello
 1657262476,9bb0aacc6d51f1408ed983b84c42e941fca204de70ff5595a4d1b7cff8b22815,Testa
-1657264031,9bc1786669c912c6720f1ce6ccc37791d872d89ad6af8244589f4a1835b1fdef,Una base in palissandro finemente lavorata dona agli spazi tranquilli un tocco di maestosa eleganza.
+1657264031,3ba2c9d22c03885c8d55c7c25b1d2ffa5cb5a394c835a1de606556997784bc23,"Il pregiato palissandro sostiene un design elegante, donando agli spazi tranquilli un tocco di maestosa raffinatezza."
 1657265268,52e7cdcd0d58cb990762765fb9d21f6e835512a3c9439dbad9b73dffe2c7733a,"Oh, il corallo si è fatto male?"
 1657280619,dae0704132d287f9b0c5eeee2e5a62ed3bfc3c595ba46ca228934f27e8e4dc9c,"Per favore, vattene da qui e lascia lo stagno a me!"
 1657282041,f4d1a508f242126e112a0f5101b43df1e4ec2a54d3fb39054ee2e7bd53fe2aff,Oggetti Aniimo
@@ -99835,7 +99841,7 @@ Mentre sei in aria, premi di nuovo il [<style=Hint_BgL>pulsante di salto</style>
 1664378596,a64210e7b454a67b32f602eadb818ad67f4ff3fcad7d0dab576c84b2fa1bfe3b,Uovo di Infergon Prismana
 1664397933,1d71334382da78a20858389833064296ffeb0821bdf3fc777a544d48dd44ee70,Non è chiaro? Allora te lo spiego di nuovo.
 1664401973,cc80f8e73e2b5d8a048e6258ed2d7677ceb3b6d7c586fa27fdd5312601e6b097,La valutazione del titolo inizierà alle {5}
-1664406687,713fac63544956aed7ce350f0107697917b8f0dafcb2a91f0b19391402fd7eb3,Si ottiene da un evento a tempo limitato
+1664406687,b1464a3131c66e281b7dbd48e341e779b05a3be5398ec982dc71d010b74aabad,Si ottiene da un evento a tempo limitato.
 1664407938,8d2b01f16d6c5b3a03bc874223c482218bef8bdef031b0e4e34d395552399045,Cornet Soprano
 1664411918,b0bccd0b1a3e53c729adc4f383c87a96f73a330e3bd649e4d61ad3f42e671b02,Hummin Peculiare
 1664414026,d47f27de356114a19eb1666671afbed8a9b47e88581f25d3db12f3106b708ca2,"Vagano per i campi degli altopiani con criniere rigide a forma di foglie di sicomoro. Le foglie ondeggiano libere nel vento, frusciando insieme alle loro voci roche."
@@ -101869,7 +101875,7 @@ Bee, bee... I Nimbi si crogiolano accanto a te al tiepido sole di mezzogiorno, p
 1678152343,cb6b23f533bc5f16a7ea713906f340689fbe48792dde2531356826230f94bdf6,Joff
 1678160227,82aefb73373c35601c44639fa8142f2755e7cdd65137c8594acba3fe46bedd45,Doo-doo-da! Doo!
 1678164652,fb88425e392bddaa68cd5b3b27ac15244499fb29a88720a5520eca71b2c8a6dd,Usa Ora
-1678166662,aa36d132ba048b44af43876fa71fa100dd4158fa8355508f85d1fbaa01142df8,Acquistabile dopo aver consegnato le Acque dell'Etere. Raccogli tutti e 4 i Frammenti di Conchiglia e vai da Belice al termine del Festival Azzurro per ottenere l'accessorio Conchiglia delle Maree.
+1678166662,3890394ac79fec7f3f180c1752cf3a938fc483d354720c88a661535acd48f82d,Acquistabile dopo aver consegnato le Acque dell'Etere. Raccogli tutti e 4 i Frammenti di Conchiglia e vai da Belice al termine del Festival Azzurro per ottenere l'accessorio Conchiglia delle Maree.
 1678166799,dcc0a3762f5fb7217cd88c72358e7b7960d171ef04e040bbd3445855fea1af33,"Per completare il Pellegrinaggio dovrai raggiungere la vetta. Più sali, più la neve si fa fitta. Lassù si è congelato perfino il tempo. Perciò lo chiamano Pellegrinaggio dell'Eternità."
 1678168921,c4838a123d0b6832e3375d18fc29daaa6dedaa5d4169ced848b5cb161fb7cf76,"Ottiene uno Scudo di Fuoco pari al <style=Hint_BgL><customRichText(calcData,buff,2167401,param0,1,%d)>%</style> dei PV massimi per <style=Hint_BgL><customRichText(buffConfigData,2167401,duration)></style> s."
 1678180407,13dbc5ab41a99b5e5432d5e54fdf2bb7f294d78b1ed1c0a6ddef0fca2688f427,[Manuale Compagni] Recupero Ricompense
@@ -104066,8 +104072,8 @@ Aumentato il <style=Hint_BgL>limite sul numero di strutture funzionali</style> c
 1693425686,3c2bf120ec7f7e8da85d01cd3d94915716739b91c54d291fdba4e830afdd0255,Battaglia ad Alta Difficoltà
 1693429357,120ca05f9fc041c87bd1eb51a6271113ea56657ba59d3684394786bd6686ab40,"Manda, Manda, e se invece scrivessimo una poesia sugli Shelly? Quelle sono stelle che possiamo toccare per davvero!"
 1693443048,0468fd77722ffb1b599fb5071723270fe894702a8f5247846deee394b4ce7c95,Ne mancano solo due! Segui la corrente e continua a risalire!
-1693450028,58a4a596537ed1ff4204a5e1a0223c503800c1f7f1680bcc652408e0be87fa7a,"Segui la Guida alla caccia ai regali di oggi per trovare l'Aniimo Frostfall!
-Dopo averlo catturato, riceverai l'Aniimo in Forma Base (accessorio non incluso) e [Fiore Frostfall]. Gli accessori del festival possono essere scambiati con [Fiore Frostfall] nel [Negozio Frostfall] oppure ottenuti dalle ricompense di avanzamento della [Celebrazione Frostfall]."
+1693450028,af6d6bd88554439a34bbf137d5d30e2ff2a2346036ea9ee861b6e24d2dca046c,"Segui gli indizi per la caccia ai regali di oggi per trovare gli Aniimo in tenuta Stella Gelida!
+Quando ne catturi uno, ottieni l'Aniimo in Forma Base (senza accessori) e Fiori di Stella Gelida. Puoi ottenere gli accessori festivi spendendo Fiori di Stella Gelida nel Negozio Stella Gelida oppure riscattando le ricompense di avanzamento di Celebrazione Stella Gelida."
 1693451199,66e45d32c2a5c3384b5ee2fd9822a528b3f30682ae1a955cade8f8164f9d788a,Fannie
 1693460653,7fd1d3ca98c034317f2c458aada76a26c57f6485d6b1743b528556420c44e11e,Non è permesso! L'Ispettore Fentuft dice di no!
 1693463039,ceaad6c48ec5204213837ab0dcc80063f7c75da5cebb8b6372381c8f40be8914,Turbo Boost
@@ -104766,12 +104772,12 @@ Il <style=Hint_BgL>ghiaccio galleggiante</style> offre <style=Hint_BgL>punti d'a
 1698161072,a60d00981617e7ab22acb7e697aa8bace18c88768ad65b6ae33c127356856d7b,"Pannelli obliqui beige rivestono l'interno; l'esterno ha una finitura liscia color greige, inclinata su un lato. I toni caldi e discreti sono semplici, ma tutt'altro che banali."
 1698168620,932e48abe2e49a098533a087ef6f65733c744b6c4bb6f7c68abfff7c5815c35d,Manuale del Compagno premium: livello 93
 1698182195,372e10f66a5aec30ddaa57966a34968c920f96c9c23b6e8d6b98a35d15d3884c,Emberpup
-1698193089,69b64d49446ca3e82ee1eea75c47512096711ce6b684bf171f518cff11146cf5,"1. Durante l'evento, ogni giorno alle <timeAutoChangeServer>4:00</timeAutoChangeServer> si aprirà casualmente un Punto Regali, in cui apparirà un solo tipo di Aniimo in tenuta festiva. Gli Esploratori possono visualizzare e seguire il Punto Regali del giorno nella schermata [Doni Stella Gelida].
-2. Catturare un Aniimo in tenuta festiva o raccogliere Uova di Aniimo festive in un Punto Regali fornisce [Fiori di Stella Gelida]. Esiste un limite giornaliero di [Fiori di Stella Gelida] ottenibili tramite cattura, ma raggiunto il limite puoi comunque continuare a catturare. Ogni Esploratore può raccogliere un Uovo di Aniimo festivo al giorno.
-3. Se tutti gli Aniimo in tenuta festiva del punto del giorno sono stati catturati, riappariranno dopo un po' di tempo.
-4. Catturare per la prima volta un Aniimo in tenuta festiva non ancora registrato sbloccherà la relativa voce nella [Cronaca Stella Gelida]. Raggiunto il numero richiesto di voci registrate, potrai riscattare le ricompense dei traguardi.
-5. Catturare un Aniimo in tenuta Stella Gelida conferisce l'Aniimo in Forma Base (senza Accessori) e [Fiori di Stella Gelida]. Gli Accessori festivi possono essere scambiati con [Fiori di Stella Gelida] nel [Negozio Stella Gelida] o ottenuti dalle ricompense di avanzamento di [Celebrazione Stella Gelida].
-6. I [Fiori di Stella Gelida] ottenuti possono essere scambiati con ricompense festive nel [Negozio Stella Gelida]."
+1698193089,6d359a8edb9f3d089e0a278066d443e14997a0093eef7f66c010187ab08a1adc,"1. Durante l'evento, ogni giorno alle <timeAutoChangeServer>4:00</timeAutoChangeServer> si apre casualmente un punto Doni Stella Gelida. Quel giorno vi apparirà un solo tipo di Aniimo in tenuta Stella Gelida. Visualizza e segui il punto del giorno nella schermata Doni Stella Gelida.
+2. Cattura Aniimo in tenuta Stella Gelida o raccogli uova di Aniimo festive in quel punto per ottenere Fiori di Stella Gelida. Esiste un limite giornaliero ai Fiori di Stella Gelida ottenibili catturando Aniimo, ma puoi continuare a catturare Aniimo anche dopo aver raggiunto questo limite. Ogni Esploratore può raccogliere un uovo di Aniimo festivo una volta al giorno.
+3. Se tutti gli Aniimo in tenuta Stella Gelida presenti nel punto del giorno sono stati catturati, riappariranno dopo un po' di tempo.
+4. Cattura un tipo di Aniimo in tenuta Stella Gelida non ancora registrato per illuminare la relativa voce nella Cronaca Stella Gelida. Raccogli il numero richiesto di voci per riscattare le ricompense dei traguardi.
+5. Quando catturi un Aniimo in tenuta Stella Gelida, ottieni l'Aniimo in Forma Base (senza accessori) e Fiori di Stella Gelida. Puoi ottenere accessori festivi spendendo Fiori di Stella Gelida nel Negozio Stella Gelida oppure riscattando le ricompense di avanzamento di Celebrazione Stella Gelida.
+6. Scambia i tuoi Fiori di Stella Gelida con ricompense festive nel Negozio Stella Gelida."
 1698194584,b1dc399f86cf45fb5aedd80bc475300fac72418c7e011c5d76fcab4bacf027bc,Estrai con successo un totale di {0}/{1} uova.
 1698194845,1227227172885fe131d4de8be9399c508457db0891c156927fa0112cadb7d6f7,"L’efficienza degli Aniimo aumenta del 20% quando lavorano al Telaio della Ruota Gioiosa, al Pozzo o all’Amaca Cadistelle."
 1698210734,dc934fe30a942bca07b4c288b4b3e48aa79a717d6db2b586553cd2416dc8b9b8,20%
@@ -107343,9 +107349,9 @@ Quindi abbiamo avuto tutti la stessa prima impressione di questo posto!"
 1716017161,f2c9036d5e2a2e30eafd26880679192a6052e7ff30140d9014f326f098f286de,"Guarda, guarda! Ora ti sembro un vero e proprio Aeon? Sinceramente, chi ha deciso che un Aeon debba essere per forza enorme?"
 1716020227,1cdb4bea5a5864950f523c8852ca775db4bec9fb9b3daa5934cc7423e285b5fb,Fentuft Giocherellone
 1716042707,243f6e2743a628f7fce2aeda49f876a9bc1244489851d787ed062375c359e69b,Calore fumante
-1716048883,c890178759e2455f09294d59c5577011edc333716c390414ff29bdbd6694fca0,"1. Durante l'evento, Astra trasmetterà ogni giorno lo speciale programma ""Indovina l'Aniimo"" dalle <timeAutoChangeServer>18:00</timeAutoChangeServer> alle <timeAutoChangeServer>23:59</timeAutoChangeServer>. Raggiungi ""Piazza Centrale - Grande schermo"" per partecipare alla sfida.
-2. Il programma presenta gli Aniimo in diversi formati di domande, molte delle quali piuttosto ingannevoli. Tieni gli occhi ben aperti e osserva attentamente quale Aniimo compare nell'immagine, poi ""entra nel cerchio corrispondente"" per inviare la risposta.
-3. Ogni fase del programma include più domande. Rispondi correttamente per ottenere ricompense: prima confermi la risposta, maggiore sarà la ricompensa, quindi non esitare!"
+1716048883,13e8b4a5efe774c264e81c9c539fa2f06dbce23be8c67c3cbdb7decb75bb6187,"1. Durante l'evento, Indovina l'Aniimo va in onda a ciclo continuo ad Astra ogni giorno dalle <timeAutoChangeServer>18:00</timeAutoChangeServer> alle <timeAutoChangeServer>23:59</timeAutoChangeServer>. Partecipa davanti al grande schermo in Piazza Centrale.
+2. Ogni domanda mostra un Aniimo in modo diverso. Alcune possono trarre in inganno! Osserva attentamente, poi entra nel cerchio dell'Aniimo che vedi per confermare la risposta.
+3. Ogni manche prevede diverse domande. Ogni risposta corretta ti fa ottenere una ricompensa. Prima la confermi, maggiore sarà la ricompensa!"
 1716049434,11b98f1af362da995b927498f6da7fa4ae279b193cbc1c2c44717908c8c84a93,Filtro smart: attivo
 1716059392,78b6c72ddff94a9512ee808d6f8722eacd9c45fb2acc036a0b764e0dbfde8da3,Momento Quieto
 1716059772,355e854fbee22927e7657876b625263fe97b75ad9991f648b01aeb8eda3db135,Ottieni un Aniimo Scintillante.
@@ -108092,7 +108098,7 @@ Decora la Casa dei dolci e crea profumi per i visitatori per ottenere i corrispo
 1720996334,61c8e16ad90d4e6da317180fa445e262e9313bbf21fd4d30b3b9b4425886b2f5,Mario
 1720998553,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1721013394,42626218be19565710a8b35b84e671df20aa957a0594e94d5d7157d88548763b,Non ho nemmeno iniziato la storia. Perché stai già piangendo?
-1721021597,9a452e2754e42100cafcefd2ed59e9a215c61f6851fc1dbdb680799bfe172cfd,La tempesta non si è ancora placata. Abbiamo bisogno del potere del rinnovamento e della speranza affinché quell'antico canto riempia di nuovo l'aria.
+1721021597,dc35c6763857066caa43d7ab1a7207103d9d6f073bff149f420228d8b7db83d5,La tempesta non si è ancora placata. Abbiamo bisogno del potere del rinnovamento e della speranza affinché quell'antico canto riempia di nuovo l'aria.
 1721030520,440bb973565f29c0798cb51d230a12878f1f9cdda7b9630cc0783670f5c6508c,Ce l'hai fatta di nuovo a risalire la cascata di notte! Niente male!
 1721030718,40a7acc972e70cf5df88103df6a8937194618fcc5b8de8a9790ed01d2295ad3b,Segnaposto della valutazione
 1721035604,88fea5881643f2fed579c3654b7de88a7a1f0bb021237d69acbcd3b4a83ccc85,Sdraiati.
@@ -108178,7 +108184,7 @@ Sunia, tu ci capisci qualcosa?"
 1721545308,bc95816fc8a5164e284cf3b41d2d0dfa37aa6061afe46ffd3d5cde629efe561c,Erba Stella
 1721559107,2be4cda83179a528092a54c89f500cfea91912205b857351efe420362bd6becb,Sconfiggi
 1721560752,be40e61264389c3b7e1279d7075cde8ba60e440d563070b4a32bcb9d7c40d3c6,Valutazione Sea of Flowers
-1721576237,3fe9a410952dbfc8dd816b121d89992250aa9dc223e4f05faed2cc3c92293db3,Occhiali da Sole con Montatura Nera
+1721576237,6e97ea8ab7ab88586315bafed8463245d148bb7e35447c35a1f8a2a35b89a292,Occhiali da Sole con Montatura Nera
 1721577250,8f9ccab0da282d11a991c4a3f3ad1d8cbb1c3011c068c23ed928fa7d8b402b3a,Nebbia Euforica
 1721579548,730258113ee92918ab303652600270aceb71507db8e819523f562286efd69992,Scatterbrain
 1721598578,2fce3ae12abcee4cb97202cc92b5dbf63293ffbbb3ac6733dd0b689f57074212,Orna la testa con un adorabile fiore!
@@ -109760,7 +109766,7 @@ Si ottengono dall'evento a tempo limitato Seguendo le tracce. Al termine dell'ev
 1732186832,c8b67bbb7a3a24fa802fc09d809174e866a2275e5378edb1d0a63ac4c9f9e9cb,"Perdi l'80% dei PV attuali e ricevi 3 Gizmo ""Impeto"" casuali"
 1732196440,fd780dc563ee43cc875e132c9f8938fcd5d92b7d23ffea6370057a3e49475ef6,Puoi avere una bella visuale dal <style=Hint_BgL>muro di pietra in cima</style>. Prova a guardare più in alto!
 1732199592,a780a67572277829cfc7d7f0b4d9b313c40f4c7276783b459d2a1d1f46f5250a,Posizionalo nella tua Base per essiccare oggetti.
-1732214555,8cfa31b155115bf4ad0d591f4a03440f0aa03de29a4c568934f844dd1629703a,"Sblocca una nuova formula per il <link=""item_4040110""><style=Hint_BgL><u>Castello di sabbia Sussurro di marea</u></style></link> nella tua Dimora: <link=""item_4020089""><style=Hint_BgL><u>Formula rapida: frammenti di Conchiglia scintillante</u></style></link>"
+1732214555,ac6a80e993dae1149a7e6347b0707214603b730747ab30bd1ca83ef66e422357,"Il tuo <link=""item_4040110""><style=Hint_BgL><u>Castello di sabbia Sussurro di marea</u></style></link> sblocca una nuova formula: <link=""item_4020089""><style=Hint_BgL><u>Formula rapida: frammenti di Conchiglia scintillante</u></style></link>."
 1732215448,4a91e3b3e140e6d12f28a8e61cc763bb23d84ac69ab2e8e3fa58cc147e6c3898,Interruttore a Pressione
 1732222941,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1732224769,a350091b19d64b70d486e50c1e4b4cacce1b1efc701a255eeba0cd9639301cb5,Xavier
@@ -110219,7 +110225,7 @@ Anche quelli nei dipinti sono Aniimo?"
 1735270156,79f1af6c3c5466dfdba4a4fcd33d2dad8216c6a91979c9180a0154c0052da506,Anche tu fin quassù! I nostri anziani ci hanno guidato per questo sentiero. Un giorno toccherà a noi portare su i nostri piccoli.
 1735296565,ce64ffc939bf162d985c013f143d3f6dd17c37b89de91b3f995fb04c3ba65175,Lista amici
 1735297402,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
-1735312220,27bc4d47ec110d2afb362e7038a6ad7cf6c611b0275f8fe1e3050a0fd64dbded,Usalo per vestire il tuo personaggio e i tuoi Aniimo.
+1735312220,27614a2d2d327d4c38ceab2749634b6f129f02596817a5ab49504db1a4505611,Può essere usato per personalizzare il tuo personaggio e i tuoi Aniimo.
 1735329038,2e996b36d4d8e7bbe9b1f929aeee4a1e1d71d400be67bc706d2cb48d0e589ce2,"Momo! Eccoti! Ti ringrazio tantissimo.
 Adora fare visite a sorpresa: ogni pochi giorni va a trovare qualcuno di nuovo. Per questo l'ho chiamata Momo: «più amici, più divertimento»..."
 1735329194,41d6027bb59161bef682b3b77c8a1f19de018867713d6d0d502be3fde7a37991,Rugiada Agrodolce
@@ -110392,6 +110398,7 @@ LIVELLO"
 1736506797,3bf4cc653037d9e986920f1b550b963d237f6fa4479be577bfcf7221b9dfa66e,Abilità Esploratore
 1736512250,2b65134ce0e47e816def50ad71860376bebf69e34463bb4945209aba84d46cfd,Io... Ce l'ho fatta!
 1736514394,c30656cdf13943900344050103f2d9e31e6940433b0fc0a5cfc998a7c173db5f,"I Danni CRIT aumentano del <style=Hint_BgD><customRichText(getConfigData,rogue_talent_data,33,param0)>%</style>."
+1736523954,74dc35f848abfd72066633ef960013b2641e0f679bc6afe2ce55838193a10420,Ping rapido
 1736523984,bb0fab935ca5fab4999ca2afaaa357b64c00701dfcf8b20618efd3d01c798470,Zzip!
 1736546370,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1736548111,b9107dbe5c3668346547239abc67c986ad1e2a3ed0a990af8fc54535d0dff12f,Spalla Destra
@@ -111895,7 +111902,7 @@ Ridando vitalità alla terra inaridita."
 1746860455,7e8cd2056da73a7fefb6cd91f4e5d199d08d9058c517b9a2476b1b520324d674,titolo
 1746872738,2cc103f7009562300ffaf422697590c8f7137a5804aeee651cfcced7be4f9101,"Esploratore, lo senti? Il forziere dietro quel muro di pietra emette un bagliore invitante."
 1746876653,6f75c84dee212333c1ea4f2438d0e28d73825a287a65a57ae2b78fba2bb10da6,Un altoparlante che può essere collocato nella tua Base. Usalo per cambiare la musica di sottofondo della tua Base.
-1746881168,8461c81ba7f6992a71bb4e6c104911c32a93ae2af6bb85411c22eb87f1053db6,Note sospese nell'aria portano con sé una melodia di ricordi lontani. Si dice che questo motivo meraviglioso possa riportare indietro il tempo e condurre nel passato chi lo esegue.
+1746881168,2e869b6e8d5f0e56419ff4d9821fa4c4064baf1d22265c54d9168d8c9ada2672,"Forgiata nel legno d'acero della propria terra natale, questa spada racchiude il coraggio di avventurarsi nell'ignoto. Accompagna chi la impugna in viaggi solitari e pericolosi alla ricerca di un miracolo limpido e meraviglioso."
 1746890259,df4929e5274b0d9d6f0664998cbd6d035305c9451c3ae86f11cddba6d28acd8e,Hoppy
 1746900631,9142b6d68029399ea8461a92f8123282303990fb0385245c787fa553d0c82243,Sincronizzati
 1746901127,7c024d83a8b67ff9399d70733124d0d75fc8aa0b40145e36359ce851214e8f80,Presso gli alberi ridgeback: siate testimoni!
@@ -112147,9 +112154,9 @@ Lanciare palle di fuoco contro <style=Hint_BgL>oggetti infiammabili come forzier
 1748513914,02156b082423ac14fd3d96fa2c8551882510e8612e25324ffa159d2990884e53,Cariche abilità insufficienti
 1748520563,17b81917a117a61eebb9d49e84e141fc611f4e74624d2d679da499ec6fce8397,Motivo Floreale - Parete Obliqua a Rombi Verdi - Destra
 1748532088,1c350a69b4936d74e2ac8d8c6f83567e5b3db1099a89f2207050b43b9887b861,Infanzia
-1748534544,c890178759e2455f09294d59c5577011edc333716c390414ff29bdbd6694fca0,"1. Durante l'evento, Astra trasmetterà ogni giorno lo speciale programma ""Indovina l'Aniimo"" dalle <timeAutoChangeServer>18:00</timeAutoChangeServer> alle <timeAutoChangeServer>23:59</timeAutoChangeServer>. Raggiungi ""Piazza Centrale - Grande schermo"" per partecipare alla sfida.
-2. Il programma presenta gli Aniimo in diversi formati di domande, molte delle quali piuttosto ingannevoli. Tieni gli occhi ben aperti e osserva attentamente quale Aniimo compare nell'immagine, poi ""entra nel cerchio corrispondente"" per inviare la risposta.
-3. Ogni fase del programma include più domande. Rispondi correttamente per ottenere ricompense: prima confermi la risposta, maggiore sarà la ricompensa, quindi non esitare!"
+1748534544,13e8b4a5efe774c264e81c9c539fa2f06dbce23be8c67c3cbdb7decb75bb6187,"1. Durante l'evento, Indovina l'Aniimo va in onda a ciclo continuo ad Astra ogni giorno dalle <timeAutoChangeServer>18:00</timeAutoChangeServer> alle <timeAutoChangeServer>23:59</timeAutoChangeServer>. Partecipa davanti al grande schermo in Piazza Centrale.
+2. Ogni domanda mostra un Aniimo in modo diverso. Alcune possono trarre in inganno! Osserva attentamente, poi entra nel cerchio dell'Aniimo che vedi per confermare la risposta.
+3. Ogni manche prevede diverse domande. Ogni risposta corretta ti fa ottenere una ricompensa. Prima la confermi, maggiore sarà la ricompensa!"
 1748553846,043841263a6e790b5ff669123ab0b6135f89db62f2142add0b3e893fdac5cce1,(Vecchio) Diario di Clovis
 1748557370,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1748563871,9938662e4a0dd51660d5aa27b0818c23100dfd0785d434ba097944a2f4bc26ad,Potrai acquistare questo terreno quando il tuo camper raggiungerà il <style=Hint_BgL>livello 11</style> e avrai l'appezzamento richiesto.
@@ -113783,7 +113790,7 @@ sono adorabili!"
 1759329954,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1759332103,66e45d32c2a5c3384b5ee2fd9822a528b3f30682ae1a955cade8f8164f9d788a,Fannie
 1759334025,ad79cc0c79d8be572d7bd2a47693ba79f43d22152d4f8558f99ecdc4c53db646,Benedizione?
-1759338787,3576d6a37fafa3cc9ffc7d867f5f7d5ea6b8afc2858a597c90aa12ebb732cda4,"La Conchiglia Marea veniva un tempo suonata durante il pellegrinaggio ad Azureville. Ogni volta che il Pellegrinaggio Azzurro giungeva al termine, la conchiglia attingeva al potere dell'acqua e rispondeva all'inno dell'Aeon sotto le onde."
+1759338787,4e70aa09e883de2458ff6b14d78e0a4126464ee291698bbeff41bb0ccde3c400,"La Conchiglia delle Maree era un tempo uno degli strumenti usati nei pellegrinaggi di Azureville. Ogni volta che il Pellegrinaggio Azzurro veniva completato con successo, la conchiglia raccoglieva il potere dell'acqua e rispondeva all'inno dell'Aeon sotto le onde."
 1759340541,239ef75a0bc2da6b384fa8ebd3a079809759cff153f7f6a21fe19ea6eb034cb1,Helion
 1759341367,efeccfd04ddb4b0596fe3ccdfc74677aee687fe2f75bccb5e560a2278f556967,Livello Gratuito Manuale Compagni 1
 1759343819,8130fe9d5aa06f896c96f959030adf76e79b2caa46fc0f8593b14dfac97a9171,Theo
@@ -116243,12 +116250,12 @@ Esploratore, indaga immediatamente sulla faglia energetica. Con coraggio e un an
 1775756420,8a9fd8b04ab337e760b61dde13ea8480b07ed1b8e719c49042ff2c315e58a4e8,"Ti prego, non dirlo al capo. Ti supplico..."
 1775760473,e21a486ecb82c6015743376ef2ced4e3368f409f9a5597aa5f6975617c3ac147,Bonus tipo Fulmine
 1775764965,f81145a10718c4476f1cbc6c2138b46b8e4a279f2d50859a90a2405c469943e8,Dr. Lewis
-1775765265,69b64d49446ca3e82ee1eea75c47512096711ce6b684bf171f518cff11146cf5,"1. Durante l'evento, ogni giorno alle <timeAutoChangeServer>4:00</timeAutoChangeServer> si aprirà casualmente un Punto Regali, in cui apparirà un solo tipo di Aniimo in tenuta festiva. Gli Esploratori possono visualizzare e seguire il Punto Regali del giorno nella schermata [Doni Stella Gelida].
-2. Catturare un Aniimo in tenuta festiva o raccogliere Uova di Aniimo festive in un Punto Regali fornisce [Fiori di Stella Gelida]. Esiste un limite giornaliero di [Fiori di Stella Gelida] ottenibili tramite cattura, ma raggiunto il limite puoi comunque continuare a catturare. Ogni Esploratore può raccogliere un Uovo di Aniimo festivo al giorno.
-3. Se tutti gli Aniimo in tenuta festiva del punto del giorno sono stati catturati, riappariranno dopo un po' di tempo.
-4. Catturare per la prima volta un Aniimo in tenuta festiva non ancora registrato sbloccherà la relativa voce nella [Cronaca Stella Gelida]. Raggiunto il numero richiesto di voci registrate, potrai riscattare le ricompense dei traguardi.
-5. Catturare un Aniimo in tenuta Stella Gelida conferisce l'Aniimo in Forma Base (senza Accessori) e [Fiori di Stella Gelida]. Gli Accessori festivi possono essere scambiati con [Fiori di Stella Gelida] nel [Negozio Stella Gelida] o ottenuti dalle ricompense di avanzamento di [Celebrazione Stella Gelida].
-6. I [Fiori di Stella Gelida] ottenuti possono essere scambiati con ricompense festive nel [Negozio Stella Gelida]."
+1775765265,6d359a8edb9f3d089e0a278066d443e14997a0093eef7f66c010187ab08a1adc,"1. Durante l'evento, ogni giorno alle <timeAutoChangeServer>4:00</timeAutoChangeServer> si apre casualmente un punto Doni Stella Gelida. Quel giorno vi apparirà un solo tipo di Aniimo in tenuta Stella Gelida. Visualizza e segui il punto del giorno nella schermata Doni Stella Gelida.
+2. Cattura Aniimo in tenuta Stella Gelida o raccogli uova di Aniimo festive in quel punto per ottenere Fiori di Stella Gelida. Esiste un limite giornaliero ai Fiori di Stella Gelida ottenibili catturando Aniimo, ma puoi continuare a catturare Aniimo anche dopo aver raggiunto questo limite. Ogni Esploratore può raccogliere un uovo di Aniimo festivo una volta al giorno.
+3. Se tutti gli Aniimo in tenuta Stella Gelida presenti nel punto del giorno sono stati catturati, riappariranno dopo un po' di tempo.
+4. Cattura un tipo di Aniimo in tenuta Stella Gelida non ancora registrato per illuminare la relativa voce nella Cronaca Stella Gelida. Raccogli il numero richiesto di voci per riscattare le ricompense dei traguardi.
+5. Quando catturi un Aniimo in tenuta Stella Gelida, ottieni l'Aniimo in Forma Base (senza accessori) e Fiori di Stella Gelida. Puoi ottenere accessori festivi spendendo Fiori di Stella Gelida nel Negozio Stella Gelida oppure riscattando le ricompense di avanzamento di Celebrazione Stella Gelida.
+6. Scambia i tuoi Fiori di Stella Gelida con ricompense festive nel Negozio Stella Gelida."
 1775779884,646b3ddc4bc2712c5bb3f532996b28d2cf2bc8051faffe4d757fc0b364d033ca,"Senza il capo dei Salabask, tocca a un Mireling escogitare un piano per proteggere il nido?"
 1775810521,d9ee35d05211f5abf6b6a382a3ae716a7ed16f6be54db539718853d70ef60b50,Protezione ed Eredità
 1775815738,c4536de10fb71f19060e8d9d4818968cc23416092647fe26497adbdf3eac3c25,Evento controllabile
@@ -119535,9 +119542,9 @@ Inferlupa in Forma Prismana compare a Nimbus Fields.
 Glynsera, Melloblum, Waleetle e Inferlupa in Forma Prismana compaiono contemporaneamente, rispettivamente a Beast Fang Ridge, Rosetower Woods, Berylline Vale e Nimbus Fields."
 1798520689,86dc6eb1ba79ea6282d2b467279b56c7ae4a764e0e3ea47513865fd88fc44800,Camper Liv. 10
 1798534829,8d67252f03ae644ec280550f0f4c59cc97f36010f9cbb84a0159d7c2aa78929f,Dr. Glass
-1798536503,c890178759e2455f09294d59c5577011edc333716c390414ff29bdbd6694fca0,"1. Durante l'evento, Astra trasmetterà ogni giorno lo speciale programma ""Indovina l'Aniimo"" dalle <timeAutoChangeServer>18:00</timeAutoChangeServer> alle <timeAutoChangeServer>23:59</timeAutoChangeServer>. Raggiungi ""Piazza Centrale - Grande schermo"" per partecipare alla sfida.
-2. Il programma presenta gli Aniimo in diversi formati di domande, molte delle quali piuttosto ingannevoli. Tieni gli occhi ben aperti e osserva attentamente quale Aniimo compare nell'immagine, poi ""entra nel cerchio corrispondente"" per inviare la risposta.
-3. Ogni fase del programma include più domande. Rispondi correttamente per ottenere ricompense: prima confermi la risposta, maggiore sarà la ricompensa, quindi non esitare!"
+1798536503,13e8b4a5efe774c264e81c9c539fa2f06dbce23be8c67c3cbdb7decb75bb6187,"1. Durante l'evento, Indovina l'Aniimo va in onda a ciclo continuo ad Astra ogni giorno dalle <timeAutoChangeServer>18:00</timeAutoChangeServer> alle <timeAutoChangeServer>23:59</timeAutoChangeServer>. Partecipa davanti al grande schermo in Piazza Centrale.
+2. Ogni domanda mostra un Aniimo in modo diverso. Alcune possono trarre in inganno! Osserva attentamente, poi entra nel cerchio dell'Aniimo che vedi per confermare la risposta.
+3. Ogni manche prevede diverse domande. Ogni risposta corretta ti fa ottenere una ricompensa. Prima la confermi, maggiore sarà la ricompensa!"
 1798536620,e4c7d1958e24eb57bdadcdc9a9ac4711512e86580a2d833cc9ffa7ad858105b7,Rookey
 1798550844,6a262fc261d4fbd78adbc863406f737565978975c034e91bcca3fc55ba95f7db,Forse non gli piace la luce del sole?
 1798554384,4acf6d566294b4a19330aefd1665abe49872fece1b4338744ff7bed184d50bd3,"<style=Hint_BgL>Oggetto temporaneo utilizzabile solo nella partita in corso. Non può essere portato fuori dalla partita.</style>
@@ -120374,7 +120381,7 @@ E dopo un viaggio simile, forse la nostalgia di casa è uguale per tutti."
 1804275040,f453d05328313983d79dc2b36c647cdadbf8e1845c01abc34fca3a705402f505,"S-scusa! Mi sono emozionato troppo. Sono appassionato di auto fin da bambino, e non avrei mai pensato che un giorno il veicolo a nuova energia che ho progettato sarebbe stato incluso nella Hall of Memories... *singhiozza* Scusa... mi... mi sto commuovendo di nuovo!"
 1804282217,e41a181571b0921a622d522542ee2fe6c04b10d9db54e1a1a5a4a8750d5cd48d,Sono un pittore determinato a creare un'opera spettacolare da una prospettiva spettacolare mai vista prima!
 1804286672,d621bf2f0b391f5ce4bf909f7ba603525f3caa096dba796c30c8699344c98764,Bau bau~! Questa strada si è animata di colpo.
-1804301175,9eb38538dbf094752f4d2de086cd9635ce8bed1d32ed5b60b8c2845d6c57b998,"Sblocca una nuova formula per il <link=""item_4040108""><style=Hint_BgL><u>Letto Nimbus</u></style></link> nella tua Dimora: <link=""item_4020088""><style=Hint_BgL><u>Formula rapida: petali</u></style></link>"
+1804301175,339b08b9edee6f8c17eb6a449d25fe88ae5ae3afc3d1e2cc658bc9edeb606d99,"Il tuo <link=""item_4040108""><style=Hint_BgL><u>Letto Nimbus</u></style></link> sblocca una nuova formula: <link=""item_4020088""><style=Hint_BgL><u>Formula rapida: petalo</u></style></link>."
 1804307579,27e33da26d82863827007246890ab650160c4be81a0211642a5497ca2f890d66,Bohr
 1804310580,5039419f2a105c8d5f50f2e60416ae9615ba6d2eb738b74544038826372eba11,1. Alcuni contenuti dei precedenti eventi Viaggio leggendario sono di nuovo disponibili. Soddisfa i requisiti indicati per farti accompagnare dagli Aniimo leggendari degli eventi passati.
 1804312733,97cc5753357ae96211229ce98a4a248c335a0d6459b0db31add5b46c8dffc790,"Aspetta, fammi riposare!!!"
@@ -120619,7 +120626,7 @@ Ma c'è più di una risposta giusta. Guarda di nuovo le altre opzioni."
 1806180347,f2d6ab60d9949268f9562bbbdb3ac1d7b6c1aaff6a65193ec112f634ee089a44,Sblocca ricompense
 1806183260,ad5b433f01b517ddc7ce7ce3b91cf713962acf1f4d88fe044fb880adb1ede83c,ATT
 1806187582,c3214f781dd13e685f5e326e5fd9082f0327a45d2324f3f542bc896dc4122c1b,Guarda meglio. Magari c'è una moneta luccicante nella roccia!
-1806187610,59b62ec3c594d53e05a3c7016b571d04bf9560065b29605b0afd0d9b04ee150d,Mi metto la scatola di cartone... Indovina chi sono?
+1806187610,24fd31389eaa05164f734b42d7da87f234f958e0f4c8e60697860c2df9366a1a,Testa coperta da una scatola... ora indovina chi sono!
 1806197141,493907bb0955847aede79e2c97fb24a28296b47b0c2d83a0d535c6e7d8ba9a4f,Giusto! C'è una bolla con dell'Echonite dentro!
 1806198810,f1fbb47c5af83d9d2d403b4af9aa125accb4079618d0bdb8451095a91aaf1cd7,"Non preoccuparti. Con gli Oggetti Tenuti, non conta tanto la forza bruta, quanto <style=Hint_BgD>l'abbinamento con le abilità del tuo Aniimo</style>. Abbinali bene e il tuo Aniimo diventerà inarrestabile. Abbinali male e sarà a malapena meglio di niente."
 1806209447,384e0add5afd1babe8892bf9a7cf660e687ed4f1dec44bde40f519871b419576,Lyrelle
@@ -122091,8 +122098,8 @@ Dev’essere successo qualcosa di grave per scatenare tanta furia... Che cosa st
 1816167963,043cfbe4920686c55f4ceea12645c122b6bc7989a8d1b980c5b0aadc8a38acb7,Testa fra le nuvole
 1816168163,02bfab9582ebc37454046a25d92453b833a5cf4800a418b74be0b86c7717e345,Battaglia Normale
 1816195993,6fea8ba0362124aadb60461b0c2841ac99a4e38b62a344553b96c5d70ec7499b,Impossibile emergere da terra qui.
-1816198445,8bd6e03da79cc5a99e71fe5082ab53fd26fd8bc7e42c2962c7444c46fdae00f1,"Sblocca gli articoli preferiti di Heart una casella alla volta. Ogni selezione sblocca la casella successiva.
-Non devi selezionarli tutti: il totale si basa sugli articoli che scegli!"
+1816198445,c0f6bfe795af82ba059efad12a253be93126179fd0a1f5018394c3e3d47fa7c2,"Scegli un articolo che ti piace per sbloccare lo slot successivo.
+Puoi fermarti in qualsiasi momento. Paghi solo ciò che scegli!"
 1816202939,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
 1816212361,4918c13eb7329789869f0ccb3c24089a87bc522065c5096168c4d3bfd673fc06,Che informazioni puoi darmi?
 1816214371,d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35,2
@@ -124328,7 +124335,7 @@ Mi chiamo <style=Hint_BgD>Sunia</style>, sono una profumiera. E questa è la mia
 1831478299,40acaa498dc0e55c280367ba97e3877b4473d0554accbeeda992525fbfba6b75,Sunia
 1831493202,d0a47b42251e3a711930d6d0f5f158272fd00a12d74f564830073889d58be020,Apri magazzino.
 1831503473,a1eb4db015d061ac44f544a80f7ebad3365bc7fc60f88076c329e6834dba12f1,"Non posso allontanarmi da qui. Se non ti dispiace, mi racconti come sono quelle avventure?"
-1831536364,fc0205360f04867623e24086b12e9f1c8523b71ef81cf4d784c03ef3176e3abd,Preparati a mescolare la spezia necessaria per entrare a Lumenfly Valley
+1831536364,5353e2e9a10b2d29349681bea792f399beb51b19b2f8811f00f8fbdfae7374be,Prepara gli ingredienti per miscelare la fragranza necessaria per entrare a Lumenfly Valley.
 1831536452,d580cd92091bbe7b906f86a9ba4d71e4026f14db86b611552519b9497580a734,Set Legno e Tavola
 1831538232,928c9957c79eca8e86da0673b8d8d02de6ecc82cf71d7145a47f0582a19b5d51,Di nuovo a caccia di qualche storia succosa?
 1831541494,47d7170e00baae6953f34d835e69b0564881e3280d0a30994ffdc5f9c4ef81dc,"Ho superato la prova qui, allora perché non sono ancora cresciuto?"
@@ -126355,7 +126362,7 @@ Là fuori ci sono molte incognite. Prima o poi finirai per farti male."
 1845205887,d0eadef006074d363ec3eec7f9fb3530f4ffe2793194aa16b87154449a1635f8,Risonanza e Ascensione
 1845240548,a77b5899ed115f4b7ae79122c97637015361f313715bcdaa84b92a439e283c1a,Vota per membri band
 1845252876,ce13ea99b179cd4ba5b11d474d80a2642f5a547fa0ce1bfdb081d96482bfd035,Personalizzazione Camper
-1845253434,59b62ec3c594d53e05a3c7016b571d04bf9560065b29605b0afd0d9b04ee150d,Mi metto la scatola di cartone... Indovina chi sono?
+1845253434,24fd31389eaa05164f734b42d7da87f234f958e0f4c8e60697860c2df9366a1a,Testa coperta da una scatola... ora indovina chi sono!
 1845254562,cb246d578d49fa642c57b397478f6441230a703edc3aa8999447b9d34ad00066,Fentuft Premuroso
 1845256586,8366af70d131e592d0b24bc97bc83b9b07740a7af08d11806535fa2d6b315061,Sblocca la Cornice avatar all'uso.
 1845271592,d14a4b5fff862e1a71a889ecefb06f157ddd3000d3057a23542326e84c4de465,Seleziona categoria design
@@ -126865,7 +126872,7 @@ Spegnere fiamme, favorire la crescita delle piante... e risolvere molti altri en
 1848917041,0c1027c247d61571b704828abcc0af8c7f52bebbf142828b589170da06505bc4,Il Festival della Luna del Raccolto di Astra è alle porte. Fannie mi ha portato nuovi semi e mobili. È ora di festeggiare il raccolto con gli Aniimo nella mia Base!
 1848933199,eff0126da41e67817673ea9c632913087f0b689f798e8782931048a80a5aacf1,La mia corona! Dov'è finita la mia corona?!
 1848945706,3c4a999a2d4a962827488595e0d4d7f5dcbd6cf3e96dfb10566f1058c9aea1df,Non è quella la mappa del tesoro che cerchi.
-1848947903,25b534f6697f6006e5b8d628be6a5d744bb3451c6b07cbfb38e2fbe7ffb13845,"Fammi vedere... Sì, percepisco qualcosa di antico in tutti e quattro i frammenti. Mi dispiace, ma i Cantori Azzurri non hanno ancora il potere di ricomporre la conchiglia per te."
+1848947903,d6318e58dd130931d474b50521d7c86c1680f48b3691437ec6649b2e10aa6477,"Fammi vedere... Sì, percepisco qualcosa di antico in tutti e quattro i frammenti. Mi dispiace, ma i Cantori Azzurri non hanno ancora il potere di restaurare la conchiglia per te."
 1848947939,40acaa498dc0e55c280367ba97e3877b4473d0554accbeeda992525fbfba6b75,Sunia
 1848977780,248bab3c0521d7042e5c4f67c1df8bf59875723cf0b98de1a21afd82249b5f1e,Mobile collocato nella tua Base.
 1848980646,b4f2b34f7ca20a42b6b358d7bfcc59b8646a60b645b760b3b2d9f306787b40ea,Un materiale usato per apprendere i talenti di Furto d'Uova della <style=Hint_BgL>S2</style>.
@@ -128397,7 +128404,7 @@ Prima di riscattare definitivamente l'Aniimo, puoi <style=Hint_BgL>scegliere in 
 1859260318,56574ca3bcb62943f8b396315db2feec621386d4850b1c0c470a781582c16467,Fai schiudere l'uovo nell'<style=Hint_BgL>Hatchinator dell'Avamposto</style> o nell'<style=Hint_BgL>Hatchinator della Base</style>.
 1859265676,76900f1bfd16c8d4dd3d25e6f46638d7165aee23883ccea6bfe071c514421769,Indietro
 1859269413,985fac79d2a2ea6282d930e010e586cc1c39676b7d4dd938979dec021be92493,Tromber Alpha
-1859289041,134394ac4cceadbda8da563884ea0e803963735868129d2edb89db153a5793ae,Comode calze di lana che mettono un ritmo allegro a ogni passo.
+1859289041,1599c28671dc7c0f8ff25813845b5d6f026161420c21c12daf6d50d321e59351,Comode calze di lana che scandiscono un ritmo allegro.
 1859292936,f9be1a51a631def313af18d22abf14fa9acfd6765c0bf0c5d7ba15804b1e95ea,"Sì... ero così felice. E pian piano la vita è diventata un po' più facile... Ma poi sono arrivate le tempeste di marea, e ho pensato che certe separazioni fossero semplicemente inevitabili, proprio come quando eravamo bambini."
 1859293269,316c6dddc3f515f94d18ffc894fdb8a5069b783d942dae6005ad548103235e16,"Allora, hai trovato il problema?"
 1859293762,7658ffc8b7ae701d32ceccd2751e4dee560dfdf58980559b3961b60c116dccdb,Cronaca di Viaggio
@@ -129343,7 +129350,7 @@ Si dice che, una volta padroneggiato, permetta a certi Aniimo di evolversi in fo
 1865350078,3665c400f8d1031f84104cad16e9d918645cf48507c1111b8855697ba71b8cf9,Emberpup Spaventato
 1865359693,d638caa477eb120ae7fcb8647ed3fe4f5d10e4207a02a22e2482e1a24b76dca8,Camper Liv. 9
 1865369535,aed68e8c44c87723057cc20ca614c75a434b4230f6c3a1a5e48ecda165dc7d8a,Zona di salto elettrico
-1865376106,4e401cc8a14506d0873ab7efbde334b8f796ba85407996a0ac735ab7f40a1853,"Il Deposito in Gestione Aniimo è pieno, quindi l'Aniimo ottenuto con questa operazione è stato inviato automaticamente al Magazzino Aniimo."
+1865376106,ed21c5d32b80a597a542944f745f525c43f9b2a8084bf59527c37f5a477a424f,I box in Gestione Aniimo sono pieni. L'Aniimo selezionato è andato direttamente al Magazzino Aniimo.
 1865379602,d47921fc86361bc5af8c8340393381df92e1d332fbb02d3014294a4aa68d3024,Area Camper
 1865387334,64c1f3e27e62ba2a98279185093c3c6013adb7d18c33804b99ff1a940eb2ebd2,Arredo di prova n. 2
 1865388622,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
@@ -132347,7 +132354,7 @@ Una raffica improvvisa attraversò la piazza, e Somniwing apparve su un tetto vi
 3. Scatti speciali: immortala per la prima volta un tipo Scintillio Abbagliante o Scintillio d'Ombra per riscattare la ricompensa corrispondente. Immortalare uno qualsiasi dei due tipi conferisce anche un'ulteriore ricompensa Scatto speciale, che può essere riscattata una sola volta per evento. I tipi Scintillanti speciali non vengono conteggiati ai fini dei progressi di raccolta dei 5 tipi per gli Scatti normali.
 
 4. Immortalare più volte lo stesso tipo Scintillante non aumenterà i progressi né conferirà ricompense aggiuntive."
-1885135908,2e869b6e8d5f0e56419ff4d9821fa4c4064baf1d22265c54d9168d8c9ada2672,"Forgiata nel legno d'acero della terra natale, questa spada custodisce il coraggio di avventurarsi nell'ignoto. Accompagna chi la impugna in viaggi solitari e pericolosi, alla ricerca di un miracolo limpido e meraviglioso."
+1885135908,852a0a80aab79bde934f4b21e0e607e1e6c3a6613050c9ebf560c1544d382f7c,Una colorata gonna a bolle che celebra un'amicizia sincera. Porta con te questo legame prezioso e sogna qualcosa di nuovo.
 1885137905,248bab3c0521d7042e5c4f67c1df8bf59875723cf0b98de1a21afd82249b5f1e,Mobile collocato nella tua Base.
 1885147007,2bf0d061c32c791ab02b17ee54d3daf4d7c13405b03f38dd24e5bc6fbc80e2cc,Accessorio Personaggio
 1885150454,0dd9468726f47eee2244123a371f309b10894aeade8aaa91f704fdb3b1c2d342,Olio abbronzante
@@ -132381,6 +132388,7 @@ Dovresti pensare a discutere della spezia."
 1885401590,c757b219f8154ebf1f7457edcfc68ea7d034601caeca64bee9898fe57c2c5aeb,La temperatura di distillazione... forse posso ritoccarla ancora un po'...
 1885405785,0da2a6ee4927225ced385ba2b0eed98d7c64d52541d257bca43457871e617f28,Una miniera per estrarre minerali nella tua Base.
 1885414095,c226b0474340a0ae30b8a8fb1ed5f31eeaf198a3abc76d4da5090721dfa86cb7,"In una squadra di almeno 2 giocatori, ottieni un bonus alla Fortuna pari a {0} della Fortuna più alta nella tua squadra."
+1885428226,6725e7bbcd28f3a8a586fa34bf191fd72dde8b61756932cd3237c17a6f196f1a,Sistema
 1885445010,355e854fbee22927e7657876b625263fe97b75ad9991f648b01aeb8eda3db135,Ottieni un Aniimo Scintillante.
 1885446614,02bfab9582ebc37454046a25d92453b833a5cf4800a418b74be0b86c7717e345,Battaglia Normale
 1885448822,19e6efb73176ba178572ff7064b941a0c85a698dc72f419d4b8c9c19bb1a5069,Eh...?
@@ -135167,7 +135175,7 @@ Queste funzioni sono particolarmente utili quando hai molti Aniimo: prova a sfru
 1904487149,524fb6b2606fad347410df98f3801cecb3e440a2fce3af3b573bdae6eefd3ba9,Aggiungi valuta
 1904499503,e96247ef5fcc802ce4a89337e20fc34d2488f956d6e70e74b53cbca46e53fead,Si è verificato un errore durante il controllo dell’inventario. Dobbiamo rifornire rapidamente materiali specifici per garantire la qualità degli abiti.
 1904516321,b5efa9ec3f5f8d45fc05aa5c0a835177e24211b8fda91dd28f258f765f3edb27,Scarpe
-1904516675,2a6ab448ab2e3d420d8c517161a318cc5aa4ce3ddffada3f3604aaba99df4c4a,"Aggiungere <style=Hint_BgL>【{0}】</style> alla Lista nera? Dopo l'aggiunta alla Lista nera, non riceverai più i suoi messaggi in chat né gli inviti a interagire; se eravate Amici, l'amicizia terminerà e l'Affinità verrà azzerata."
+1904516675,ce1c33edf7915e6895779e6d471d019e92e5d406e1139d0298b9135072c6a900,"Bloccare <style=Hint_BgL>{0}</style>? Non riceverai più messaggi in chat né inviti a interagire da questo giocatore. Se siete amici, verrà rimosso dalla tua lista amici e la vostra Affinità verrà riportata a zero."
 1904526002,ef8c5a592bed0fff8d4aaa6d8ab40a436d63303ed9f6406ffa4ddff5f9528625,Vendita negozio
 1904526851,378d83808237a4459f234bbfbf1380fff27049305cb4235819c3091f5856ba5f,Forziere
 1904528059,03214088b46f9302640d82e21195c4bbb328ce579afd2c311b680d951305fc23,Ha proprio una voce meravigliosa♪ La adoro♪
@@ -135291,7 +135299,7 @@ I danni dell'<style=Hint_BgL><link=""source_911""><u>Onda d'urto</u></link></sty
 1905368674,ff6ff3779c632e968095a1a421a6fb4eb4e9fcc982de1e09836bbcd4e8098a87,Rivincita degli Esploratori
 1905370050,f73dbcec679240e906798b2acdde62d423350a443b1f187c81dc565c304ac58d,Ci penso io!
 1905382624,c66f8e91529315bc163c3865eacdee344bde6ed42e7af9061f5e3bd823631041,Nicole! Che cosa ci fai qui?!
-1905392893,fcb68ac03b846b73b03076c134d8710277242cca1de9246090d4d163aab4840b,"Piega le ginocchia, inclinati in avanti e mantieni alta la concentrazione. Smontare e rimontare ogni pezzo fa parte del lavoro di tutti i giorni."
+1905392893,1bba1eac9081e5fcdb074f1d2ed7716d581175873134c07042a229cec8c45f70,"Piega le ginocchia, inclinati in avanti e mantieni alta la concentrazione. Smontare e rimontare ogni pezzo fa parte del lavoro di tutti i giorni."
 1905398711,00cac6a4083e483ca1beb08091e2d33f9120b2f2865cef18685720bf4b194e94,Che cosa conta più di dimostrare a tutti che a Beast Fang Ridge non c'è nessuno più forte di te?
 1905400640,0a11fbf6b3fd0fb4a1183980385f81f48786c11545a46b8b9e9531ca2a8a1940,«Ingresso vietato agli empi».
 1905426619,4dc9937507f1d878a41f559358cfb9ca161dbc1292ae34e0e89069c69b05d2b6,Una barriera grezza costruita con pietre giallo terra.
@@ -138259,7 +138267,7 @@ D’accordo, farò del mio meglio anch’io!"
 1926224374,71bc6d6d8fb2384d7f9680cdbcf76b407ff66faa795ce42bf0b40294aec96503,Rosa Curativa
 1926227718,4df9df3a7d5971a79af8de25e37002301f8622a989459fd902a55237e0635bf5,Scava in cerca del tesoro
 1926234158,aa1a3102799f21b49defffe31f21972b4de99ff2a61873b2c141f179b2bd6bea,Effetti visivi degli attacchi rallentati
-1926234269,a69f44873788025b25b4c3b43e6bfa17311aa21d5fbc71cdca1f8aa40011cfcd,Un simbolo di ricchezza ottenuto scomponendo colture mutanti di Giada Dorata. Riscattalo per ottenere colture di Giada Dorata al Negozio Fior di Lanterna.
+1926234269,5a9613eadab1e9b54cfa5c930f27c80b52fd75f90c72b4c11967412d32a02534,Un simbolo di ricchezza ottenuto scomponendo colture mutate di Giada Dorata. Può essere scambiato con colture di Giada Dorata al Negozio Fior di Lanterna.
 1926272463,fecaa045c5c15f7938a4ebd87055238c0abfec123e791e4cf1551329a061b323,"Lasci l'avamposto e volgi lo sguardo su Idyll. Un Aniimo enorme, splendido e misterioso attraversa il cielo, proiettando la sua ombra sulla prateria.
 Una forte folata di vento ti sfiora. In lontananza, i denti di leone giganti sembrano inchinarsi in segno di saluto. Una tenue luce dorata filtra tra le ali dell'Aniimo e scende lentamente verso terra.
 Poi, all'improvviso, l'Aniimo scompare dalla vista."
@@ -138525,7 +138533,7 @@ Appena l'avremo, avremo raccolto tutti gli ingredienti!"
 1927975915,39f2bc047e9601649ab99757baf6b1edf401f3badac9abba747e6f507be1fbef,Mantieni la calma: il tempismo perfetto arriva a chi sa aspettare!
 1927979963,91fafc6b81c29e75fb636ee4f2bc6c154f3ee3660627d0f4b286cb4cee761e53,"Basata sulla ricerca del Polaris Institute su come l'ambiente influisce sulle forme degli Aniimo, questa replica della Sfera Prismana permette agli Aniimo di assorbirne l'energia e cambiare forma."
 1927992170,52ba4e21d61d7a431649896aabad42608981ef85a0898267faba6136f09bd163,Progetto eliminato
-1927993922,57ffa00b5cf172e24ca55edb60107980c9e8c71ea9ccc78382d46c37585e485c,Cofanetto regalo avanzato (Xbox)
+1927993922,a8546557e88df1841b6b96df4d7548bb0c2b30c42b2fc41cba1de0668667135e,Cofanetto regalo Edizione avanzata Xbox
 1928048892,0ea2ee11ecc09984abbcd4805c9582682436807c15bea4446c1803edcc3249be,"Mi sono precipitato
 alla giornata aperta del
 leggendario Polaris Institute."
@@ -141832,7 +141840,7 @@ Ecco! Ora che ho il nome, me lo ricordo!"
 1950600094,07598073bd810b1769746f5681df63c78a2aef8793f77458fd1deb257be371b6,Ala dell'alba
 1950621886,a210a1d6d0f8460a22516a2c52e67958cdc7667a862085c7effafdb670f2ae2f,"Tra le foglie spuntano fiorellini blu violacei, dai petali trasparenti come vetro e bordati di peluria sottile."
 1950627217,fa64a3d52c8c9e20532a88c08c19847b60998afa64b148a03960f70c33f39a6f,"Va bene, per oggi basta informazioni. Ognuno vede gli Aniimo a modo suo, proprio come gli Aniimo vedono noi in modo diverso, presumo."
-1950629589,6e1a836b40b5722b4757a78ad762077128b0e357e027f3661a630b53cb8a75a3,"Area: Crescent Bay, Rosy Mirelands, Wildwater Gorge e Cloudreach Falls."
+1950629589,0f52d2d839da85d04c664f3f5e0ebd910641eea41da3b6c653936e10f7e2976b,"Aree: Crescent Bay, Rosy Mirelands, Wildwater Gorge e Cloudreach Falls."
 1950636395,bb9c26c8623977edab8503c22f3f2053c4f2e68fb37d55ba961870ed19ea0357,Salto dell'Alfa anomalo
 1950638719,d9a847a1a79ab44825bbf8e5720bca771d53d1344d871bf9be1567382a022718,0%
 1950650780,e44073503539ca44011b8821ab886c088db1cb6a27fbd409fd49cb371a8bc61d,"Una volta sulla piattaforma, usa Attrazione Gravitazionale per inserire la batteria nella base e aprire il cancello di ferro."
@@ -143575,7 +143583,7 @@ Con un chip installato, <style=Hint_BgL>aumenta notevolmente la capacità di car
 1962650439,bff25d38701dec6fe40b99f6fe20e0dca62f81f51c2765e9610d9e10f0b855f6,Operazione: Furto d'Uova
 1962655920,a536f5002c1c8f3fb4d68a896d1a3ffa7d2e2ad6c4d6a325b30372b1af18d6ca,Kiki
 1962670441,22871d8db3be4bbb348a278c0a1cbbd86bd3737fbf9668d3a8bcaa17ad42039e,Uva Enorme
-1962678166,59b62ec3c594d53e05a3c7016b571d04bf9560065b29605b0afd0d9b04ee150d,Mi metto la scatola di cartone... Indovina chi sono?
+1962678166,24fd31389eaa05164f734b42d7da87f234f958e0f4c8e60697860c2df9366a1a,Testa coperta da una scatola... ora indovina chi sono!
 1962680194,73415efc4bd9c2eb008c542ed63a6a143341e5e249439a98f516229ce00ad631,Voce delle Stelle
 1962681899,636c2e3804b3057b7b47aaa2d5d0048e661329c12b6596810d25ce7c9dbf473d,"D'accordo, allora tornerò più tardi."
 1962691406,69b93f8c176daa3b6a9917800239dd0100ff6250bb0b790a589ed2813fceb597,Ala Destra
@@ -144201,7 +144209,7 @@ Smantella per ottenere crediti."
 1966851821,02bfab9582ebc37454046a25d92453b833a5cf4800a418b74be0b86c7717e345,Battaglia Normale
 1966856206,b1259df62af6c6cbf4a7af226621e916c7f71f974a88046f83d20ee1221c73eb,Per gli appassionati di Fulmintis
 1966868789,81b051e765b6d3745340c4294163fe0d44b4fbbc2721ece9e926f4d2f95505e9,Puoi saltare tra {0}s
-1966890317,d66af4cf9c797ad093732854752c45fdbada9991557e62a0d5a42a9c11c06c7c,Le linee aggraziate del palissandro finemente lavorato donano agli spazi tranquilli un tocco di maestosa eleganza.
+1966890317,aaed545b02a4e8aa282ed9ca03501b79d650204c05f0d44b7903de8f269f5c9e,"Il pregiato palissandro conferisce a questo pezzo una silhouette elegante, donando agli spazi tranquilli un tocco di maestosa raffinatezza."
 1966890774,4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5,10
 1966897580,66e45d32c2a5c3384b5ee2fd9822a528b3f30682ae1a955cade8f8164f9d788a,Fannie
 1966902764,35d37d429dcaa892bfdb74974c0960af53c797ccb704108e0ac9ea56f0c1cd92,Un germoglio verde e fresco da portare tra i capelli.
@@ -145318,7 +145326,7 @@ Quando vuoi partire, vieni pure a cercarmi, e ci metteremo in cammino!"
 1974659819,3a700d25a6c25ee30939c83babb13e8f1c89b85bb3438dd856e81f6acb1eb30a,Moltiplicatore riduzione DAN fisso da DIF
 1974659910,14390dd842bdacf4eb1dbeec5bc53d4eb8d4e14826fe046c2601b5f814ea86ca,Thornblade Anziano
 1974674147,ba3baf3de520993d01ae036839c48427d3c53a107c991c638bcb9d57e4138e27,Flicker
-1974681696,38e8125f1131d4ec4c8f21379a23db72a9075716b77da60113a0896a4b061124,Ogni attrezzo al suo posto. La sicurezza nell'usarli arriva con la pratica.
+1974681696,837ce148cdc20eb7b98e91cba5b5cbd8a41dca8dde139e40a5c74fb4be25906a,Ogni attrezzo al suo posto. Abilità e pacata sicurezza arrivano con anni di pratica.
 1974691918,882c9f684932bb4b2e601a7a6c09debb12b8f0037ce9fdfaaa5edcd47f134f8b,Budsquire Alpha
 1974695126,6bc213314b4eb85b6fdc9df9f5fe99b51cd038a08f25753b5b38ef7cfcde5929,Kairo ha un'anima giovane♪
 1974711756,9a782e73e746617cd3462f5422fe98c824b20b6e5193c61bce5f057859073da8,Nessuna ricompensa da riscattare
@@ -145810,7 +145818,7 @@ Un tempo gli Aniimo aiutavano... ma ora nemmeno loro funzionano..."
 1977821371,9d2008caf1af524a34c284efbb13bd99f97c9552d9d347e58fadaae426d92276,Lasciami sprofondare lentamente.
 1977825712,c6e872a6a8e0998b84fc41b2dc5734f43c37b17556e8bea6c5e736b43e31026f,Una trama ispirata alle terre aride e un taglio che ripara da polvere e vento.
 1977826039,0e1555db90ba207915ed0a69efa704a8c038c1fa94e2a1e4b796482b3eb006cb,Una pianta per decorare la tua Base.
-1977832435,741cdf5ca6d0598f1f636b68bb3e97dfeb74f789f554a8773830f3176efb806b,Rimuovere i visitatori selezionati (<style=Hint_BgL>{0}</style>) dalla tua Dimora? Torneranno nei rispettivi mondi.
+1977832435,ec940437daa073f527401fda6b834338c604c6b8384ae0ad6c6d93babb977a8d,Rimandare i visitatori selezionati (<style=Hint_BgL>{0}</style>) nei rispettivi mondi?
 1977837384,11aa528ef0b323993587fcb38247166888689cf62d8e72b8bc98cb97586d845c,Avvicinati e attira un Susuta del sesso opposto perché ti segua
 1977840323,17f034d55d21810732e7520f2fa67692a47b3ee4d3f2e874ab89558fbed4c207,Strane immagini scorrono rapide. Un'ondata di vertigini ti colpisce e perdi conoscenza...
 1977840696,40e5daef0ef89124e0e41964ce8b28d1ec7bd082b52a2df9f8cc5dca28b53dd7,Saldo come una Roccia
@@ -148656,7 +148664,7 @@ i tuoi risultati sono tra i migliori."
 1997360315,788011833a5a0f22db90c91e8eb7bd8e9f5cd423354ff5ef8c338e7895f44ba9,Notifiche
 1997378484,c5468a94b55b865ef030901d4b913d492fe86b9fbe8224badb952d12a073896d,"Fammi vedere... Mmh, questa. È la storia<style=Hint_BgD> dell'Irisalis</style>."
 1997380255,615bc4134a8bf1bb6bed7ec97023b0b27565b5959f727922ecafc023a38f0d05,Dr. Lewis! Lana!
-1997381539,134394ac4cceadbda8da563884ea0e803963735868129d2edb89db153a5793ae,Comode calze di lana che mettono un ritmo allegro a ogni passo.
+1997381539,1599c28671dc7c0f8ff25813845b5d6f026161420c21c12daf6d50d321e59351,Comode calze di lana che scandiscono un ritmo allegro.
 1997382733,be8d0731ac234a1a40bf613ad772bf80dba49946aae556b9a3695358ea55eeb2,Sblocca gesto interazione - Abbattuto
 1997388827,bf26e78225108d26a77e04b8147b4431fe77b6b6c344fe2894c56cf9ab796e4e,"Non è la miniera che immagini! Non è neanche lontanamente così grande.
 Hai presente gli <style=Hint_BgD>Aniimo di tipo Terra</style> che amano scavare alla ricerca di minerali? È una struttura nuova, pensata proprio per loro!"
@@ -148990,7 +148998,7 @@ Devo riferirlo subito a Dr. Lewis!"
 1999528446,2e4e5736b77dab1ca6ed1d45c144216e96126e883c40d7013f9fe2ef1dcd58df,Stavo facendo un pisolino così bello!
 1999531252,5a83dc2f8190fd081ac273b1410562c73841bd3da2ecc2de83b63a3796b6debc,Salva immagine
 1999534500,27f3c36f8e19ad2a09f23a8becde722eee1ef0ad96c90cefd8a2447636e4cfc4,Qui puoi vedere la distribuzione dei tag aspetto tra gli Aniimo della tua Base <style=Hint_BgL>che ricevono un bonus alla velocità di produzione delle Stelle dei Desideri</style>.
-1999535763,1f72797f36989843c2308650c1700036c4ae7d04bfc9f28756fd99021f79fb89,Codice combinazione: {0}
+1999535763,72814f62a7660e9c52cae15479086de14812d23a0937b4fb6dafae225603eea7,Codice combinazione: {0}
 1999544515,3432c149b27b2fde7618a63000f422608d652113119e6b0c93858ebc73c079c7,Accetta inviti di interazione da
 1999544887,ca684483460deabc5118eaab1e1f8d6c0a8e047c57e2bf5c11c8abe74991d9f2,Recupero vigore % 
 1999547028,6ea315269af8f6793b6398c3f2c4e863d50ace00c14eb8a39b0f002ff003b36e,"Occhi aperti, hrrmoo! Hrrmoo, sei tu! Il nostro compagno di rotoloni!"
@@ -151249,7 +151257,7 @@ Sunia, sei pronta? Hai un momento?"
 2014599662,baa1a902cd43ecdf8341ba417315908fcbe8ee15602d4e5ccc248ed01cc2e2d6,"Ho sentito parlare delle tue imprese. Qui siamo sommersi di lavoro, perciò ci fa davvero comodo averti nella squadra di spedizione."
 2014602560,e03112b3005d969f7623b240ef9d385c5c0e078ede08720f66e78c85ad73f3a3,Nicole
 2014604104,d30af076b0dc85cc5b0074b403f74770b73af84a70c2f77f7a3609d0db23112e,Io
-2014621895,448e615e24f9f1b216a9c37cb3715de250b21d72fb9e0b59f0714482f35accfe,Eh?! (Quella sì che è una moneta d'oro enorme e luccicante!)
+2014621895,94bbc6610a05efaaf584d4c4eeba5016f0a5acf3bf59f537757ee234e12f29bc,Eh?! (Quella sì che è una moneta d'oro enorme e luccicante!)
 2014651664,d166998c044244b6fac913c1436869e2b3e628a97273e6fed53283ab58c52ac7,Ti manca il tuo amore!
 2014658174,e03112b3005d969f7623b240ef9d385c5c0e078ede08720f66e78c85ad73f3a3,Nicole
 2014659343,1e57c832645257fa8fa84ddcdf11a549824281ab439164884fffad8a5be38d6d,"Un Aniimo amante della musica, che un tempo si smarrì nell'oscura marea delle anomalie temporali.
@@ -153782,7 +153790,7 @@ Ma non dovrebbe essere l'unica risposta giusta. Dai un'occhiata alle altre opzio
 2031398208,ea76035b2e1547bcd6270ae6031db8e29ff053d1ac4d4d3c7fc14be608cc250c,Ora tocca ai Flutternym. Adoro il profumo che emanano le loro scaglie!
 2031399973,42d419b64f208fe424136c2705fcdbad33be5bbb9b6a2b113ee47f5f89bceb7a,"Offri un tributo a Irelia, che ha protetto questa terra."
 2031408730,ff9b0f78e9ca771f0774bc5fec5ac00cad7cb91c3cbcb2993ff2dda8c2a95b0e,Coltivatore di alghe Veep
-2031415858,8f8955f445bf52b82304fb39c8ad8dbd5cb8109147e6799403a89eac94d5acf3,"Il tuo cappotto svolazza leggero mentre corri a consegnare il prossimo pacco, carico delle speranze di qualcuno."
+2031415858,a0371ceefbee8ff73c8ed7435290197435d85750a299c531bf9df0f075442cfa,"Il tuo cappotto svolazza leggero mentre corri a consegnare il prossimo pacco, carico delle speranze di qualcuno."
 2031417162,c1afa486aa0f3985c348be79ea68803a8158d43eb38a09ff1a9cb3e7f2bdd7e8,[Grotta di Sunset Shoals] o [Grotta di Tidehaze Isle (di notte)]
 2031429147,7bbda8d7f1cb3d2bc7d2780b53f3ac92fc26b6cdc0324457ff59529d913e31dc,Velouria
 2031445776,66e45d32c2a5c3384b5ee2fd9822a528b3f30682ae1a955cade8f8164f9d788a,Fannie
@@ -156570,7 +156578,7 @@ Solo così possiamo mostrare il nostro rispetto: <style=Hint_BgD>e ricevere la B
 2050948554,3c57bbb1ece2172ae0df52e91a7de989b8a0e4f77b57915fcaa4c1b9415b863d,Eep! Ma come dovremmo fare a...?
 2050962041,ac1099d1dee6a0b28128fad1a2b3ee7e2ed7df7e25517013b342deae2ef5efd8,Non puoi modificare la formazione durante il combattimento.
 2050964477,fe30e4a065c75e92933924db079b568b7d970e64840f8e0270b0337a467ec65b,"L'energia delle Vene è abbondante nelle aree designate di entrambe le regioni, aumentando notevolmente le probabilità che appaiano Aniimo allo stadio Nova durante la vitalizzazione dell'ecosistema. Gli Aniimo continueranno ad arrivare in gran numero!"
-2050981020,b80f39fd27fb438e7122f5de710956b639d683572ac91595bf810827134bf9b7,"Hai percorso molta strada, Esploratore. Attendi ancora un po' che le Whisperwake Isles recuperino le forze, poi proseguiremo insieme."
+2050981020,0efb6eb78fc745c56bf54fc286fb90687a1c15d8f3856261830077765251fc6a,"Hai percorso molta strada, Esploratore. Attendi ancora un po' che le Whisperwake Isles recuperino le forze, poi proseguiremo insieme."
 2050992495,2432f07d7d015bd2fdfd0f5d4c6b82c7a4f29817bdd1265a2b793f9a03d74073,Chi è il cattivo?
 2050993145,dbcd5aa75fd67e4774079d647e92f88dd3658088debae70d964adf6fefdb98e3,Marchio della caccia al tesoro di Kino
 2050997986,975d34823d9061097e8378a4f1251f05b24c4027d785123b353389851a0a22bd,Non aveva proprio senso dell'orientamento!
@@ -158908,7 +158916,7 @@ Glynsera, Melloblum, Waleetle e Inferlupa in Forma Prismana compaiono contempora
 2066804439,d1ce334b6a7f364b1e97ebb9e661f6d4cf6e20aa741aba4b8f198417aea18326,5%
 2066805265,ed91f89471fec02d52f154f44cd6258aab7d74421ef15a9f1349e8ee1c8cf61e,Questo Aniipod è bloccato. Sbloccalo prima.
 2066834185,bbf5c9616f130842113df65a0a13ea0aa70b75d90d7688556575475d4ccf1cd1,Studente Ammiratore
-2066841903,45aca1d79d1a4f3b4edab9a60ead05691d26b409461588259420ff31c348ba6e,"Voglio davvero, davvero dire a quella lontra cosa provo. Forse, una volta ottenuti tutti i pegni d'amore, avrò abbastanza coraggio per chiederglielo... e magari dirà di sì!"
+2066841903,cfbd87507732676673e8a4b5061fc45c51a9701031819033cfcb55b3aea9edee,"Spero davvero, davvero che Susuta ricambi i miei sentimenti! Una volta raccolti tutti i pegni d'amore, avrò finalmente il coraggio di dire cosa provo!"
 2066844425,214e6c7c1dfce0dee6cbba525d10a157efa3405c1b95a6f9cd5f3d2a87281d58,Ti ho visto nell'ombra dell'acqua.
 2066844434,245f5a6f217dc8feed3078de2bb1d05ba7a072625b5984fb2168c77354ff9fa2,Hawa! Hawa!
 2066844916,8ecdfbccd546a10aae08fd7230f79723f37e91068ff27a4e72def3a90d19e6ba,Fantasma · Unità Protettiva - Resistenza
@@ -159327,7 +159335,7 @@ Raggiungi il Polaris Institute e affronta una sfida speciale preparata per te!"
 2069863334,c6bfa0a0a08370e6c8256aae1028f0bc74092c9f1be2b118de1489458950cebe,Chiamata fallita
 2069864061,730c76ddede165c748d6cb7854a7b0334a62ceb439ffd6e4d0c49e28e2cc7919,Sfida il boss
 2069884735,1710782c5d15b9135ea757fbcc88f5d7d9a69c3a99f904a9b4396bcae9320be6,Arma
-2069894658,2e869b6e8d5f0e56419ff4d9821fa4c4064baf1d22265c54d9168d8c9ada2672,"Forgiata nel legno d'acero della terra natale, questa spada custodisce il coraggio di avventurarsi nell'ignoto. Accompagna chi la impugna in viaggi solitari e pericolosi, alla ricerca di un miracolo limpido e meraviglioso."
+2069894658,852a0a80aab79bde934f4b21e0e607e1e6c3a6613050c9ebf560c1544d382f7c,Una colorata gonna a bolle che celebra un'amicizia sincera. Porta con te questo legame prezioso e sogna qualcosa di nuovo.
 2069899682,ccf879f9ff10350d862def6b727d8943c837a5da9fe6d54bbd1ade8d4c862ffb,"Ciao, #playerName#. BINI #9 riprende il servizio."
 2069910291,e5c796101af07314b3e8fc026cb6b3e36f5d9f9739289f68750e46348704c4b8,Raggiungi il livello Aniimo richiesto
 2069933311,341572e9de1681b88caa44db38d7257fa78e465717e06ecc195de3ae09c1e639,Livello Premium Manuale Compagni 63
@@ -159446,7 +159454,7 @@ Qualità <style=Q_3>Rara</style>: 60%."
 2070724295,a4a7175e8a9c46e41b8b8c77458a0e694d4aca4f48716780cd460ac3b742bf75,Sconfiggi l'Alpha Irisal
 2070724607,2a31e343afaf74641a42249691048ef81539e8d36c478dabe6712949605eda0d,Consigli battaglia
 2070726280,3f561e679782facda61b097e9a9c906ecd38a9d6e7aca9cc129fb223bd4725dd,Usa per sbloccare <style=Hint_BgL>Notti di Stella Gelida · Fragola di peluche</style>.
-2070734816,f83f233a573c0e905c6d40f13827dfaf966efa1da99276fce2840a91243380f7,Il proprietario ti ha fatto uscire dalla sua Dimora. Tornerai nel tuo Mondo tra 5 secondi.
+2070734816,c82770a333c9c5ea5af326ee22f4ee9a85ca644de07fcc610e206d394413857a,Il proprietario ti ha fatto uscire dalla sua Dimora. Tornerai nel tuo mondo tra 5 s.
 2070742851,2e28ec2e07af22d4c6d0ea093d3df9a10466a8ab66baa62afba7eb227b8863be,Calza rossa soffice
 2070769436,5689929597310ca55e19266035a5a3ce98e1b50c92245d712d754edb72974310,Tempo scaduto
 2070789498,0a38f1f5a52ad2ecc3aa7d06a3535846523dfece48f36630be954d5eae4db8b5,Cattura Blazen Alfa
@@ -159596,7 +159604,7 @@ Prima, a pensarci, mi venivano in mente solo misteri e pericoli."
 2071782078,9a5afd74c76fd38b52626502f5cb2e6aeb2d245d1eee99fa9b88756d75a12949,Lampo Strano
 2071791743,c62d11638ccc4a3ae480dee8b456c82ee8a37fee62f43d5387fcb56bd2d8b52f,Offerta inviata: %s
 2071792518,90557015d5ce1cc9e6bda07fd9cfa16a60f800b284c1387f2803369f017afbd8,Raggiungi il Club Coilstrike per fare acquisti.
-2071799324,134394ac4cceadbda8da563884ea0e803963735868129d2edb89db153a5793ae,Comode calze di lana che mettono un ritmo allegro a ogni passo.
+2071799324,1599c28671dc7c0f8ff25813845b5d6f026161420c21c12daf6d50d321e59351,Comode calze di lana che scandiscono un ritmo allegro.
 2071805011,8759520a6956750de5d1fd375e13ced74e7f7876cb8af5063333c44144569b72,"Impugna questa rozza spada di legno, imbraccia lo scudo e fatti strada tra i rovi: una grande avventura ti aspetta."
 2071812583,3f61ef29a55e3b3e6f5f0d860aa3b64ee434fa4a6cbf172c4188fef72550af0e,"Tu... aiuterai i Susuta a trovare le conchiglie? Fantastico!
 <style=Hint_BgD>Una delle conchiglie perdute è lucida</style>! Sarà facile individuarla di notte!"
@@ -160108,20 +160116,20 @@ Scrubbit, Jartillary, Stashix e Stromp in Forma Prismana compaiono contemporanea
 2074906650,8ce7aa8b38e746505cf8d900d5eb1987ecdc4ff9a2bd92732ed7def2715f1331,Scambia un Aniimo con un amico una volta
 2074925668,384f60847292748d4a337443bad74b5991ae31fd40dedd7d3231c6e4a067b5ad,Immune
 2074937191,2e1842e27f7b2d1a0bdb41193118ff2a84106b12f139645bf60d201350121e6c,La Miglior Offesa è la Difesa
-2074940956,88bbef778b252c526a8dd1a78bb6cf28209ef744a417f53139b4b838958aaf5c,"1. Durante l'evento, puoi ottenere Punti Celebrazione nei seguenti modi:
-· Completa le missioni della Guida alla Celebrazione
-· Partecipa all'attività Rinnovo del Dardo di Fuoco
-· Interagisci ogni giorno con le decorazioni sull'Albero del Gelo ad Astra
-2. Dettagli dell'attività Rinnovo del Dardo di Fuoco:
-· Interagisci ogni giorno con gli amici per accendere i Dardi di Fuoco. Le interazioni includono:
-※ Chat: inviatevi messaggi
+2074940956,25d78ca1979a30f433e18156570a84c4cb2920aad92f0448e84387efe9815a55,"1. Durante l'evento, ottieni Punti Celebrazione nei seguenti modi:
+- Completa le missioni della Guida alla Celebrazione
+- Partecipa a Mantieni viva la scintilla
+- Interagisci ogni giorno con le decorazioni dell'Albero Stella Gelida ad Astra
+2. Mantieni viva la scintilla:
+- Interagisci ogni giorno con gli amici per accendere una scintilla. Le interazioni valide includono:
+※ Chat: scambiatevi messaggi
 ※ Squadra: formate una squadra
-※ Regali: fatevi dei regali
-※ Scambio Aniimo: effettuate scambi di Aniimo
+※ Regali: scambiatevi regali
+※ Scambio Aniimo: scambiatevi Aniimo
 ※ Visite alla Base: visitate le rispettive Basi
 3. Ricompense dell'evento:
-· Quando il tuo totale personale di Punti Celebrazione raggiunge la quantità specificata, puoi riscattare le ricompense di progresso personale.
-· Quando il totale di Punti Celebrazione di tutto il server raggiunge la quantità specificata, tutti gli Esploratori possono riscattare le ricompense di progresso del server."
+- Raggiungi i traguardi di Punti Celebrazione personali specificati per riscattare le ricompense di progresso personale.
+- Quando il totale dei Punti Celebrazione del server raggiunge i traguardi specificati, tutti possono riscattare le ricompense di progresso del server."
 2074941707,9790fd0914d0c7ee05517c8c18fd8436e2d925e71f5c3a662b781203b76bafc3,Compra dalla Social Butterfly
 2074944130,a7792858bac4e4a0e9c99f1964e5dd1997d870441e82b3528f368fbd52e36f7a,La tua figura ondeggia tra riflessi scintillanti.
 2074950361,118fd0ef3d2367a453ba2112c9bb12c6cbfd199fc2d4769bec922704cfb1caca,Cambia canale mondo qui
@@ -162912,12 +162920,12 @@ Mi chiedo come andrà la competizione...?"
 2094130789,0afe8ab0dd85f7e57cec4e4770b9c50e3684e401811033986f015ad8e5421da9,Cercatore nella Nebbia
 2094143313,3b5974051418c30408368d9b78bf6515b2f40b74f965ce82e2f6dd95098470e6,"Spiega come trovare l'Aniimo più adatto a te, come capirlo e proteggerlo e come sviluppare le tue Attitudini al suo fianco...
 Insomma, c'è tutto quello che ti interessa."
-2094147957,69b64d49446ca3e82ee1eea75c47512096711ce6b684bf171f518cff11146cf5,"1. Durante l'evento, ogni giorno alle <timeAutoChangeServer>4:00</timeAutoChangeServer> si aprirà casualmente un Punto Regali, in cui apparirà un solo tipo di Aniimo in tenuta festiva. Gli Esploratori possono visualizzare e seguire il Punto Regali del giorno nella schermata [Doni Stella Gelida].
-2. Catturare un Aniimo in tenuta festiva o raccogliere Uova di Aniimo festive in un Punto Regali fornisce [Fiori di Stella Gelida]. Esiste un limite giornaliero di [Fiori di Stella Gelida] ottenibili tramite cattura, ma raggiunto il limite puoi comunque continuare a catturare. Ogni Esploratore può raccogliere un Uovo di Aniimo festivo al giorno.
-3. Se tutti gli Aniimo in tenuta festiva del punto del giorno sono stati catturati, riappariranno dopo un po' di tempo.
-4. Catturare per la prima volta un Aniimo in tenuta festiva non ancora registrato sbloccherà la relativa voce nella [Cronaca Stella Gelida]. Raggiunto il numero richiesto di voci registrate, potrai riscattare le ricompense dei traguardi.
-5. Catturare un Aniimo in tenuta Stella Gelida conferisce l'Aniimo in Forma Base (senza Accessori) e [Fiori di Stella Gelida]. Gli Accessori festivi possono essere scambiati con [Fiori di Stella Gelida] nel [Negozio Stella Gelida] o ottenuti dalle ricompense di avanzamento di [Celebrazione Stella Gelida].
-6. I [Fiori di Stella Gelida] ottenuti possono essere scambiati con ricompense festive nel [Negozio Stella Gelida]."
+2094147957,6d359a8edb9f3d089e0a278066d443e14997a0093eef7f66c010187ab08a1adc,"1. Durante l'evento, ogni giorno alle <timeAutoChangeServer>4:00</timeAutoChangeServer> si apre casualmente un punto Doni Stella Gelida. Quel giorno vi apparirà un solo tipo di Aniimo in tenuta Stella Gelida. Visualizza e segui il punto del giorno nella schermata Doni Stella Gelida.
+2. Cattura Aniimo in tenuta Stella Gelida o raccogli uova di Aniimo festive in quel punto per ottenere Fiori di Stella Gelida. Esiste un limite giornaliero ai Fiori di Stella Gelida ottenibili catturando Aniimo, ma puoi continuare a catturare Aniimo anche dopo aver raggiunto questo limite. Ogni Esploratore può raccogliere un uovo di Aniimo festivo una volta al giorno.
+3. Se tutti gli Aniimo in tenuta Stella Gelida presenti nel punto del giorno sono stati catturati, riappariranno dopo un po' di tempo.
+4. Cattura un tipo di Aniimo in tenuta Stella Gelida non ancora registrato per illuminare la relativa voce nella Cronaca Stella Gelida. Raccogli il numero richiesto di voci per riscattare le ricompense dei traguardi.
+5. Quando catturi un Aniimo in tenuta Stella Gelida, ottieni l'Aniimo in Forma Base (senza accessori) e Fiori di Stella Gelida. Puoi ottenere accessori festivi spendendo Fiori di Stella Gelida nel Negozio Stella Gelida oppure riscattando le ricompense di avanzamento di Celebrazione Stella Gelida.
+6. Scambia i tuoi Fiori di Stella Gelida con ricompense festive nel Negozio Stella Gelida."
 2094157868,972919d33c95ed94b6608f6e5e7a01430afdd583c3d7fb188e81129a780ac7fa,Evento Ricchezza
 2094160556,959876cef8d229d80b3031387b2c4d3b261f7f26f924804eb7264d3be75928a1,Porta il camper al livello 4.
 2094165025,c215f470cf4796c4103510b20662ab4e443edb6bb02fb46d4833721acabb42ed,"Quando il debuff di Fuoco del bersaglio supera 10 accumuli, subisce danni pari al <style=Hint_BgL><customRichText(calcData,buff,402000701,param1,1,%d)>%</style> dei PV massimi ogni <style=Hint_BgL><customRichText(calcData,buff,402000701,param0,1)>s </style>."
@@ -162969,7 +162977,7 @@ Insomma, c'è tutto quello che ti interessa."
 2094479707,153839599f00e71caafcd97e838da48d8fe3fd15d812dbae1204acc28d213955,Trucco Labbra
 2094494873,355e854fbee22927e7657876b625263fe97b75ad9991f648b01aeb8eda3db135,Ottieni un Aniimo Scintillante.
 2094498602,fd897728bb139afb03829794afbbc6c56bf494ce54e0b66a97bd361cfb536408,Punti Collezionabili
-2094503587,631492a1c3e827a9fd9027a70b2d7913da6d82ffc19c7ceadc24668a2c56bdf0,"Dipingerò ogni centimetro del mio camper! Le pareti, il pavimento, perfino le ruote. Sarà tutto dei miei colori, pop!"
+2094503587,4e53fd6211ed4a5a86751c42f02648e2f714d3388190f662758ef8b4d43f67fa,"Dipingerò a più non posso nella mia Base! Le pareti, il pavimento, perfino le ruote... Coprirò ogni centimetro con i miei colori, pop!"
 2094507099,06aabf3cf7de4e511a9c450d380fdbaf8f5084a2e5a05815fd950bd47b9f6e4a,"I Coralli della Vena erano potentissimi e pieni di vita. Attirarono così un gruppo di Tempecho che vi si stabilì. Un disastro, un secolo fa, seppellì l'intero mare di corallo sotto la sabbia. I coralli persero vigore e i Tempecho scomparvero."
 2094507126,689e630c3afca07663775f21171e16de3b2e0fc00c1c7cd18a24a9f8f296c3e6,"Perfetto, ho imparato quella canzone!"
 2094529946,7f10d42335b4b265b51c1074437fcafbf5f3f45e704496aecc887c80059940a3,"1. Durante l'evento, il Polaris Institute pubblicherà un'Indagine Ecologica. Ogni indagine si concentrerà su un tema ecologico e avrà come obiettivi una selezione di Aniimo rappresentativi.
@@ -163104,14 +163112,16 @@ Se vinci, ho anche preparato una <style=Hint_BgD>ricompensa</style> che ti sarà
 2095343189,02f751609fa9a3ba29600ebb5574adc97621ca920957a8f6c47cc8d1cee95a80,Popapus curioso
 2095345166,d428500e55e7c374da0b35bd0f676238039efc42bda88541cdcea6d2a06551a8,Robot d'Attacco
 2095350154,50ed12d10c8243d6639f2f4f424a019c2050a41aad9a4e1a9b43169e2024cc8b,Amplificazione Danno Livello 4
-2095359902,34510fee574c6b7663b122af4ae06195b338070cc2b3deacbae5d9141829e773,"Gentile giocatore,
+2095359902,be6e5a7a7f506371e3436823ae93c71fc23bb3fb09709f081d9f5a6cb9b1b7e2,"Gentile giocatore,
 in Stella Super Fortunata, ogni giro assegna Crediti in base alla combinazione dei simboli. Le probabilità per ciascun livello di ricompensa e la regola della garanzia sono le seguenti:
 
-Nessun simbolo uguale: 54,7946% di probabilità di ricevere Crediti ×88888.
-Due simboli uguali: 41,0959% di probabilità di ricevere Crediti ×288888.
-Tre simboli uguali: 4,1095% di probabilità di ricevere Crediti ×888888.
+Nessun simbolo uguale: 54,8254% di probabilità di ricevere Crediti ×88888.
+Due simboli uguali: 41,1191% di probabilità di ricevere Crediti ×288888.
+Tre simboli uguali: 4,0555% di probabilità di ricevere Crediti ×888888.
 
-Le probabilità effettive sopra indicate includono la garanzia e sommano al 100%. Ogni giro assegna esattamente un livello di ricompensa. Le probabilità base prima dell'applicazione della garanzia sono rispettivamente del 55,5556%, 41,6667% e 2,7778%."
+Le probabilità effettive sopra indicate includono la garanzia e sommano al 100,0000%. Ogni giro assegna esattamente un livello di ricompensa. Le probabilità base prima dell'applicazione della garanzia sono rispettivamente del 55,5556%, 41,6667% e 2,7778%.
+
+Garanzia: se non ottieni tre simboli uguali dopo 40 giri, al 41º giro ti sono garantiti tre simboli uguali e l'assegnazione di Crediti ×888888. Il contatore della garanzia viene poi azzerato."
 2095365066,33cc096870cddc27b07d4ac6090df14785df940c2d4110f2e235405704eabe40,Squit!
 2095367001,effb6ebad0c3b106dacebf94a7b254b0149baa2e1b7ea4cdda46b8bcbde01eb2,23 min 15 s
 2095374787,dd5e8b8f10a1da88199085e69817829d99306937f19c1363541c8eb151e895a0,Grimorio echeggiante
@@ -164160,8 +164170,8 @@ Ed è stato divertente imparare le varie tecniche della famiglia di Emberpup."
 2102240255,2f4acaf644cbc84ffacd03d3a0da04510600563ce862832ba06350570994c85a,Canto di marea
 2102241323,5d6bbdbdc5b4c61f8aa269e3e93e7bd4fa2c07faccc8dfcaa2ef2b3a6954e405,"Somigliano tantissimo ai Tempecho di un tempo! Sarebbe meraviglioso se fossero davvero i loro discendenti! Mi piacerebbe andare a vederli, un giorno."
 2102250727,e26c0adf7676164926184a43e8cbc22da2dd88db251659d3cc8f7fa56961abca,"Il mio laghetto era bloccato da blocchi di gelatina dolce, e avevo troppa paura per rimuoverli. Ma ora le cose sono cambiate! Ho il più grande potere che esista! Mi riprenderò il mio <style=Hint_BgD>laghetto</style>!"
-2102274546,9b5ebeaa2ddd43b3f71817187e8bca489ddc8907b77756ee879bf0daebd7e656,"All'apertura ottieni:
-Forziere Accessorio Incantevole
+2102274546,9a38fee1434849e94b8fdfd813fcc8be22a7293ae93bd4156a2442b5e504306a,"Apri per ricevere:
+Accessorio Scatola dei Fascini
 200 Fiori di Stella Gelida"
 2102276051,1e3f046c49e47daa45be13a0b7d60e7c0013a401c39f7f1c5ab6f45e4912baac,Eklue
 2102279853,876aa9cfe2a12aa5bad4647933ce34862830d80881671b1ea1a31490ab92cfe2,"Hrrmoo, piacerà un sacco a tutti qui!"
@@ -166730,7 +166740,7 @@ Sembra divertente. Devo tornare ad Astra per partecipare?"
 2119911505,02db4d6998425902a97dbd35cd78e1db8fcf3535ef6f24e72aa289b918e05e98,Collezione Libri I
 2119918743,3e2bccbef14f9f6b5cb05e152fd2928651154983336763b022a5272ab56a88f6,"Già! Dopo aver sentito questa fragranza, ho visto quel posto in modo completamente diverso!"
 2119923714,fcde8b0329c564b0bb06543e32d599d2e5a29aeaaf8a4af47d4c0ddc25529198,Voglio iscrivermi al gioco degli indovinelli!
-2119929256,1f99697fe95c09def4b536453f55374089eebdd24b72b7fcc1dc191b0c3daf4a,"Sblocca una nuova Formula per il <link=""item_4040021""><style=Hint_BgL><u>Bosco</u></style></link> nella tua Base: <link=""item_4020085""><style=Hint_BgL><u>Formula rapida: cacao</u></style></link>"
+2119929256,402f997fa20215c0d073084727f9fa9d96c44d37ff2727add444fe5f9b85c547,"Il tuo <link=""item_4040021""><style=Hint_BgL><u>Bosco</u></style></link> sblocca una nuova formula: <link=""item_4020085""><style=Hint_BgL><u>Formula rapida: cacao</u></style></link>."
 2119937659,33a4c26b8a711c86cdc635ba4cac1f616c715c9f0e68ec7370867c790071fdd8,Vitalità
 2119941641,b9d1f90453ce3dd7e34433093fb482974764c294a74261e5c8c4912982eabea0,Tintura Corrosiva
 2119959028,3e0f0704f45963b8d732423ba2c04e15b28ff3604a25ee3161ebe78592d4dbda,Timbro della Marea dei Sussurri
@@ -167760,7 +167770,7 @@ Peccato solo per il Nettare appena preparato."
 2126230412,dcc839a4015c4b7dd9db959a8f757833b8adb92462a751b973386e453c6d58a3,Visualizza
 2126230714,cf9aa515ce0b98560fb61fcb20fa6b2cc62eac432cb9efd4d67b808b8f3cd3a3,"Un colpo di coda, e avvolge la luce stellare dispersa della Base."
 2126242822,4a1adb7e201cb32ef38910fd63bc82d1d18aa03035c8b1ebae51cbe7c0a726d7,Scala/Ferma scalata
-2126246410,de075c48b8fd19eb4b081fda94e4d30dc2420e59b6cb3259393632440db6fbfb,Scaglia ciò che sta trasportando con un colpo di muso.
+2126246410,dedf3ed5d484ee17b1ce7844160e88924e12c34fa94145746d83b7367facd651,Scaglia ciò che sta trasportando con un colpo di muso.
 2126252720,4abc85fde7d560fde1ba79b47baf1c34880d58f05446c2bd649b7762c842310d,"Non si preoccupi, signore! Non esiste Squarrel al mondo che non sappiamo tenere a bada!"
 2126261431,c75c5386ca9975665df3b5392c129bde92b5990419f4319d1f4208df8ffb3ad5,Amplificazione Danno +10%
 2126266484,f78942a9bcbcaa9373c1b93b52829700d9b06cceecccc61e16fe76461be03439,Impatto Caricato in recupero.
@@ -168943,20 +168953,20 @@ Claire e Lin Shuang stanno preparando il caffè: non disturbare!"
 2134234779,fec9bc53ecdccf4d956174bee83022da174b8975ba0e105f8fbc349aed93c919,Adoro Fulun! Adoro questo posto!
 2134239824,e891551be6d318ec8caaebf175716dbf164c3376252a2137d971f32dbede913c,Fioriture Vivaci
 2134265494,42a29fd7fb15f1af7a204ffff7449e78e7c402ffd971555318d6f3a129c09bb8,Ora ho capito: è un duetto!
-2134266664,88bbef778b252c526a8dd1a78bb6cf28209ef744a417f53139b4b838958aaf5c,"1. Durante l'evento, puoi ottenere Punti Celebrazione nei seguenti modi:
-· Completa le missioni della Guida alla Celebrazione
-· Partecipa all'attività Rinnovo del Dardo di Fuoco
-· Interagisci ogni giorno con le decorazioni sull'Albero del Gelo ad Astra
-2. Dettagli dell'attività Rinnovo del Dardo di Fuoco:
-· Interagisci ogni giorno con gli amici per accendere i Dardi di Fuoco. Le interazioni includono:
-※ Chat: inviatevi messaggi
+2134266664,25d78ca1979a30f433e18156570a84c4cb2920aad92f0448e84387efe9815a55,"1. Durante l'evento, ottieni Punti Celebrazione nei seguenti modi:
+- Completa le missioni della Guida alla Celebrazione
+- Partecipa a Mantieni viva la scintilla
+- Interagisci ogni giorno con le decorazioni dell'Albero Stella Gelida ad Astra
+2. Mantieni viva la scintilla:
+- Interagisci ogni giorno con gli amici per accendere una scintilla. Le interazioni valide includono:
+※ Chat: scambiatevi messaggi
 ※ Squadra: formate una squadra
-※ Regali: fatevi dei regali
-※ Scambio Aniimo: effettuate scambi di Aniimo
+※ Regali: scambiatevi regali
+※ Scambio Aniimo: scambiatevi Aniimo
 ※ Visite alla Base: visitate le rispettive Basi
 3. Ricompense dell'evento:
-· Quando il tuo totale personale di Punti Celebrazione raggiunge la quantità specificata, puoi riscattare le ricompense di progresso personale.
-· Quando il totale di Punti Celebrazione di tutto il server raggiunge la quantità specificata, tutti gli Esploratori possono riscattare le ricompense di progresso del server."
+- Raggiungi i traguardi di Punti Celebrazione personali specificati per riscattare le ricompense di progresso personale.
+- Quando il totale dei Punti Celebrazione del server raggiunge i traguardi specificati, tutti possono riscattare le ricompense di progresso del server."
 2134275722,0198a01ae80880edbbc1fbafe7d28d480d0288f5e2f7b11c507b1797d73d8757,"Ti prego, fai attenzione!"
 2134307278,b079592f842605a4f9fd126a6c7c00ec288bbd707cc2742df86dc26c899aaf4e,Parti con il tuo Aniimo per un gioioso viaggio di crescita.
 2134314848,524f83272866534594cd954f8be8216bbc92df1db0c64993050612c8cb3fb0fd,Radar
